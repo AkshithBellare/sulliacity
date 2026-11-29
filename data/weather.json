@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-01-01T08:00:00+05:30",
+  "location": {
+    "name": "City Portal",
+    "region": "Sample District, India",
+    "lat": 28.6139,
+    "lon": 77.2090
+  },
+  "source": "Open-Meteo (run npm run fetch:weather for live data)",
+  "current": {
+    "temp_c": 26.5,
+    "apparent_temp_c": 27.0,
+    "humidity_pct": 54,
+    "wind_kmh": 8.2,
+    "rain_mm": 0.0,
+    "weather_code": 1,
+    "label": "Mainly clear"
+  },
+  "aqi": {
+    "value": 68,
+    "scale": "US AQI",
+    "category": "Moderate",
+    "pm2_5": 20.1,
+    "pm10": 42.0
+  },
+  "daily": [
+    { "date": "2026-01-01", "temp_min_c": 16.0, "temp_max_c": 27.5, "rain_mm": 0.0, "rain_prob_pct": 5, "weather_code": 1, "label": "Mainly clear" },
+    { "date": "2026-01-02", "temp_min_c": 16.5, "temp_max_c": 28.0, "rain_mm": 0.0, "rain_prob_pct": 10, "weather_code": 2, "label": "Partly cloudy" },
+    { "date": "2026-01-03", "temp_min_c": 17.0, "temp_max_c": 27.0, "rain_mm": 0.4, "rain_prob_pct": 20, "weather_code": 2, "label": "Partly cloudy" }
+  ]
+}

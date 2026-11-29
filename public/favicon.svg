@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="crest-bg" x1="32" y1="0" x2="32" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22724C" />
+      <stop offset="100%" stop-color="#144A31" />
+    </linearGradient>
+    <linearGradient id="crest-accent" x1="32" y1="10" x2="32" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAD48B" />
+      <stop offset="100%" stop-color="#E5A248" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#crest-bg)" />
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#3FA372" stroke-opacity="0.32" stroke-width="1.25" />
+  <!-- Generic Civic Arch & Dome Placeholder — Replace with your city's iconic landmark crest -->
+  <circle cx="32" cy="14" r="3" fill="url(#crest-accent)" />
+  <path
+    fill="#FFFFFF"
+    fill-rule="evenodd"
+    d="M22 24 C22 17 42 17 42 24 H46 V28 H49 V52 H39 V38 C39 33 25 33 25 38 V52 H15 V28 H18 V24 Z M18 32 H22 V38 H18 Z M42 32 H46 V38 H42 Z"
+  />
+  <rect x="12" y="52" width="40" height="3.5" rx="1.5" fill="url(#crest-accent)" />
+</svg>

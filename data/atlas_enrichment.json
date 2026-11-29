@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-01-01T00:00:00+05:30",
+  "sources": [
+    "Replace with real open-data sources (e.g. NASA VIIRS Nightlights, CGWB Groundwater, CPCB AQI, Municipal Budget)"
+  ],
+  "themes": [
+    {
+      "id": "urban-growth",
+      "label": "Urban Growth",
+      "metricKey": "growth_pct",
+      "unit": "%",
+      "min": 0,
+      "max": 50,
+      "palette": ["#edf8e9", "#bae4b3", "#74c476", "#31a354", "#006d2c"]
+    },
+    {
+      "id": "green-cover",
+      "label": "Green Cover",
+      "metricKey": "green_pct",
+      "unit": "%",
+      "min": 0,
+      "max": 60,
+      "palette": ["#f7fcb9", "#addd8e", "#41ab5d", "#238443", "#005a32"]
+    }
+  ],
+  "metrics": {
+    "zone-north": {
+      "growth_pct": 28,
+      "green_pct": 34
+    },
+    "zone-south": {
+      "growth_pct": 42,
+      "green_pct": 21
+    }
+  }
+}

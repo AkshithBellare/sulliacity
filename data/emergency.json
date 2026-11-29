@@ -1,0 +1,45 @@
+{
+  "updated_at": "2026-01-01",
+  "contacts": [
+    {
+      "name": "National Emergency Response (Police / Fire / Ambulance)",
+      "name_local": "राष्ट्रीय आपातकालीन सेवा",
+      "category": "Emergency",
+      "phone": "112",
+      "priority": "high",
+      "notes": "Pan-India unified emergency number"
+    },
+    {
+      "name": "Ambulance",
+      "name_local": "एम्बुलेंस",
+      "category": "Medical",
+      "phone": "108",
+      "priority": "high",
+      "notes": "24x7 emergency medical ambulance"
+    },
+    {
+      "name": "Fire & Rescue",
+      "name_local": "अग्निशमन",
+      "category": "Fire",
+      "phone": "101",
+      "priority": "high",
+      "notes": "Fire station control room"
+    },
+    {
+      "name": "Women Helpline",
+      "name_local": "महिला हेल्पलाइन",
+      "category": "Helpline",
+      "phone": "1091",
+      "priority": "high",
+      "notes": "24x7 women safety helpline"
+    },
+    {
+      "name": "Childline",
+      "name_local": "चाइल्डलाइन",
+      "category": "Helpline",
+      "phone": "1098",
+      "priority": "normal",
+      "notes": "24x7 emergency helpline for children"
+    }
+  ]
+}

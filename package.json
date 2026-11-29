@@ -1,0 +1,23 @@
+{
+  "name": "city-portal-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/generate_share_pages.mjs",
+    "generate:share": "node scripts/generate_share_pages.mjs",
+    "preview": "vite preview",
+    "fetch:weather": "python3 scripts/fetch_weather.py --verbose",
+    "build:map": "python3 scripts/build_map_data.py",
+    "validate:events": "python3 scripts/validate_events.py",
+    "validate:people": "python3 scripts/validate_people.py"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "vite": "^6.2.0"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}

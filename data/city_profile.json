@@ -1,0 +1,26 @@
+{
+  "city_name": "Sample City",
+  "native_name": "सिटी पोर्टल",
+  "district": "Sample District",
+  "state": "India",
+  "pin_codes": ["110001"],
+  "timezone": "Asia/Kolkata",
+  "coordinates": {
+    "lat": 28.6139,
+    "lon": 77.2090
+  },
+  "tier": 2,
+  "character_tags": ["heritage", "civic-hub"],
+  "map_bbox": {
+    "south": 28.56,
+    "west": 77.15,
+    "north": 28.66,
+    "east": 77.26
+  },
+  "visual_identity": {
+    "iconic_landmark": "Civic Arch",
+    "primary_accent": "#1B5E3F",
+    "secondary_accent": "#C98612"
+  },
+  "easter_egg_concept": "Replace src/easter-egg.js with a city-authentic interactive map toy"
+}

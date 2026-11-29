@@ -1,0 +1,71 @@
+{
+  "fetched_at": "2026-01-01T00:00:00+05:30",
+  "source": "Starter Template Placeholder — replace with real DataMeet / OpenCity / State GIS polygons",
+  "description": "Administrative zones & municipal wards with thematic civic data lenses.",
+  "bbox": {
+    "south": 28.56,
+    "west": 77.15,
+    "north": 28.66,
+    "east": 77.26
+  },
+  "levels": [
+    {
+      "id": "zones",
+      "label": "Municipal Zones",
+      "features": [
+        {
+          "id": "zone-north",
+          "properties": {
+            "id": "zone-north",
+            "name": "North Zone",
+            "parent": "Municipal Corporation",
+            "notes": "Sample northern administrative zone."
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [[[77.17, 28.61], [77.24, 28.61], [77.24, 28.65], [77.17, 28.65], [77.17, 28.61]]]
+          }
+        },
+        {
+          "id": "zone-south",
+          "properties": {
+            "id": "zone-south",
+            "name": "South Zone",
+            "parent": "Municipal Corporation",
+            "notes": "Sample southern administrative zone."
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [[[77.17, 28.57], [77.24, 28.57], [77.24, 28.61], [77.17, 28.61], [77.17, 28.57]]]
+          }
+        }
+      ]
+    }
+  ],
+  "overlays": [
+    {
+      "id": "transit-hubs",
+      "label": "Transit Hubs",
+      "color": "#2563eb",
+      "defaultVisible": true,
+      "features": [
+        {
+          "properties": { "name": "Central Station" },
+          "geometry": { "type": "Point", "coordinates": [77.205, 28.612] }
+        }
+      ]
+    },
+    {
+      "id": "hospitals",
+      "label": "Public Hospitals",
+      "color": "#e11d48",
+      "defaultVisible": false,
+      "features": [
+        {
+          "properties": { "name": "District General Hospital" },
+          "geometry": { "type": "Point", "coordinates": [77.218, 28.625] }
+        }
+      ]
+    }
+  ]
+}

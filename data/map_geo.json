@@ -1,0 +1,44 @@
+{
+  "source": "Starter Template Placeholder — run python3 scripts/build_map_data.py to generate real OSM geometry",
+  "board": {
+    "width": 2400,
+    "height": 2350
+  },
+  "projection": {
+    "south": 28.56,
+    "west": 77.15,
+    "north": 28.66,
+    "east": 77.26,
+    "cosLat": 0.87789,
+    "scale": 21900,
+    "offX": 142.5,
+    "offY": 80.0
+  },
+  "cityBoundary": "M500,500L1900,500L1950,1850L450,1850Z",
+  "roads": {
+    "major": [
+      "M300,1175L2100,1175",
+      "M1200,250L1200,2100"
+    ],
+    "secondary": [
+      "M650,650L1750,1700",
+      "M1750,650L650,1700"
+    ],
+    "local": [
+      "M800,900L1600,900",
+      "M800,1450L1600,1450"
+    ]
+  },
+  "rail": [
+    "M350,1650L2050,1500"
+  ],
+  "waterPolys": [
+    "M1520,760L1680,760L1710,920L1540,940Z"
+  ],
+  "waterLines": [],
+  "vehicleRoutes": {
+    "major": ["M300,1175L2100,1175"],
+    "secondary": ["M650,650L1750,1700"],
+    "rail": ["M350,1650L2050,1500"]
+  }
+}

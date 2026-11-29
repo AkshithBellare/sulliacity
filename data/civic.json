@@ -1,0 +1,10 @@
+{
+  "updated_at": "2026-01-01",
+  "portals": [
+    {
+      "name": "National Portal of India",
+      "description": "Official gateway to central, state, and district citizen services",
+      "url": "https://www.india.gov.in/"
+    }
+  ]
+}

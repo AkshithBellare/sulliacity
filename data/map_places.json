@@ -1,0 +1,46 @@
+{
+  "updated_at": "2026-01-01",
+  "initialCenter": {
+    "lat": 28.6139,
+    "lon": 77.2090
+  },
+  "initialZoom": 0.65,
+  "categories": [
+    { "id": "heritage", "label": "Heritage", "label_local": "धरोहर" },
+    { "id": "transit", "label": "Transit", "label_local": "परिवहन" },
+    { "id": "civic", "label": "Civic", "label_local": "नागरिक" },
+    { "id": "parks", "label": "Parks & Water", "label_local": "उद्यान" }
+  ],
+  "places": [
+    {
+      "id": "central-square",
+      "name": "Central Civic Square",
+      "name_local": "केंद्रीय चौक",
+      "category": "heritage",
+      "icon": "★",
+      "lat": 28.6139,
+      "lon": 77.2090,
+      "description": "Replace with curated, verified landmarks or major neighborhoods for your target city."
+    },
+    {
+      "id": "main-station",
+      "name": "Main Railway Junction",
+      "name_local": "मुख्य रेलवे स्टेशन",
+      "category": "transit",
+      "icon": "T",
+      "lat": 28.5980,
+      "lon": 77.1950,
+      "description": "Primary rail and intercity transit hub."
+    },
+    {
+      "id": "central-lake",
+      "name": "Central Lake Park",
+      "name_local": "झील उद्यान",
+      "category": "parks",
+      "icon": "P",
+      "lat": 28.6300,
+      "lon": 77.2280,
+      "description": "Urban green space and lakefront walking loop."
+    }
+  ]
+}

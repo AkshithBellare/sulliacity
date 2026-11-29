@@ -1,0 +1,38 @@
+{
+  "siteName": "City Portal",
+  "nativeName": "सिटी पोर्टल",
+  "domain": "cityportal.vercel.app",
+  "canonicalUrl": "https://cityportal.vercel.app",
+  "tagline": "Today in City: live weather, AQI, fuel & gold rates, local news, events, transit, emergency numbers, and civic atlas.",
+  "region": "Sample District, India",
+  "pinCode": "110001",
+  "locale": "en-IN",
+  "localLang": "hi",
+  "localLangLabel": "हिन्दी",
+  "currency": "INR",
+  "coordinates": {
+    "lat": 28.6139,
+    "lon": 77.2090
+  },
+  "storagePrefix": "city-portal",
+  "atlasTitle": "Civic Data Atlas",
+  "atlasShortTitle": "Data Atlas",
+  "enabledSections": {
+    "weather": true,
+    "rates": true,
+    "news": true,
+    "events": true,
+    "contacts": true,
+    "transit": true,
+    "leaders": true,
+    "civic": true,
+    "atlas": true,
+    "trivia": true,
+    "people": true,
+    "mandi": false,
+    "power": false,
+    "movies": false,
+    "wildcard1": false,
+    "wildcard2": false
+  }
+}

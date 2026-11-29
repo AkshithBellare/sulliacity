@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "regions": ["bom1"],
+  "rewrites": [
+    { "source": "/map", "destination": "/map.html" },
+    { "source": "/map/", "destination": "/map.html" },
+    { "source": "/atlas", "destination": "/atlas.html" },
+    { "source": "/atlas/", "destination": "/atlas.html" }
+  ],
+  "headers": [
+    {
+      "source": "/calendar/(.*)",
+      "headers": [{ "key": "Content-Type", "value": "text/calendar; charset=utf-8" }]
+    }
+  ],
+  "functions": {
+    "api/refresh.py": {
+      "maxDuration": 60
+    }
+  }
+}

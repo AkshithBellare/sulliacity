@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-01-01T08:00:00+05:30",
+  "region": "Sample District, India",
+  "fuel": {
+    "petrol_inr": null,
+    "diesel_inr": null,
+    "lpg_14kg_inr": null,
+    "source": ""
+  },
+  "metals": {
+    "gold_22k_10g_inr": null,
+    "gold_24k_10g_inr": null,
+    "silver_1kg_inr": null,
+    "source": ""
+  },
+  "disclaimer": "Populate via a live fuel & gold fetcher for your city."
+}
