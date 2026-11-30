@@ -1,0 +1,893 @@
+{
+  "updated_at": "2026-11-30",
+  "method": "Kannada and English Wikipedia introductions (289 articles) were reviewed, and 137 full articles were saved and read where used. They were combined with web searches, official KGIS, district and police data, and OpenStreetMap. Suddi's site wasn't used as a source, because its robots.txt blocks Anthropic's crawlers.",
+  "single_source_note": "Most biographies rely on one Wikipedia article, because searches didn't turn up a second independent source. Please have someone local check them.",
+  "conflicts": [
+    {
+      "topic": "1837 uprising leaders",
+      "note": "Wikipedia centres on Ramaiah Gowda and Appaiah Gowda; Deccan Herald also names Kalyanappa. The text calls it a shared struggle."
+    },
+    {
+      "topic": "Number of town wards",
+      "note": "Websites say 18 or 20. KGIS maps 20, so 20 is used."
+    },
+    {
+      "topic": "Taluk area and villages",
+      "note": "Kannada Wikipedia: 826.6 sq km and 41 villages. KGIS: about 720 sq km and 34 village codes. The old area is described as an older figure."
+    },
+    {
+      "topic": "Chennakeshava Temple age",
+      "note": "About 600 or 850 years, with different founders. Both ages are given."
+    },
+    {
+      "topic": "St. Brigid parish",
+      "note": "The diocese says 1936; CatholicTime says 1937. Both are given."
+    },
+    {
+      "topic": "Girish Bharadwaj",
+      "note": "About 127 bridges on Wikipedia; more than 140 in some news reports. Both are given. Bharadwaj died on 7 July 2026."
+    },
+    {
+      "topic": "Kodi Kushalappa Gowda",
+      "note": "30 or 31 May 1931 in the same article. Only the year is used."
+    },
+    {
+      "topic": "Kolambe Puttanna Gowda",
+      "note": "The article title says Puttappa but its text says Puttanna. Please check."
+    },
+    {
+      "topic": "Shashidhar Kote",
+      "note": "Left out: there are two Kalanjas, and the source doesn't say which one."
+    },
+    {
+      "topic": "Smitha Amritharaj",
+      "note": "Sampaje and Chembu are on the Kodagu border, so the location is attributed to Kannada Wikipedia."
+    },
+    {
+      "topic": "KVG Hospital emergency number",
+      "note": "Directories list different numbers, so none is shown."
+    },
+    {
+      "topic": "Jeevan Ram Sullia photo",
+      "note": "Wikimedia Commons describes the linked photo as Malayalam writer Jeevan Job Thomas, a different person. It is not used."
+    },
+    {
+      "topic": "Photos not used",
+      "note": "Guddemane Appaiah Gowda: a statue whose artwork rights are unclear. Prabhakara Shishila and Kurunji Venkataramana Gowda: too small."
+    },
+    {
+      "topic": "Deraje Seetharamaiah photo",
+      "note": "An older photo that Commons says the uploader owns and has licensed. Please check the original photographer's rights."
+    },
+    {
+      "topic": "Padmayya Gowda",
+      "note": "Left out: the source makes unproven medical claims."
+    },
+    {
+      "topic": "Aletty size",
+      "note": "Kannada Wikipedia calls it the second-largest village (16,428 acres); KGIS land area puts it first. No ranking is published."
+    },
+    {
+      "topic": "Kukke Champa Shashti dates",
+      "note": "Sources agree on 15 December 2026 as the main day, but not on when the festival starts and ends. Only the main day is listed."
+    },
+    {
+      "topic": "Samudra restaurant",
+      "note": "Wikivoyage places it inside the KSRTC stand, so its marker is on the stand. Its exact spot is not confirmed."
+    }
+  ],
+  "entries": [
+    {
+      "id": "people:girish-bharadwaj",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Girish_Bharadwaj"
+      ],
+      "link": "From Sullia, where Bharadwaj also died. The first bridge was built at Aramburu in the taluk."
+    },
+    {
+      "id": "people:kurunji-venkataramana-gowda",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kurunji_Venkataramana_Gowda"
+      ],
+      "link": "Born in what is now Sullia taluk; founded the town's largest group of colleges."
+    },
+    {
+      "id": "people:kedambadi-ramaiah-gowda",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kedambadi_Ramaiah_Gowda"
+      ],
+      "link": "Brought Sullia's farmers together and set out from Ubaradka Mittur in the taluk."
+    },
+    {
+      "id": "people:guddemane-appaiah-gowda",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Guddemane_Appaiah_Gowda"
+      ],
+      "link": "From Kodagu; a commander in the Amara Sullia uprising."
+    },
+    {
+      "id": "people:sadananda-gowda",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%A1%E0%B2%BF._%E0%B2%B5%E0%B2%BF._%E0%B2%B8%E0%B2%A6%E0%B2%BE%E0%B2%A8%E0%B2%82%E0%B2%A6_%E0%B2%97%E0%B3%8C%E0%B2%A1"
+      ],
+      "link": "Born into a family from Mandekolu in Sullia taluk; studied and practised law in Sullia."
+    },
+    {
+      "id": "people:purushottama-bilimale",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B3%81%E0%B2%B0%E0%B3%81%E0%B2%B7%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%AE_%E0%B2%AC%E0%B2%BF%E0%B2%B3%E0%B2%BF%E0%B2%AE%E0%B2%B2%E0%B3%86"
+      ],
+      "link": "Born at Panja, then in Sullia taluk; taught at a Sullia college and studied the local Gowda community."
+    },
+    {
+      "id": "people:subraya-chokkadi",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%AF_%E0%B2%9A%E0%B3%8A%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B2%BE%E0%B2%A1%E0%B2%BF"
+      ],
+      "link": "Born at Chokkadi in Sullia taluk, and taught in the taluk's schools for 39 years."
+    },
+    {
+      "id": "people:kolambe-puttanna-gowda",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%8A%E0%B2%B3%E0%B2%82%E0%B2%AC%E0%B3%86_%E0%B2%AA%E0%B3%81%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%AA%E0%B3%8D%E0%B2%AA_%E0%B2%97%E0%B3%8C%E0%B2%A1"
+      ],
+      "link": "Born at Chokkadi; retired from Sullia's Board High School in 1958."
+    },
+    {
+      "id": "people:kodi-kushalappa-gowda",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%8B%E0%B2%A1%E0%B2%BF_%E0%B2%95%E0%B3%81%E0%B2%B6%E0%B2%BE%E0%B2%B2%E0%B2%AA%E0%B3%8D%E0%B2%AA_%E0%B2%97%E0%B3%8C%E0%B2%A1"
+      ],
+      "link": "Born at Peraje in Kodagu; went to school in Sullia and later lived at Jattipalla in the town."
+    },
+    {
+      "id": "people:prabhakara-shishila",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AC%E0%B2%BF._%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%AD%E0%B2%BE%E0%B2%95%E0%B2%B0_%E0%B2%B6%E0%B2%BF%E0%B2%B6%E0%B2%BF%E0%B2%B2"
+      ],
+      "link": "Born at Kuthkunja near Panja; Wikipedia lists Kanthamangala in Ajjavara village as home."
+    },
+    {
+      "id": "people:deraje-seetharamaiah",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%A6%E0%B3%87%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%86_%E0%B2%B8%E0%B3%80%E0%B2%A4%E0%B2%BE%E0%B2%B0%E0%B2%BE%E0%B2%AE%E0%B2%AF%E0%B3%8D%E0%B2%AF"
+      ],
+      "link": "From an Aivarnadu family in Sullia taluk; lived at Chokkadi for about 15 years."
+    },
+    {
+      "id": "people:jeevan-ram-sullia",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%9C%E0%B3%80%E0%B2%B5%E0%B2%A8%E0%B3%8D_%E0%B2%B0%E0%B2%BE%E0%B2%82_%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF"
+      ],
+      "link": "Child of the Sullia Yakshagana artist Sujana Sullia; reported as president of Rangamane in the town."
+    },
+    {
+      "id": "people:bhavyashree-kulkunda",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AD%E0%B2%B5%E0%B3%8D%E0%B2%AF%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80_%E0%B2%95%E0%B3%81%E0%B2%B2%E0%B3%8D%E0%B2%95%E0%B3%81%E0%B2%82%E0%B2%A6"
+      ],
+      "link": "Born at Mandekolu in Sullia taluk; studied at Nehru Memorial College."
+    },
+    {
+      "id": "people:jayamma-chettimada",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%9C%E0%B2%AF%E0%B2%AE%E0%B3%8D%E0%B2%AE_%E0%B2%9A%E0%B3%86%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%BF%E0%B2%AE%E0%B2%BE%E0%B2%A1"
+      ],
+      "link": "Born at Uppinangady to a family from Kalamane near Jalsoor; presided over Sullia's third taluk literary conference."
+    },
+    {
+      "id": "people:chidananda-gowda",
+      "sources": [
+        "https://en.wikipedia.org/wiki/K._Chidananda_Gowda"
+      ],
+      "link": "Born at Chokkadi, near Sullia."
+    },
+    {
+      "id": "people:lakshminarayana-kajegadde",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B2%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%8D%E0%B2%AE%E0%B3%80%E0%B2%A8%E0%B2%BE%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B2%A3_%E0%B2%95%E0%B2%9C%E0%B3%86%E0%B2%97%E0%B2%A6%E0%B3%8D%E0%B2%A6%E0%B3%86"
+      ],
+      "link": "From Kajegadde in Kanakamajalu, Sullia taluk."
+    },
+    {
+      "id": "people:bhageerathi-murulya",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bhageerathi_Murulya"
+      ],
+      "link": "Represents the Sullia constituency in Karnataka's Assembly."
+    },
+    {
+      "id": "people:s-angara",
+      "sources": [
+        "https://en.wikipedia.org/wiki/S._Angara"
+      ],
+      "link": "Born in Amaramudnur, Sullia taluk; studied at Chokkadi High School."
+    },
+    {
+      "id": "people:bakila-hukrappa",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bakila_Hukrappa"
+      ],
+      "link": "Represented Sullia in the Assembly; their declared land was in Nalkur village."
+    },
+    {
+      "id": "people:ramachandra-deva",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ramachandra_Deva"
+      ],
+      "link": "Went to school at Kalmadka and Balila in Sullia taluk."
+    },
+    {
+      "id": "people:vishwanatha-badikana",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B5%E0%B2%BF%E0%B2%B6%E0%B3%8D%E0%B2%B5%E0%B2%A8%E0%B2%BE%E0%B2%A5_%E0%B2%AC%E0%B2%A6%E0%B2%BF%E0%B2%95%E0%B2%BE%E0%B2%A8"
+      ],
+      "link": "Collected Arebhashe folk tales told around Sullia."
+    },
+    {
+      "id": "people:poovappa-kaniyoor",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B3%82%E0%B2%B5%E0%B2%AA%E0%B3%8D%E0%B2%AA_%E0%B2%95%E0%B2%A3%E0%B2%BF%E0%B2%AF%E0%B3%82%E0%B2%B0%E0%B3%81"
+      ],
+      "link": "From Kaniyoor in Belthangady taluk; listed as principal of Sullia's Nehru Memorial College."
+    },
+    {
+      "id": "people:balasubrahmanya-kanjarpane",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AC%E0%B2%BE%E0%B2%B2%E0%B2%B8%E0%B3%81%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%B9%E0%B3%8D%E0%B2%AE%E0%B2%A3%E0%B3%8D%E0%B2%AF_%E0%B2%95%E0%B2%82%E0%B2%9C%E0%B2%B0%E0%B3%8D%E0%B2%AA%E0%B2%A3%E0%B3%86"
+      ],
+      "link": "Born at Kanjarpane in Sullia taluk."
+    },
+    {
+      "id": "people:smitha-amritharaj",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%8D%E0%B2%AE%E0%B2%BF%E0%B2%A4%E0%B2%BE_%E0%B2%85%E0%B2%AE%E0%B3%83%E0%B2%A4%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D"
+      ],
+      "link": "Kannada Wikipedia describes their home, in Chembu, as being in Sampaje, Sullia taluk."
+    },
+    {
+      "id": "people:sadananda-mavaji",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B2%A6%E0%B2%BE%E0%B2%A8%E0%B2%82%E0%B2%A6_%E0%B2%AE%E0%B2%BE%E0%B2%B5%E0%B2%9C%E0%B2%BF"
+      ],
+      "link": "Born at Mavaji in Mandekolu; studied law at Sullia's KVG law college."
+    },
+    {
+      "id": "people:t-g-mudoor",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%9F%E0%B2%BF.%E0%B2%9C%E0%B2%BF.%E0%B2%AE%E0%B3%81%E0%B2%A1%E0%B3%82%E0%B2%B0%E0%B3%81"
+      ],
+      "link": "Born near Adoor in Kasaragod; taught at Kalmadka and Ajjavara and led Sullia's Kannada Sahitya Parishat."
+    },
+    {
+      "id": "facts:taluk-1965",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "id": "facts:name-origin",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF"
+      ]
+    },
+    {
+      "id": "facts:many-languages",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF"
+      ]
+    },
+    {
+      "id": "facts:arebhashe-verbs",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86"
+      ]
+    },
+    {
+      "id": "facts:arebhashe-migration",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86"
+      ]
+    },
+    {
+      "id": "facts:arebhashe-radio",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86"
+      ]
+    },
+    {
+      "id": "facts:uprising-1837",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amara_Sullia_Rebellion"
+      ]
+    },
+    {
+      "id": "facts:bellare-treasury",
+      "sources": [
+        "https://www.deccanherald.com/india/karnataka/the-amara-sullia-uprising-20-years-before-1857-873485.html",
+        "https://www.udayavani.com/english-news/relief-sculptures-installed-to-memorialize-oft-forgotten-amara-sullia-revolution-of-1837"
+      ]
+    },
+    {
+      "id": "facts:aramburu-bridge",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Girish_Bharadwaj",
+        "https://en.wikipedia.org/wiki/Aramboor"
+      ]
+    },
+    {
+      "id": "facts:payaswini-course",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B2%AF%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BF%E0%B2%A8%E0%B2%BF"
+      ]
+    },
+    {
+      "id": "facts:kanthamangala-name",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%BE%E0%B2%82%E0%B2%A4%E0%B2%AE%E0%B2%82%E0%B2%97%E0%B2%B2"
+      ]
+    },
+    {
+      "id": "facts:thodikana-fish",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thodikana"
+      ]
+    },
+    {
+      "id": "facts:farm-crops",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86",
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF"
+      ]
+    },
+    {
+      "id": "facts:rubber-refugees",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF"
+      ]
+    },
+    {
+      "id": "facts:rainfall",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF"
+      ]
+    },
+    {
+      "id": "facts:highest-village",
+      "sources": [
+        "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "id": "facts:town-wards",
+      "sources": [
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "id": "facts:nmc-1976",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kurunji_Venkataramana_Gowda"
+      ]
+    },
+    {
+      "id": "facts:rangamane",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B0%E0%B2%82%E0%B2%97%E0%B2%AE%E0%B2%A8%E0%B3%86"
+      ]
+    },
+    {
+      "id": "facts:koti-chennaya",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF"
+      ]
+    },
+    {
+      "id": "facts:st-brigid-parish",
+      "sources": [
+        "https://dioceseofmangalore.com/parishes/s/sullia/",
+        "https://www.catholictime.com/catholic-life/articles/10254-history-of-st-brigid-of-ireland-church-sullia"
+      ]
+    },
+    {
+      "id": "facts:first-woman-mla",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bhageerathi_Murulya",
+        "https://en.wikipedia.org/wiki/S._Angara"
+      ]
+    },
+    {
+      "id": "map_places:chennakeshava",
+      "sources": [
+        "https://srikateeltravels.com/sullya-chennakeshava-temple/",
+        "https://www.openstreetmap.org/way/329831839"
+      ]
+    },
+    {
+      "id": "map_places:aramburu",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Girish_Bharadwaj",
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "id": "map_places:kvg-campus",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kurunji_Venkataramana_Gowda",
+        "https://www.openstreetmap.org/way/159995261"
+      ]
+    },
+    {
+      "id": "map_places:ksrtc-stand",
+      "sources": [
+        "https://www.openstreetmap.org/node/1874349312"
+      ]
+    },
+    {
+      "id": "map_places:kanthamangala-bridge",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%BE%E0%B2%82%E0%B2%A4%E0%B2%AE%E0%B2%82%E0%B2%97%E0%B2%B2",
+        "https://www.openstreetmap.org/way/159995257"
+      ]
+    },
+    {
+      "id": "map_places:st-brigid",
+      "sources": [
+        "https://dioceseofmangalore.com/parishes/s/sullia/",
+        "https://www.openstreetmap.org/node/12351718010"
+      ]
+    },
+    {
+      "id": "map_places:private-stand",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thodikana",
+        "https://www.openstreetmap.org/node/1988172137"
+      ]
+    },
+    {
+      "id": "map_places:apmc",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+        "https://www.openstreetmap.org/node/1988172132"
+      ]
+    },
+    {
+      "id": "map_places:kvg-hospital",
+      "sources": [
+        "https://en.wikipedia.org/wiki/KVG_Medical_College_and_Hospital",
+        "https://www.openstreetmap.org/node/1988172134"
+      ]
+    },
+    {
+      "id": "map_places:taluk-hospital",
+      "sources": [
+        "https://kgis.ksrsac.in/kgismaps2/rest/services",
+        "https://www.openstreetmap.org/node/7202979523"
+      ]
+    },
+    {
+      "id": "map_places:jyothi-hospital",
+      "sources": [
+        "https://www.openstreetmap.org/node/1988172138"
+      ]
+    },
+    {
+      "id": "map_places:garden-city-hospital",
+      "sources": [
+        "https://www.openstreetmap.org/node/1988172131"
+      ]
+    },
+    {
+      "id": "map_places:svm-hospital",
+      "sources": [
+        "https://www.openstreetmap.org/node/1988172136"
+      ]
+    },
+    {
+      "id": "map_places:police",
+      "sources": [
+        "https://dkpolice.karnataka.gov.in/page/Dakshina+Kannada+District+Police+Unit+Details/Police+Stations+Contact+Details/en",
+        "https://www.openstreetmap.org/node/1987115250"
+      ]
+    },
+    {
+      "id": "map_places:taluk-office",
+      "sources": [
+        "https://www.openstreetmap.org/#map=19/12.55453/75.38582"
+      ]
+    },
+    {
+      "id": "map_places:town-hall",
+      "sources": [
+        "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fsullia-town-hall-crying-speedy-2133435",
+        "https://www.openstreetmap.org/#map=19/12.55420/75.38680"
+      ]
+    },
+    {
+      "id": "map_places:court",
+      "sources": [
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "id": "map_places:bar-association",
+      "sources": [
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "id": "map_places:post-office",
+      "sources": [
+        "https://www.openstreetmap.org/node/1988177216"
+      ]
+    },
+    {
+      "id": "map_places:bsnl",
+      "sources": [
+        "https://www.openstreetmap.org/#map=19/12.55538/75.39098"
+      ]
+    },
+    {
+      "id": "map_places:pwd",
+      "sources": [
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "id": "map_places:travellers-bungalow",
+      "sources": [
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "id": "map_places:ksrtc-depot",
+      "sources": [
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "id": "map_places:nmc",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nehru_Memorial_College,_Sullia",
+        "https://www.openstreetmap.org/#map=19/12.55392/75.38245"
+      ]
+    },
+    {
+      "id": "map_places:kvg-engineering",
+      "sources": [
+        "https://en.wikipedia.org/wiki/KVG_College_of_Engineering",
+        "https://www.openstreetmap.org/#map=19/12.55402/75.38437"
+      ]
+    },
+    {
+      "id": "map_places:kvg-dental",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kurunji_Venkataramana_Gowda",
+        "https://www.openstreetmap.org/#map=19/12.55402/75.38351"
+      ]
+    },
+    {
+      "id": "map_places:kvg-polytechnic",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B2%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%8D%E0%B2%AE%E0%B3%80%E0%B2%A8%E0%B2%BE%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B2%A3_%E0%B2%95%E0%B2%9C%E0%B3%86%E0%B2%97%E0%B2%A6%E0%B3%8D%E0%B2%A6%E0%B3%86",
+        "https://www.openstreetmap.org/#map=19/12.55446/75.38067"
+      ]
+    },
+    {
+      "id": "map_places:gfgc",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+        "https://www.openstreetmap.org/node/12415665084"
+      ]
+    },
+    {
+      "id": "map_places:st-joseph",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B2%82%E0%B2%A4_%E0%B2%9C%E0%B3%8B%E0%B2%B8%E0%B3%86%E0%B2%AB%E0%B3%8D_%E0%B2%86%E0%B2%82%E0%B2%97%E0%B3%8D%E0%B2%B2_%E0%B2%AE%E0%B2%BE%E0%B2%A7%E0%B3%8D%E0%B2%AF%E0%B2%AE_%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B3%8C%E0%B2%A2%E0%B2%B6%E0%B2%BE%E0%B2%B2%E0%B3%86,_%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+        "https://www.openstreetmap.org/node/12351718009"
+      ]
+    },
+    {
+      "id": "map_places:rotary-primary",
+      "sources": [
+        "https://www.openstreetmap.org/node/1987927184"
+      ]
+    },
+    {
+      "id": "map_places:rotary-high",
+      "sources": [
+        "https://www.openstreetmap.org/node/1988160222"
+      ]
+    },
+    {
+      "id": "map_places:gandhinagar-school",
+      "sources": [
+        "https://www.openstreetmap.org/node/1987115262"
+      ]
+    },
+    {
+      "id": "map_places:vivekananda-school",
+      "sources": [
+        "https://www.openstreetmap.org/#map=19/12.58935/75.35979"
+      ]
+    },
+    {
+      "id": "map_places:durga-prasad",
+      "sources": [
+        "https://www.openstreetmap.org/node/8188039608"
+      ]
+    },
+    {
+      "id": "map_places:all-season",
+      "sources": [
+        "https://www.justdial.com/Mangalore/All-Season-Sullia/0824PX824-X824-170926185338-R3F3_BZDET",
+        "https://www.openstreetmap.org/node/1987925769"
+      ]
+    },
+    {
+      "id": "map_places:rasapaka",
+      "sources": [
+        "https://restaurant-guru.in/Sullia",
+        "https://www.openstreetmap.org/way/1546912079"
+      ]
+    },
+    {
+      "id": "map_places:southern-residency",
+      "sources": [
+        "https://www.openstreetmap.org/node/1987925676",
+        "https://www.tripadvisor.com/Tourism-g4765183-Sullia_Dakshina_Kannada_District_Karnataka-Vacations.html"
+      ]
+    },
+    {
+      "id": "map_places:junior-college-ground",
+      "sources": [
+        "https://www.openstreetmap.org/#map=19/12.56047/75.3866"
+      ]
+    },
+    {
+      "id": "map_places:tennis-ground",
+      "sources": [
+        "https://www.openstreetmap.org/#map=19/12.55907/75.38711"
+      ]
+    },
+    {
+      "id": "map_places:kvg-ground",
+      "sources": [
+        "https://www.openstreetmap.org/#map=19/12.55464/75.38204"
+      ]
+    },
+    {
+      "id": "map_places:paichar",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B2%AF%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BF%E0%B2%A8%E0%B2%BF",
+        "https://www.openstreetmap.org/#map=19/12.58265/75.38381"
+      ]
+    },
+    {
+      "id": "map_places:aletty-gp",
+      "sources": [
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "id": "map_places:sbi",
+      "sources": [
+        "https://www.openstreetmap.org/#map=19/12.55612/75.39213"
+      ]
+    },
+    {
+      "id": "map_places:karnataka-bank",
+      "sources": [
+        "https://www.openstreetmap.org/#map=19/12.56018/75.39057"
+      ]
+    },
+    {
+      "id": "people:vasantha-shetty-bellare",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B5%E0%B2%B8%E0%B2%82%E0%B2%A4_%E0%B2%B6%E0%B3%86%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%BF_%E0%B2%AC%E0%B3%86%E0%B2%B3%E0%B3%8D%E0%B2%B3%E0%B2%BE%E0%B2%B0%E0%B3%86."
+      ],
+      "link": "Family from Tanteppadi in Kalanja, Sullia taluk; presided over the taluk literary conference in 2018."
+    },
+    {
+      "id": "people:prashant-madtha",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%B6%E0%B2%BE%E0%B2%82%E0%B2%A4%E0%B3%8D_%E0%B2%AE%E0%B2%BE%E0%B2%A1%E0%B3%8D%E0%B2%A4"
+      ],
+      "link": "Born in Sullia, and studied at its Board High School."
+    },
+    {
+      "id": "people:h-m-kumaraswamy",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%8E%E0%B2%9A%E0%B3%8D.%E0%B2%8E%E0%B2%82_%E0%B2%95%E0%B3%81%E0%B2%AE%E0%B2%BE%E0%B2%B0_%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BE%E0%B2%AE%E0%B2%BF"
+      ],
+      "link": "From Sakleshpur in Hassan; taught at Sullia's Nehru Memorial College for 35 years."
+    },
+    {
+      "id": "facts:poomale-hill",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B3%82%E0%B2%AE%E0%B2%B2%E0%B3%86_%E0%B2%AC%E0%B3%86%E0%B2%9F%E0%B3%8D%E0%B2%9F"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:thodikana-name",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%A4%E0%B3%8A%E0%B2%A1%E0%B2%BF%E0%B2%95%E0%B2%BE%E0%B2%A8"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:kudekallu-house",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%81%E0%B2%A1%E0%B3%86%E0%B2%95%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%81"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:deraje-house",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%A6%E0%B3%87%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%86"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:karangolu-dance",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%B0%E0%B2%82%E0%B2%97%E0%B3%8B%E0%B2%B2%E0%B3%81_%E0%B2%95%E0%B3%81%E0%B2%A3%E0%B2%BF%E0%B2%A4"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:kudure-kola",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%81%E0%B2%A6%E0%B3%81%E0%B2%B0%E0%B3%86_%E0%B2%95%E0%B3%8B%E0%B2%B2"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:pilipanji-dance",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B2%BF%E0%B2%B2%E0%B2%BF%E0%B2%AA%E0%B2%82%E0%B2%9C%E0%B2%BF_%E0%B2%95%E0%B3%81%E0%B2%A3%E0%B2%BF%E0%B2%A4"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:arebhashe-academy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arebhashe_dialect",
+        "https://kn.wikipedia.org/wiki/%E0%B2%B2%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%8D%E0%B2%AE%E0%B3%80%E0%B2%A8%E0%B2%BE%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B2%A3_%E0%B2%95%E0%B2%9C%E0%B3%86%E0%B2%97%E0%B2%A6%E0%B3%8D%E0%B2%A6%E0%B3%86",
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B2%A6%E0%B2%BE%E0%B2%A8%E0%B2%82%E0%B2%A6_%E0%B2%AE%E0%B2%BE%E0%B2%B5%E0%B2%9C%E0%B2%BF"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:river-water",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chandragiri_River"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:forest-trees",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:steepest-area",
+      "sources": [
+        "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:built-up-ward",
+      "sources": [
+        "https://esa-worldcover.org/",
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:mandekolu-cm",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AE%E0%B2%82%E0%B2%A1%E0%B3%86%E0%B2%95%E0%B3%8B%E0%B2%B2%E0%B3%81"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:ottekola",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%92%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%86%E0%B2%95%E0%B3%8B%E0%B2%B2"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:aranthodu-name",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aranthodu",
+        "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B2%82%E0%B2%A4%E0%B3%8A%E0%B2%A1%E0%B3%81_%E0%B2%97%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%AE"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:duggaladka-name",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Duggaladka"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:nayar-kallu",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%A8%E0%B2%BE%E0%B2%AF%E0%B2%B0%E0%B3%8D_%E0%B2%95%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%81"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:kunchadka-1837",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%81%E0%B2%82%E0%B2%9A%E0%B2%A1%E0%B3%8D%E0%B2%95"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:maduvegadde",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%AE%E0%B2%BE%E0%B2%B5%E0%B2%82%E0%B2%9C%E0%B2%BF"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:siddavesa",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Siddavesa"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:jalata",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/%E0%B2%9C%E0%B2%BE%E0%B2%B2%E0%B2%BE%E0%B2%9F"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "facts:sneha-school",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sneha_Shikshana_Samsthe_Sullia"
+      ],
+      "link": "Named in the fact."
+    },
+    {
+      "id": "map_places:fire-station",
+      "sources": [
+        "https://newskarnataka.com/karnataka/mangaluru/calf-rescued-from-15-foot-deep-well-near-sonangeri-bus-stop-in-sullia/08112025/",
+        "https://www.openstreetmap.org/node/1987151036"
+      ],
+      "link": "Location: https://www.openstreetmap.org/node/1987151036"
+    },
+    {
+      "id": "map_places:santrupthi",
+      "sources": [
+        "https://restaurant-guru.in/Sullia",
+        "https://en.wikivoyage.org/wiki/Sullia"
+      ],
+      "link": "Location: https://en.wikivoyage.org/wiki/Sullia"
+    },
+    {
+      "id": "map_places:samudra",
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Sullia",
+        "https://www.openstreetmap.org/node/1874349312",
+        "https://restaurant-guru.in/Sullia"
+      ],
+      "link": "Location: https://www.openstreetmap.org/node/1874349312"
+    }
+  ],
+  "stopping_point": "On 30 November 2026, extended web searches for athletes and for scientists, doctors, entrepreneurs and artists found no more people with both a confirmed Sullia link and a usable source. The unused local Wikipedia articles already saved were reviewed for facts. Articles with no detail specific to Sullia were skipped. Two names from a Deccan Herald award list, D. G. Nadka and Pattabhirama Sullia, had no biography. Local books, school records and interviews are the best next sources."
+}

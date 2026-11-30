@@ -13,10 +13,10 @@
 Fill in before running (only `Coordinates` is strictly required):
 
 ```yaml
-coordinates: "<LAT>, <LON>"        # e.g. "12.9716, 77.5946" or "26.9124, 75.7873"
-city_name: "<OPTIONAL>"            # Auto-resolved from coordinates if omitted
-domain: "<OPTIONAL>"               # e.g. "jaipurcity.vercel.app"
-repo_url: "<OPTIONAL>"
+coordinates: "12.558159223615226, 75.39080634064011"        # e.g. "12.9716, 77.5946" or "26.9124, 75.7873"
+city_name: "Sullia"            # Auto-resolved from coordinates if omitted
+domain: "sulliacity.vercel.app"               # e.g. "jaipurcity.vercel.app"
+repo_url: "https://github.com/AkshithBellare/sulliacity"
 creator_name: "Akshith Bellare"    # Footer credit
 creator_url: "https://akshithbellare.com"
 creator_github: "https://github.com/AkshithBellare"

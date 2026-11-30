@@ -1,0 +1,57 @@
+name: Update Sullia City data
+
+on:
+  schedule:
+    # Twice a day, a few minutes past the hour to avoid GitHub's busiest times.
+    - cron: "17 1 * * *" # 6:47 am IST
+    - cron: "17 13 * * *" # 6:47 pm IST
+  push:
+    paths: ["data/events.json", "data/people.json", "data/facts.json", "data/map_places.json", "data/emergency.json", "scripts/validate_*.py"]
+  pull_request:
+    paths: ["data/events.json", "data/people.json", "data/facts.json", "data/map_places.json", "data/emergency.json", "scripts/validate_*.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-data-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/validate_events.py
+      - run: python3 scripts/validate_people.py
+      - run: python3 scripts/validate_content.py
+
+  refresh:
+    # Calls api/refresh.py on Vercel. It runs the fetchers in Mumbai and commits changed data files.
+    # Each commit makes Vercel rebuild and publish the static site.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Call the refresh endpoint
+        env:
+          VERCEL_REFRESH_URL: ${{ secrets.VERCEL_REFRESH_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -z "$VERCEL_REFRESH_URL" ] || [ -z "$CRON_SECRET" ]; then
+            echo "::warning::Data was not refreshed: add the VERCEL_REFRESH_URL and CRON_SECRET secrets (see README.md)."
+            exit 0
+          fi
+          code=$(curl -sS --max-time 75 -o result.json -w '%{http_code}' -X POST "$VERCEL_REFRESH_URL" \
+            -H "Authorization: Bearer $CRON_SECRET" -H "Accept: application/json") || { echo "::error::The refresh endpoint didn't respond."; exit 1; }
+          if [ "$code" != "200" ]; then echo "::error::The refresh endpoint returned HTTP $code."; exit 1; fi
+          jq . result.json
+          jq -r '.warnings[]? | "::warning::\(.)"' result.json
+          jq -r '.timed_out[]? | "::error::Timed out: \(.)"' result.json
+          jq -r '.errors | to_entries[]? | "::error::\(.key): \(.value)"' result.json
+          jq -e '.ok == true' result.json > /dev/null

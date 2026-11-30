@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check data/people.json: required fields, a source for every person, credits on every photo, max 50."""
+"""Check data/people.json: required fields, a source for every person, text in both languages and credits on every photo."""
 import json
 import re
 import sys
@@ -7,8 +7,8 @@ from pathlib import Path
 
 PATH = Path(__file__).resolve().parent.parent / "data" / "people.json"
 PUBLIC = PATH.parent.parent / "public"
-MAX_PEOPLE = 50
-REQUIRED = ["id", "name", "category", "field", "city_link", "bio", "contribution", "source"]
+REQUIRED = ["id", "name", "category", "field", "city_link", "bio", "contribution", "source",
+            "name_local", "field_local", "city_link_local", "bio_local", "contribution_local"]
 DATE = re.compile(r"^\d{4}(-\d{2}-\d{2})?$")
 
 
@@ -16,8 +16,6 @@ def main() -> int:
     data = json.loads(PATH.read_text(encoding="utf-8"))
     people = data.get("people", [])
     errors = []
-    if len(people) > MAX_PEOPLE:
-        errors.append(f"{len(people)} people listed; the limit is {MAX_PEOPLE}")
     seen = set()
     for i, p in enumerate(people):
         label = p.get("id") or f"#{i}"

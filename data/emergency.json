@@ -1,45 +1,109 @@
 {
-  "updated_at": "2026-01-01",
+  "updated_at": "2026-11-30",
   "contacts": [
     {
-      "name": "National Emergency Response (Police / Fire / Ambulance)",
-      "name_local": "राष्ट्रीय आपातकालीन सेवा",
+      "id": "police",
+      "name": "Police",
+      "name_local": "ಪೊಲೀಸ್",
       "category": "Emergency",
-      "phone": "112",
+      "category_local": "ತುರ್ತು",
+      "phone": "100",
       "priority": "high",
-      "notes": "Pan-India unified emergency number"
+      "notes": "",
+      "notes_local": "",
+      "sourceUrl": "https://dk.nic.in/en/helpline/",
+      "fetchedAt": "2026-11-30"
     },
     {
+      "id": "ambulance",
       "name": "Ambulance",
-      "name_local": "एम्बुलेंस",
+      "name_local": "ಆಂಬ್ಯುಲೆನ್ಸ್",
       "category": "Medical",
+      "category_local": "ವೈದ್ಯಕೀಯ",
       "phone": "108",
       "priority": "high",
-      "notes": "24x7 emergency medical ambulance"
+      "notes": "",
+      "notes_local": "",
+      "sourceUrl": "https://dk.nic.in/en/helpline/",
+      "fetchedAt": "2026-11-30"
     },
     {
-      "name": "Fire & Rescue",
-      "name_local": "अग्निशमन",
-      "category": "Fire",
+      "id": "fire",
+      "name": "Fire",
+      "name_local": "ಅಗ್ನಿಶಾಮಕ",
+      "category": "Emergency",
+      "category_local": "ತುರ್ತು",
       "phone": "101",
       "priority": "high",
-      "notes": "Fire station control room"
+      "notes": "",
+      "notes_local": "",
+      "sourceUrl": "https://dk.nic.in/en/helpline/",
+      "fetchedAt": "2026-11-30"
     },
     {
-      "name": "Women Helpline",
-      "name_local": "महिला हेल्पलाइन",
+      "id": "women",
+      "name": "Women's helpline",
+      "name_local": "ಮಹಿಳಾ ಸಹಾಯವಾಣಿ",
       "category": "Helpline",
+      "category_local": "ಸಹಾಯವಾಣಿ",
       "phone": "1091",
       "priority": "high",
-      "notes": "24x7 women safety helpline"
+      "notes": "",
+      "notes_local": "",
+      "sourceUrl": "https://dk.nic.in/en/helpline/",
+      "fetchedAt": "2026-11-30"
     },
     {
-      "name": "Childline",
-      "name_local": "चाइल्डलाइन",
+      "id": "child",
+      "name": "Child helpline",
+      "name_local": "ಮಕ್ಕಳ ಸಹಾಯವಾಣಿ",
       "category": "Helpline",
+      "category_local": "ಸಹಾಯವಾಣಿ",
       "phone": "1098",
+      "priority": "high",
+      "notes": "",
+      "notes_local": "",
+      "sourceUrl": "https://dk.nic.in/en/helpline/",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "id": "disaster",
+      "name": "District control room",
+      "name_local": "ಜಿಲ್ಲಾ ನಿಯಂತ್ರಣ ಕೊಠಡಿ",
+      "category": "Emergency",
+      "category_local": "ತುರ್ತು",
+      "phone": "1077",
+      "priority": "high",
+      "notes": "Floods, landslides and other disasters",
+      "notes_local": "ಪ್ರವಾಹ, ಭೂಕುಸಿತ ಮತ್ತು ಇತರ ವಿಪತ್ತುಗಳು",
+      "sourceUrl": "https://dk.nic.in/en/helpline/",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "id": "sullia-police",
+      "name": "Sullia Police Station",
+      "name_local": "ಸುಳ್ಯ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "category": "Emergency",
+      "category_local": "ತುರ್ತು",
+      "phone": "08257-230337",
       "priority": "normal",
-      "notes": "24x7 emergency helpline for children"
+      "notes": "Station landline",
+      "notes_local": "ಠಾಣೆಯ ಸ್ಥಿರ ದೂರವಾಣಿ",
+      "sourceUrl": "https://dkpolice.karnataka.gov.in/page/Dakshina+Kannada+District+Police+Unit+Details/Police+Stations+Contact+Details/en",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "id": "mescom",
+      "name": "MESCOM",
+      "name_local": "ಮೆಸ್ಕಾಂ",
+      "category": "City services",
+      "category_local": "ಪಟ್ಟಣ ಸೇವೆಗಳು",
+      "phone": "1912",
+      "priority": "normal",
+      "notes": "Power supply complaints",
+      "notes_local": "ವಿದ್ಯುತ್ ದೂರುಗಳು",
+      "sourceUrl": "https://dk.nic.in/en/helpline/",
+      "fetchedAt": "2026-11-30"
     }
   ]
 }

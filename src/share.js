@@ -9,7 +9,7 @@
 
 import siteConfig from '../site.config.json';
 
-const FALLBACK_ORIGIN = String(siteConfig.canonicalUrl || 'https://cityportal.example').replace(/\/+$/, '');
+const FALLBACK_ORIGIN = String(siteConfig.canonicalUrl || 'https://sulliacity.vercel.app').replace(/\/+$/, '');
 const SITE_NAME = siteConfig.siteName || 'City Portal';
 const SITE_INITIALS = SITE_NAME.split(/\s+/)
   .filter(Boolean)
@@ -19,7 +19,8 @@ const SITE_INITIALS = SITE_NAME.split(/\s+/)
 
 export function activeOrigin() {
   if (typeof window !== 'undefined' && window.location?.origin && window.location.protocol === 'https:') {
-    return window.location.origin.replace(/\/+$/, '');
+    // BASE_URL adds the folder on GitHub Pages, such as /sulliacity/.
+    return (window.location.origin + import.meta.env.BASE_URL).replace(/\/+$/, '');
   }
   return FALLBACK_ORIGIN;
 }
@@ -28,7 +29,7 @@ const DOMAIN = (() => {
   try {
     return new URL(activeOrigin()).host;
   } catch {
-    return siteConfig.domain || 'cityportal.example';
+    return siteConfig.domain || 'sulliacity.vercel.app';
   }
 })();
 
@@ -42,14 +43,14 @@ export function slugify(str) {
 
 const THEMES = {
   green: {
-    bg: '#F2F4EF',
+    bg: '#f2f5f3',
     card: '#FFFFFF',
-    border: '#DDE3DB',
-    accent: '#1B5E3F',
-    accentSoft: '#E4F0E8',
-    ink: '#15201A',
+    border: '#d8e2df',
+    accent: '#a8480f',
+    accentSoft: '#fcebdd',
+    ink: '#12211f',
     ink2: '#4A5750',
-    muted: '#66736B',
+    muted: '#5c6c69',
   },
   amber: {
     bg: '#FDF6EC',
@@ -57,9 +58,9 @@ const THEMES = {
     border: '#F3D9B5',
     accent: '#9A4D09',
     accentSoft: '#FDF1E2',
-    ink: '#15201A',
+    ink: '#12211f',
     ink2: '#4A5750',
-    muted: '#66736B',
+    muted: '#5c6c69',
   },
   red: {
     bg: '#FDF2F0',
@@ -67,9 +68,9 @@ const THEMES = {
     border: '#F5C9C4',
     accent: '#A3201A',
     accentSoft: '#FDECEA',
-    ink: '#15201A',
+    ink: '#12211f',
     ink2: '#4A5750',
-    muted: '#66736B',
+    muted: '#5c6c69',
   },
   blue: {
     bg: '#EFF3FA',
@@ -77,19 +78,19 @@ const THEMES = {
     border: '#C9D6EE',
     accent: '#2B4C8C',
     accentSoft: '#E8EEF8',
-    ink: '#15201A',
+    ink: '#12211f',
     ink2: '#4A5750',
-    muted: '#66736B',
+    muted: '#5c6c69',
   },
   trivia: {
-    bg: '#13462E',
-    card: '#1B5E3F',
-    border: '#3E7A5D',
-    accent: '#BFE0CC',
-    accentSoft: '#256E4B',
+    bg: '#823609',
+    card: '#a8480f',
+    border: '#3c8582',
+    accent: '#b9e4e0',
+    accentSoft: '#12706d',
     ink: '#FFFFFF',
-    ink2: '#DCEFE3',
-    muted: '#BFE0CC',
+    ink2: '#d9f0ee',
+    muted: '#b9e4e0',
   },
 };
 
@@ -147,7 +148,7 @@ async function renderShareCardFile(card) {
   ctx.stroke();
 
   drawRoundRect(ctx, 36, 36, 14, 558, 7);
-  ctx.fillStyle = isDark ? '#6FC79A' : t.accent;
+  ctx.fillStyle = isDark ? '#f29a5c' : t.accent;
   ctx.fill();
 
   const badgeText = String(card.badge || SITE_NAME).toUpperCase();
@@ -200,10 +201,10 @@ async function renderShareCardFile(card) {
   ctx.stroke();
 
   drawRoundRect(ctx, 88, 535, 38, 38, 10);
-  ctx.fillStyle = isDark ? '#FFFFFF' : '#1B5E3F';
+  ctx.fillStyle = isDark ? '#FFFFFF' : '#a8480f';
   ctx.fill();
   ctx.font = `800 17px ${font}`;
-  ctx.fillStyle = isDark ? '#1B5E3F' : '#FFFFFF';
+  ctx.fillStyle = isDark ? '#a8480f' : '#FFFFFF';
   ctx.textAlign = 'center';
   ctx.fillText(SITE_INITIALS, 107, 560);
 
@@ -219,7 +220,7 @@ async function renderShareCardFile(card) {
 
   const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
   if (!blob) return null;
-  const filename = `${slugify(card.title || SITE_NAME) || 'city-portal'}.png`;
+  const filename = `${slugify(card.title || SITE_NAME) || 'sullia-city'}.png`;
   return new File([blob], filename, { type: 'image/png' });
 }
 

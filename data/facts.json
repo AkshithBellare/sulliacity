@@ -1,1 +1,476 @@
-[]
+[
+  {
+    "id": "taluk-1965",
+    "fact": "Sullia became a separate taluk on 15 December 1965. Before that, it was governed as part of the wider Puttur area. When Kannada Wikipedia's older figures were recorded, the taluk covered 826.6 sq km, more than the roughly 720 sq km on KGIS's map.",
+    "fact_local": "ಸುಳ್ಯ 1965ರ ಡಿಸೆಂಬರ್ 15ರಂದು ಪ್ರತ್ಯೇಕ ತಾಲೂಕಾಯಿತು. ಅದಕ್ಕೂ ಮೊದಲು ಇದು ಪುತ್ತೂರು ಪ್ರದೇಶದ ಆಡಳಿತಕ್ಕೆ ಸೇರಿತ್ತು. ಕನ್ನಡ ವಿಕಿಪೀಡಿಯದ ಹಳೆಯ ಅಂಕಿಅಂಶದ ಪ್ರಕಾರ ತಾಲೂಕಿನ ವಿಸ್ತೀರ್ಣ 826.6 ಚ.ಕಿ.ಮೀ. ಆಗಿತ್ತು; ಈಗಿನ KGIS ನಕ್ಷೆಯಲ್ಲಿ ಅದು ಸುಮಾರು 720 ಚ.ಕಿ.ಮೀ.",
+    "category": "History",
+    "category_local": "ಇತಿಹಾಸ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "fetchedAt": "2026-11-30",
+    "moreSources": [
+      "https://kgis.ksrsac.in/kgismaps2/rest/services"
+    ]
+  },
+  {
+    "id": "name-origin",
+    "fact": "No one is certain how Sullia got its name. Kannada Wikipedia gives two explanations. One traces it to the Kannada word “suli”. The other connects it to the name of an old field, changed over time by everyday speech. It doesn't say which explanation is right.",
+    "fact_local": "ಸುಳ್ಯ ಎಂಬ ಹೆಸರು ಹೇಗೆ ಬಂತು ಎಂಬುದು ಖಚಿತವಿಲ್ಲ. ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಎರಡು ವಿವರಣೆ ನೀಡುತ್ತದೆ. ಒಂದರ ಪ್ರಕಾರ ಹೆಸರು ‘ಸುಳಿ’ ಪದದಿಂದ ಬಂದಿದೆ. ಇನ್ನೊಂದರ ಪ್ರಕಾರ ಅದು ಹಳೆಯ ಗದ್ದೆಯೊಂದರ ಹೆಸರಿನಿಂದ ಬಂದು, ಆಡುಮಾತಿನಲ್ಲಿ ಬದಲಾಗಿದೆ. ಯಾವುದು ಸರಿ ಎಂದು ಅದು ಹೇಳುವುದಿಲ್ಲ.",
+    "category": "Place names",
+    "category_local": "ಸ್ಥಳನಾಮ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "many-languages",
+    "fact": "You can hear several languages around Sullia. Kannada Wikipedia lists Arebhashe, Kannada, Tulu, Malayalam, Havyaka Kannada and Beary, and also mentions Konkani. The taluk borders Kerala and Kodagu, so its communities and languages meet in everyday life.",
+    "fact_local": "ಸುಳ್ಯದ ಸುತ್ತಮುತ್ತ ಹಲವು ಭಾಷೆಗಳು ಕೇಳಿಸುತ್ತವೆ. ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಅರೆಭಾಷೆ, ಕನ್ನಡ, ತುಳು, ಮಲಯಾಳಂ, ಹವ್ಯಕ ಕನ್ನಡ ಮತ್ತು ಬ್ಯಾರಿಯನ್ನು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ; ಕೊಂಕಣಿಯನ್ನೂ ಹೆಸರಿಸುತ್ತದೆ. ತಾಲೂಕು ಕೇರಳ ಮತ್ತು ಕೊಡಗಿನ ಗಡಿಯಲ್ಲಿರುವುದರಿಂದ ಇಲ್ಲಿ ಸಮುದಾಯಗಳು ಮತ್ತು ಭಾಷೆಗಳು ದಿನನಿತ್ಯ ಬೆರೆಯುತ್ತವೆ.",
+    "category": "Language",
+    "category_local": "ಭಾಷೆ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "arebhashe-verbs",
+    "fact": "Arebhashe often shortens Kannada verbs. “I'll go”, hoguttene in Kannada, becomes hone. “I'll come” becomes banne, and “I'll eat” becomes tindane. This may explain the name: “are” means half, as if the words had been shortened. The dialect also keeps some old Kannada words and sounds.",
+    "fact_local": "ಅರೆಭಾಷೆ ಹಲವು ಕ್ರಿಯಾಪದಗಳನ್ನು ಚಿಕ್ಕದಾಗಿಸುತ್ತದೆ. ‘ಹೋಗುತ್ತೇನೆ’ ‘ಹೋನೆ’ ಆಗುತ್ತದೆ, ‘ಬರುತ್ತೇನೆ’ ‘ಬನ್ನೆ’, ‘ತಿನ್ನುತ್ತೇನೆ’ ‘ತಿಂದನೆ’ ಆಗುತ್ತದೆ. ‘ಅರೆ’ ಎಂದರೆ ಅರ್ಧ; ಪದಗಳು ಚಿಕ್ಕದಾಗಿರುವುದರಿಂದ ಈ ಹೆಸರು ಬಂದಿರಬಹುದು. ಹಳೆಗನ್ನಡದ ಕೆಲವು ಪದಗಳು ಮತ್ತು ಧ್ವನಿಗಳು ಈ ಉಪಭಾಷೆಯಲ್ಲಿ ಇನ್ನೂ ಉಳಿದಿವೆ.",
+    "category": "Language",
+    "category_local": "ಭಾಷೆ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "arebhashe-migration",
+    "fact": "Kannada Wikipedia says that Sullia's Arebhashe-speaking Gowda community moved here from the Aigur area, in what is now Hassan. No written record gives a date or reason. Based on oral history, the article suggests this happened in the 15th or 16th century, so treat it as an estimate.",
+    "fact_local": "ಸುಳ್ಯದ ಅರೆಭಾಷೆ ಮಾತನಾಡುವ ಗೌಡ ಸಮುದಾಯ ಈಗಿನ ಹಾಸನ ಭಾಗದ ಐಗೂರಿನಿಂದ ವಲಸೆ ಬಂದಿತು ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ವಲಸೆಯ ಕಾಲ ಅಥವಾ ಕಾರಣಕ್ಕೆ ಲಿಖಿತ ದಾಖಲೆಗಳಿಲ್ಲ. ಮೌಖಿಕ ಇತಿಹಾಸದ ಆಧಾರದಲ್ಲಿ ಇದು 15–16ನೇ ಶತಮಾನದಲ್ಲಿ ನಡೆದಿರಬಹುದು ಎಂಬುದು ಅಂದಾಜು ಮಾತ್ರ.",
+    "category": "History",
+    "category_local": "ಇತಿಹಾಸ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "arebhashe-radio",
+    "fact": "Arebhashe is heard on the radio as well as at home. Kannada Wikipedia says Madikeri's All India Radio station has broadcast a daily Arebhashe bulletin at 7:45 pm, with news from Sullia and Kodagu. Radio schedules change, so check with the station before tuning in.",
+    "fact_local": "ಅರೆಭಾಷೆ ಮನೆಯಲ್ಲಷ್ಟೇ ಅಲ್ಲ, ರೇಡಿಯೊದಲ್ಲೂ ಕೇಳಿಸುತ್ತದೆ. ಮಡಿಕೇರಿ ಆಕಾಶವಾಣಿಯು ಪ್ರತಿದಿನ ರಾತ್ರಿ 7:45ಕ್ಕೆ ಅರೆಭಾಷೆಯ ಸುದ್ದಿ ಪ್ರಸಾರ ಮಾಡುತ್ತಿತ್ತು, ಅದರಲ್ಲಿ ಸುಳ್ಯ ಮತ್ತು ಕೊಡಗಿನ ಸುದ್ದಿಗಳಿದ್ದವು ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಸಮಯ ಬದಲಾಗಬಹುದು, ಆದ್ದರಿಂದ ಕೇಳುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.",
+    "category": "Language",
+    "category_local": "ಭಾಷೆ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "uprising-1837",
+    "fact": "The Amara Sullia uprising of 1837 took place 20 years before the revolt of 1857. Farmers and others from Sullia, Kodagu and Tulu Nadu fought East India Company rule after it took over Kodagu. One of the complaints was about new rules on paying taxes. The uprising is also called Kalyanappana Katakayi.",
+    "fact_local": "ಅಮರ ಸುಳ್ಯ ಹೋರಾಟ ನಡೆದದ್ದು 1837ರಲ್ಲಿ, ಅಂದರೆ 1857ರ ದಂಗೆಗಿಂತ 20 ವರ್ಷ ಮೊದಲು. ಕಂಪನಿಯು ಕೊಡಗನ್ನು ವಶಪಡಿಸಿಕೊಂಡ ನಂತರ, ಸುಳ್ಯ, ಕೊಡಗು ಮತ್ತು ತುಳುನಾಡಿನ ರೈತರು ಮತ್ತು ಇತರರು ಅದರ ಆಡಳಿತದ ವಿರುದ್ಧ ಹೋರಾಡಿದರು. ತೆರಿಗೆ ಪಾವತಿಯ ಹೊಸ ನಿಯಮಗಳೂ ಒಂದು ಕಾರಣವಾಗಿದ್ದವು. ಇದನ್ನು ‘ಕಲ್ಯಾಣಪ್ಪನ ಕಾಟಕಾಯಿ’ ಎಂದೂ ಕರೆಯುತ್ತಾರೆ.",
+    "category": "History",
+    "category_local": "ಇತಿಹಾಸ",
+    "source": "https://en.wikipedia.org/wiki/Amara_Sullia_Rebellion",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Amara_Sullia_Rebellion",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "bellare-treasury",
+    "fact": "Bellare played a key part in the 1837 uprising. Deccan Herald reports that fighters led by Kalyanappa, Kedambadi Ramegowda and others attacked the British treasury there. Udayavani's account says they came from Maduvegadde and took the treasury at Bellare Bungalow.",
+    "fact_local": "1837ರ ಹೋರಾಟದಲ್ಲಿ ಬೆಳ್ಳಾರೆಗೆ ಪ್ರಮುಖ ಪಾತ್ರವಿತ್ತು. ಕಲ್ಯಾಣಪ್ಪ, ಕೆದಂಬಾಡಿ ರಾಮೇಗೌಡ ಮತ್ತಿತರರ ನೇತೃತ್ವದ ಹೋರಾಟಗಾರರು ಅಲ್ಲಿನ ಬ್ರಿಟಿಷ್ ಖಜಾನೆಯ ಮೇಲೆ ದಾಳಿ ಮಾಡಿದರು ಎಂದು ಡೆಕ್ಕನ್ ಹೆರಾಲ್ಡ್ ವರದಿ ಮಾಡಿದೆ. ಅವರು ಮದುವೆಗದ್ದೆಯಿಂದ ಬಂದು ಬೆಳ್ಳಾರೆ ಬಂಗಲೆಯ ಖಜಾನೆಯನ್ನು ವಶಪಡಿಸಿಕೊಂಡರು ಎಂದು ಉದಯವಾಣಿ ಹೇಳುತ್ತದೆ.",
+    "category": "History",
+    "category_local": "ಇತಿಹಾಸ",
+    "source": "https://www.deccanherald.com/india/karnataka/the-amara-sullia-uprising-20-years-before-1857-873485.html",
+    "sourceUrl": "https://www.deccanherald.com/india/karnataka/the-amara-sullia-uprising-20-years-before-1857-873485.html",
+    "fetchedAt": "2026-11-30",
+    "moreSources": [
+      "https://www.udayavani.com/english-news/relief-sculptures-installed-to-memorialize-oft-forgotten-amara-sullia-revolution-of-1837"
+    ]
+  },
+  {
+    "id": "aramburu-bridge",
+    "fact": "Aramburu is known for its hanging bridge across the Payaswini. Girish Bharadwaj, an engineer from Sullia, built their first bridge there in 1989. Many more followed in remote villages across Karnataka, Kerala, Telangana and Odisha. Bharadwaj became known as the “Bridge Man of India” and received the Padma Shri in 2017.",
+    "fact_local": "ಅರಂಬೂರು ಪಯಸ್ವಿನಿಯ ತೂಗುಸೇತುವೆಗೆ ಹೆಸರುವಾಸಿ. ಸುಳ್ಯದ ಎಂಜಿನಿಯರ್ ಗಿರೀಶ್ ಭಾರದ್ವಾಜ್ 1989ರಲ್ಲಿ ತಮ್ಮ ಮೊದಲ ಸೇತುವೆಯನ್ನು ಅಲ್ಲಿ ಕಟ್ಟಿದರು. ನಂತರ ಕರ್ನಾಟಕ, ಕೇರಳ, ತೆಲಂಗಾಣ ಮತ್ತು ಒಡಿಶಾದ ದೂರದ ಹಳ್ಳಿಗಳಲ್ಲಿ ಇನ್ನೂ ಹಲವು ಸೇತುವೆಗಳನ್ನು ನಿರ್ಮಿಸಿದರು. ‘ಭಾರತದ ಸೇತುವೆ ಮನುಷ್ಯ’ ಎಂದು ಹೆಸರಾದ ಅವರಿಗೆ 2017ರಲ್ಲಿ ಪದ್ಮಶ್ರೀ ಬಂತು.",
+    "category": "Engineering",
+    "category_local": "ಎಂಜಿನಿಯರಿಂಗ್",
+    "source": "https://en.wikipedia.org/wiki/Girish_Bharadwaj",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Girish_Bharadwaj",
+    "fetchedAt": "2026-11-30",
+    "moreSources": [
+      "https://en.wikipedia.org/wiki/Aramboor"
+    ]
+  },
+  {
+    "id": "payaswini-course",
+    "fact": "The Payaswini rises in the Western Ghats in Kodagu. It flows past Aranthodu, Sullia, Paichar and Jalsoor before entering Kerala, where it's called the Chandragiri. Kannada Wikipedia calls it the largest river in Kasaragod district. Historically, it was seen as a boundary between Tulu- and Malayalam-speaking areas.",
+    "fact_local": "ಪಯಸ್ವಿನಿ ನದಿ ಕೊಡಗಿನ ಪಶ್ಚಿಮ ಘಟ್ಟದಲ್ಲಿ ಹುಟ್ಟುತ್ತದೆ. ಅರಂತೋಡು, ಸುಳ್ಯ, ಪೈಚಾರ್ ಮತ್ತು ಜಾಲ್ಸೂರು ಮೂಲಕ ಹರಿದು ಕೇರಳ ಸೇರುತ್ತದೆ. ಅಲ್ಲಿ ಇದರ ಹೆಸರು ಚಂದ್ರಗಿರಿ. ಇದು ಕಾಸರಗೋಡು ಜಿಲ್ಲೆಯ ಅತಿದೊಡ್ಡ ನದಿ ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಹಿಂದೆ ಇದನ್ನು ತುಳು ಮತ್ತು ಮಲಯಾಳಂ ಪ್ರದೇಶಗಳ ನಡುವಿನ ಗಡಿ ಎಂದು ಪರಿಗಣಿಸಲಾಗಿತ್ತು.",
+    "category": "Geography",
+    "category_local": "ಭೂಗೋಳ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B2%AF%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BF%E0%B2%A8%E0%B2%BF",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B2%AF%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BF%E0%B2%A8%E0%B2%BF",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "kanthamangala-name",
+    "fact": "Kanthamangala and Beeramangala face each other across the Payaswini. A local tradition links the names to Kantha and Beera, twin brothers remembered as warriors. Kannada Wikipedia suggests another meaning: “mangala” could have meant a place supplying soldiers who guarded a fort.",
+    "fact_local": "ಕಾಂತಮಂಗಲ ಮತ್ತು ಬೀರಮಂಗಲ ಪಯಸ್ವಿನಿಯ ಎರಡು ದಡಗಳಲ್ಲಿ ಎದುರುಬದುರಾಗಿವೆ. ವೀರರೆಂದು ನೆನಪಿಸಿಕೊಳ್ಳುವ ಕಾಂತ ಮತ್ತು ಬೀರ ಎಂಬ ಅವಳಿ ಸಹೋದರರಿಂದ ಈ ಹೆಸರುಗಳು ಬಂದವು ಎಂಬ ಪ್ರತೀತಿ ಇದೆ. ‘ಮಂಗಲ’ ಎಂದರೆ ಕೋಟೆ ಕಾಯುವ ಸೈನಿಕರಿಗೆ ಬೇಕಾದ ಸೌಕರ್ಯಗಳಿದ್ದ ಸ್ಥಳವೂ ಆಗಿರಬಹುದು ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ.",
+    "category": "Place names",
+    "category_local": "ಸ್ಥಳನಾಮ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%BE%E0%B2%82%E0%B2%A4%E0%B2%AE%E0%B2%82%E0%B2%97%E0%B2%B2",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%BE%E0%B2%82%E0%B2%A4%E0%B2%AE%E0%B2%82%E0%B2%97%E0%B2%B2",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "thodikana-fish",
+    "fact": "At Thodikana's Mallikarjuna temple, visitors traditionally feed raw rice to fish in a nearby pool. Killing the fish is forbidden. Wikipedia says the temple was probably built in the 13th century. Devaragundi waterfall is about 1.5 km away, so the two are easy to visit together.",
+    "fact_local": "ತೊಡಿಕಾನದ ಮಲ್ಲಿಕಾರ್ಜುನ ದೇವಸ್ಥಾನದ ಬಳಿಯ ಗುಂಡಿಯಲ್ಲಿರುವ ಮೀನುಗಳಿಗೆ ಭಕ್ತರು ಅಕ್ಕಿ ಹಾಕುವುದು ವಾಡಿಕೆ. ಮೀನುಗಳನ್ನು ಕೊಲ್ಲುವಂತಿಲ್ಲ. ದೇವಸ್ಥಾನ ಬಹುಶಃ 13ನೇ ಶತಮಾನದ್ದು ಎಂದು ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ದೇವರಗುಂಡಿ ಜಲಪಾತ ಸುಮಾರು 1.5 ಕಿ.ಮೀ. ದೂರದಲ್ಲಿದೆ, ಆದ್ದರಿಂದ ಎರಡನ್ನೂ ಒಟ್ಟಿಗೆ ನೋಡಬಹುದು.",
+    "category": "Faith",
+    "category_local": "ಧಾರ್ಮಿಕ",
+    "source": "https://en.wikipedia.org/wiki/Thodikana",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thodikana",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "farm-crops",
+    "fact": "Areca nut is one of the many cash crops grown around Sullia. Kannada Wikipedia also lists coconut, cashew, cocoa, betel leaf, pepper, ginger, cardamom, banana and mango, but names paddy as the main food crop. It says better areca prices in the 1970s and 1980s helped Sullia develop.",
+    "fact_local": "ಸುಳ್ಯದ ಸುತ್ತ ಬೆಳೆಯುವ ಹಲವು ವಾಣಿಜ್ಯ ಬೆಳೆಗಳಲ್ಲಿ ಅಡಿಕೆಯೂ ಒಂದು. ತೆಂಗು, ಗೋಡಂಬಿ, ಕೋಕೋ, ವೀಳ್ಯದೆಲೆ, ಕಾಳುಮೆಣಸು, ಶುಂಠಿ, ಏಲಕ್ಕಿ, ಬಾಳೆ ಮತ್ತು ಮಾವನ್ನೂ ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ; ಭತ್ತವನ್ನು ಮುಖ್ಯ ಬೆಳೆ ಎನ್ನುತ್ತದೆ. 1970–80ರ ದಶಕದಲ್ಲಿ ಅಡಿಕೆಗೆ ಒಳ್ಳೆಯ ಮಾರುಕಟ್ಟೆ ಸಿಕ್ಕಿದ್ದು ಸುಳ್ಯದ ಬೆಳವಣಿಗೆಗೆ ನೆರವಾಯಿತು.",
+    "category": "Farming",
+    "category_local": "ಕೃಷಿ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B3%86%E0%B2%AD%E0%B2%BE%E0%B2%B7%E0%B3%86",
+    "fetchedAt": "2026-11-30",
+    "moreSources": [
+      "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF"
+    ]
+  },
+  {
+    "id": "rubber-refugees",
+    "fact": "Some of Sullia's rubber plantations have a link to Sri Lanka. Kannada Wikipedia says refugees from there were given homes in the area, and rubber plantations were set up to give them work. It records 4,390 hectares of rubber, but doesn't give a year for that figure.",
+    "fact_local": "ಸುಳ್ಯದ ಕೆಲವು ರಬ್ಬರ್ ತೋಟಗಳಿಗೆ ಶ್ರೀಲಂಕಾದ ನಂಟಿದೆ. ಅಲ್ಲಿಂದ ಬಂದ ನಿರಾಶ್ರಿತರಿಗೆ ಇಲ್ಲಿ ವಸತಿ ನೀಡಿ, ಉದ್ಯೋಗಕ್ಕಾಗಿ ರಬ್ಬರ್ ತೋಟಗಳನ್ನು ಬೆಳೆಸಲಾಯಿತು ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. 4,390 ಹೆಕ್ಟೇರ್ ರಬ್ಬರ್ ತೋಟವಿತ್ತು ಎಂದು ಅದು ದಾಖಲಿಸಿದೆ, ಆದರೆ ಆ ಅಂಕಿಯ ವರ್ಷವನ್ನು ಹೇಳಿಲ್ಲ.",
+    "category": "History",
+    "category_local": "ಇತಿಹಾಸ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "rainfall",
+    "fact": "Sullia gets a lot of rain. Kannada Wikipedia gives the taluk's average as 4,981.7 mm a year. That's nearly five metres. The Western Ghats rise in the east, while the west has slopes and farmland. The taluk can still feel hot and humid for much of the year.",
+    "fact_local": "ಸುಳ್ಯದಲ್ಲಿ ಮಳೆ ಹೆಚ್ಚು. ತಾಲೂಕಿನ ವಾರ್ಷಿಕ ಸರಾಸರಿ ಮಳೆ 4,981.7 ಮಿ.ಮೀ. ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಅಂದರೆ ಸುಮಾರು ಐದು ಮೀಟರ್. ಪೂರ್ವದಲ್ಲಿ ಪಶ್ಚಿಮ ಘಟ್ಟ, ಪಶ್ಚಿಮದಲ್ಲಿ ಇಳಿಜಾರು ಮತ್ತು ಕೃಷಿಭೂಮಿ ಇದೆ. ಆದರೂ ವರ್ಷದ ಬಹುಕಾಲ ಸೆಕೆ ಇರುತ್ತದೆ.",
+    "category": "Nature",
+    "category_local": "ಪ್ರಕೃತಿ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "highest-village",
+    "fact": "Madappady has the highest average height of the taluk's 34 village areas, at about 359 metres. Jalsoor has the lowest, at about 112 metres. We worked these out from Copernicus satellite data and KGIS boundaries. Tree tops count towards the height, so forested areas may seem a little higher.",
+    "fact_local": "ತಾಲೂಕಿನ 34 ಗ್ರಾಮ ಪ್ರದೇಶಗಳಲ್ಲಿ ಮಡಪ್ಪಾಡಿಯ ಸರಾಸರಿ ಎತ್ತರ ಅತಿ ಹೆಚ್ಚು, ಸುಮಾರು 359 ಮೀಟರ್. ಜಾಲ್ಸೂರಿನದು ಅತಿ ಕಡಿಮೆ, ಸುಮಾರು 112 ಮೀಟರ್. ಕೋಪರ್ನಿಕಸ್ ಉಪಗ್ರಹ ಮಾಹಿತಿ ಮತ್ತು KGIS ಗಡಿಗಳಿಂದ ಇದನ್ನು ಲೆಕ್ಕ ಹಾಕಿದ್ದೇವೆ. ಮರಗಳ ಎತ್ತರವೂ ಸೇರುವುದರಿಂದ ಕಾಡು ಪ್ರದೇಶಗಳು ಸ್ವಲ್ಪ ಎತ್ತರವಾಗಿ ಕಾಣಬಹುದು.",
+    "category": "Geography",
+    "category_local": "ಭೂಗೋಳ",
+    "source": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+    "sourceUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+    "fetchedAt": "2026-11-30",
+    "moreSources": [
+      "https://kgis.ksrsac.in/kgismaps2/rest/services"
+    ]
+  },
+  {
+    "id": "town-wards",
+    "fact": "KGIS, Karnataka's official map service, shows 20 wards in Sullia town. Other websites say there are 18 or 20, so this site uses the official map. Several wards are named after familiar areas, including Boodu, Kerpala, Kurunjibhag, Jattipalla and Halegate.",
+    "fact_local": "ಕರ್ನಾಟಕದ ಅಧಿಕೃತ ನಕ್ಷಾ ಸೇವೆಯಾದ KGIS ಪ್ರಕಾರ ಸುಳ್ಯ ಪಟ್ಟಣದಲ್ಲಿ 20 ವಾರ್ಡ್‌ಗಳಿವೆ. ಬೇರೆ ಜಾಲತಾಣಗಳು 18 ಅಥವಾ 20 ಎನ್ನುತ್ತವೆ, ಆದ್ದರಿಂದ ಇಲ್ಲಿ ಅಧಿಕೃತ ನಕ್ಷೆಯನ್ನು ಬಳಸಿದ್ದೇವೆ. ಬೂಡು, ಕೇರ್ಪಳ, ಕುರುಂಜಿಬಾಗ್, ಜಟ್ಟಿಪಳ್ಳ ಮತ್ತು ಹಳೆಗೇಟು ಮುಂತಾದ ಪರಿಚಿತ ಪ್ರದೇಶಗಳ ಹೆಸರುಗಳು ಕೆಲವು ವಾರ್ಡ್‌ಗಳಿಗಿವೆ.",
+    "category": "Geography",
+    "category_local": "ಭೂಗೋಳ",
+    "source": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+    "sourceUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "nmc-1976",
+    "fact": "Nehru Memorial College at Kurunjibhag was the first college opened by the Academy of Liberal Education, set up in 1976. The academy later added engineering, medical, dental, Ayurveda, nursing, law and teacher-training colleges. Together, they helped make this small town a centre for education.",
+    "fact_local": "ಕುರುಂಜಿಬಾಗ್‌ನ ನೆಹರು ಸ್ಮಾರಕ ಮಹಾವಿದ್ಯಾಲಯ, 1976ರಲ್ಲಿ ಸ್ಥಾಪನೆಯಾದ ಅಕಾಡೆಮಿ ಆಫ್ ಲಿಬರಲ್ ಎಜುಕೇಶನ್‌ನ ಮೊದಲ ಕಾಲೇಜು. ಮುಂದೆ ಎಂಜಿನಿಯರಿಂಗ್, ವೈದ್ಯಕೀಯ, ದಂತ ವೈದ್ಯಕೀಯ, ಆಯುರ್ವೇದ, ನರ್ಸಿಂಗ್, ಕಾನೂನು ಮತ್ತು ಶಿಕ್ಷಕರ ತರಬೇತಿ ಕಾಲೇಜುಗಳು ಸೇರಿದವು. ಇವು ಈ ಸಣ್ಣ ಪಟ್ಟಣವನ್ನು ಶಿಕ್ಷಣ ಕೇಂದ್ರವಾಗಿಸಲು ನೆರವಾದವು.",
+    "category": "Education",
+    "category_local": "ಶಿಕ್ಷಣ",
+    "source": "https://en.wikipedia.org/wiki/Kurunji_Venkataramana_Gowda",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kurunji_Venkataramana_Gowda",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "rangamane",
+    "fact": "Rangamane is a theatre group and arts centre founded by the director Jeevan Ram Sullia. It has a round rehearsal space called Sujana Ranga Kutira, full of props, instruments and masks. Scenes of a fair decorate its iron gate. It aims to keep traditions such as Yakshagana, Kambala and Nagamandala alive.",
+    "fact_local": "ರಂಗಮನೆ ನಿರ್ದೇಶಕ ಜೀವನ್ ರಾಂ ಸುಳ್ಯ ಸ್ಥಾಪಿಸಿದ ರಂಗತಂಡ ಮತ್ತು ಕಲಾಕೇಂದ್ರ. ಇಲ್ಲಿ ‘ಸುಜನಾ ರಂಗ ಕುಟೀರ’ ಎಂಬ ವೃತ್ತಾಕಾರದ ತಾಲೀಮು ಸ್ಥಳವಿದೆ. ರಂಗಪರಿಕರಗಳು ಮತ್ತು ವಾದ್ಯಗಳಿವೆ, ಕಬ್ಬಿಣದ ಗೇಟಿನ ಮೇಲೆ ಜಾತ್ರೆಯ ದೃಶ್ಯಗಳಿವೆ. ಯಕ್ಷಗಾನ, ಕಂಬಳ ಮತ್ತು ನಾಗಮಂಡಲದಂತಹ ಸಂಪ್ರದಾಯಗಳನ್ನು ಉಳಿಸುವುದು ಇದರ ಉದ್ದೇಶ.",
+    "category": "Culture",
+    "category_local": "ಸಂಸ್ಕೃತಿ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%B0%E0%B2%82%E0%B2%97%E0%B2%AE%E0%B2%A8%E0%B3%86",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B0%E0%B2%82%E0%B2%97%E0%B2%AE%E0%B2%A8%E0%B3%86",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "koti-chennaya",
+    "fact": "Enmur, the place connected with the twin heroes Koti and Chennaya, is described on Kannada Wikipedia as being in Sullia taluk. Their story is one of the best-known tales in Tulu Nadu. Taluk boundaries have changed since some sources were written, so check the route before you travel.",
+    "fact_local": "ತುಳುನಾಡಿನ ವೀರ ಅವಳಿಗಳಾದ ಕೋಟಿ-ಚೆನ್ನಯರ ಊರು ಎಣ್ಮೂರು ಸುಳ್ಯ ತಾಲೂಕಿನಲ್ಲಿದೆ ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಅವರ ಕಥೆ ತುಳುನಾಡಿನಲ್ಲಿ ಬಹಳ ಪ್ರಸಿದ್ಧ. ಕೆಲವು ಮೂಲಗಳು ಪ್ರಕಟವಾದ ನಂತರ ತಾಲೂಕು ಗಡಿಗಳು ಬದಲಾಗಿವೆ, ಆದ್ದರಿಂದ ಹೋಗುವ ಮೊದಲು ದಾರಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+    "category": "Culture",
+    "category_local": "ಸಂಸ್ಕೃತಿ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "st-brigid-parish",
+    "fact": "St. Brigid of Ireland parish was once part of Puttur's parish. The Diocese of Mangalore says it became separate in 1936, while CatholicTime says 1937. Its first parish priest, Fr A. M. Camisa, had settled in Sullia to work with the Koraga community. The parish opened a primary school in 1951.",
+    "fact_local": "ಸಂತ ಬ್ರಿಜಿದ್ ಚರ್ಚ್ ಹಿಂದೆ ಪುತ್ತೂರಿನ ಚರ್ಚ್ ವ್ಯಾಪ್ತಿಗೆ ಸೇರಿತ್ತು. ಅದು 1936ರಲ್ಲಿ ಪ್ರತ್ಯೇಕವಾಯಿತು ಎಂದು ಮಂಗಳೂರು ಧರ್ಮಪ್ರಾಂತ್ಯ ಹೇಳಿದರೆ, ಕ್ಯಾಥೋಲಿಕ್ ಟೈಮ್ 1937 ಎನ್ನುತ್ತದೆ. ಮೊದಲ ಧರ್ಮಗುರು ಫಾ. ಎ. ಎಂ. ಕಮಿಸ್ಸ, ಕೊರಗ ಸಮುದಾಯದೊಂದಿಗೆ ಕೆಲಸ ಮಾಡಲು ಸುಳ್ಯಕ್ಕೆ ಬಂದಿದ್ದರು. ಚರ್ಚ್ 1951ರಲ್ಲಿ ಪ್ರಾಥಮಿಕ ಶಾಲೆ ಆರಂಭಿಸಿತು.",
+    "category": "Faith",
+    "category_local": "ಧಾರ್ಮಿಕ",
+    "source": "https://dioceseofmangalore.com/parishes/s/sullia/",
+    "sourceUrl": "https://dioceseofmangalore.com/parishes/s/sullia/",
+    "fetchedAt": "2026-11-30",
+    "moreSources": [
+      "https://www.catholictime.com/catholic-life/articles/10254-history-of-st-brigid-of-ireland-church-sullia"
+    ]
+  },
+  {
+    "id": "first-woman-mla",
+    "fact": "In 2023, Bhageerathi Murulya became the first woman elected to Karnataka's Assembly from Sullia. Wikipedia also calls her the first Dalit woman elected from coastal Karnataka. She succeeded S. Angara, who had represented the constituency for six terms since 1994. Before that, she worked as a tailor and a teacher.",
+    "fact_local": "2023ರಲ್ಲಿ ಭಾಗೀರಥಿ ಮುರುಳ್ಯ ಸುಳ್ಯದಿಂದ ಕರ್ನಾಟಕ ವಿಧಾನಸಭೆಗೆ ಆಯ್ಕೆಯಾದ ಮೊದಲ ಮಹಿಳೆಯಾದರು. ಕರಾವಳಿ ಕರ್ನಾಟಕದಿಂದ ಆಯ್ಕೆಯಾದ ಮೊದಲ ದಲಿತ ಮಹಿಳೆ ಎಂದೂ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. 1994ರಿಂದ ಆರು ಅವಧಿ ಶಾಸಕರಾಗಿದ್ದ ಎಸ್. ಅಂಗಾರ ಅವರ ನಂತರ ಅವರು ಆಯ್ಕೆಯಾದರು. ಅದಕ್ಕೂ ಮೊದಲು ಟೈಲರ್ ಮತ್ತು ಶಿಕ್ಷಕಿಯಾಗಿದ್ದರು.",
+    "category": "History",
+    "category_local": "ಇತಿಹಾಸ",
+    "source": "https://en.wikipedia.org/wiki/Bhageerathi_Murulya",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bhageerathi_Murulya",
+    "fetchedAt": "2026-11-30",
+    "moreSources": [
+      "https://en.wikipedia.org/wiki/S._Angara"
+    ]
+  },
+  {
+    "id": "poomale-hill",
+    "fact": "Look east from Sullia town and you can see Poomale, a forested hill in Ubaradka Mittur. Kannada Wikipedia gives two explanations for its name: it's covered in flowers, or poo, or it's named after Poomani, one of the spirits worshipped in Ubaradka.",
+    "fact_local": "ಸುಳ್ಯ ಪಟ್ಟಣದಿಂದ ಪೂರ್ವಕ್ಕೆ ನೋಡಿದರೆ ಉಬರಡ್ಕ ಮಿತ್ತೂರಿನ ಕಾಡು ತುಂಬಿದ ಪೂಮಲೆ ಬೆಟ್ಟ ಕಾಣುತ್ತದೆ. ಹೆಸರಿಗೆ ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಎರಡು ಕಾರಣ ನೀಡುತ್ತದೆ: ಬೆಟ್ಟದಲ್ಲಿರುವ ಹೂವುಗಳು (ಪೂ), ಅಥವಾ ಉಬರಡ್ಕದಲ್ಲಿ ಆರಾಧಿಸುವ ಪೂಮಾಣಿ ದೈವ.",
+    "category": "Place names",
+    "category_local": "ಸ್ಥಳನಾಮ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B3%82%E0%B2%AE%E0%B2%B2%E0%B3%86_%E0%B2%AC%E0%B3%86%E0%B2%9F%E0%B3%8D%E0%B2%9F",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B3%82%E0%B2%AE%E0%B2%B2%E0%B3%86_%E0%B2%AC%E0%B3%86%E0%B2%9F%E0%B3%8D%E0%B2%9F",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "thodikana-name",
+    "fact": "Thodikana's name is said to describe its setting. Kannada Wikipedia traces it to “Tadikana”: tadi means foothills and kana means forest. Over time, everyday speech turned it into Thodikana. The village is about 6 km from Aranthodu, among hills and areca, coconut and banana farms.",
+    "fact_local": "ತೊಡಿಕಾನದ ಹೆಸರು ಅದರ ಪರಿಸರವನ್ನೇ ಹೇಳುತ್ತದೆ ಎನ್ನಲಾಗಿದೆ. ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಪ್ರಕಾರ ‘ತಡಿ’ ಎಂದರೆ ತಪ್ಪಲು, ‘ಕಾನ’ ಎಂದರೆ ಕಾಡು. ‘ತಡಿಕಾನ’ ಆಡುಮಾತಿನಲ್ಲಿ ತೊಡಿಕಾನವಾಯಿತು. ಅರಂತೋಡಿನಿಂದ ಸುಮಾರು 6 ಕಿ.ಮೀ. ದೂರದ ಈ ಊರು ಬೆಟ್ಟ ಮತ್ತು ಅಡಿಕೆ, ತೆಂಗು, ಬಾಳೆ ತೋಟಗಳ ನಡುವೆ ಇದೆ.",
+    "category": "Place names",
+    "category_local": "ಸ್ಥಳನಾಮ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%A4%E0%B3%8A%E0%B2%A1%E0%B2%BF%E0%B2%95%E0%B2%BE%E0%B2%A8",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%A4%E0%B3%8A%E0%B2%A1%E0%B2%BF%E0%B2%95%E0%B2%BE%E0%B2%A8",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "kudekallu-house",
+    "fact": "The Kudekallu family's ancestral house, or ainmane, is in Aletty. The traditional four-section house once had a thatched roof, which was replaced with Mangalore tiles in 1952. In 1997, its mud walls were rebuilt in stone without pulling the house down. It's also a place of family worship.",
+    "fact_local": "ಕುಡೆಕಲ್ಲು ಮನೆತನದ ಐನ್‌ಮನೆ ಆಲೆಟ್ಟಿಯಲ್ಲಿದೆ. ನಾಲ್ಕಂಕಣದ ಈ ಸಾಂಪ್ರದಾಯಿಕ ಮನೆಗೆ ಮೊದಲು ಹುಲ್ಲಿನ ಛಾವಣಿಯಿತ್ತು; 1952ರಲ್ಲಿ ಮಂಗಳೂರು ಹೆಂಚು ಹಾಕಲಾಯಿತು. 1997ರಲ್ಲಿ ಮನೆಯನ್ನು ಕೆಡವದೆ ಮಣ್ಣಿನ ಗೋಡೆಗಳ ಬದಲು ಕಲ್ಲಿನ ಗೋಡೆ ಕಟ್ಟಲಾಯಿತು. ಇದು ಮನೆತನದ ಆರಾಧನಾ ಕೇಂದ್ರವೂ ಹೌದು.",
+    "category": "Culture",
+    "category_local": "ಸಂಸ್ಕೃತಿ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%81%E0%B2%A1%E0%B3%86%E0%B2%95%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%81",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%81%E0%B2%A1%E0%B3%86%E0%B2%95%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%81",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "deraje-house",
+    "fact": "About 4 km from Aranthodu, an old Deraje house keeps a traditional four-part layout, with doors on all four sides. Kannada Wikipedia says Ramaiah Gowda built it about a century ago, with mud walls and a thatched roof. Roof tiles came later, and the house now has stone walls.",
+    "fact_local": "ಅರಂತೋಡಿನಿಂದ ಸುಮಾರು 4 ಕಿ.ಮೀ. ದೂರದ ದೇರಾಜೆಯ ಹಳೆಯ ನಾಲ್ಕು ಸೂತ್ರದ ಮನೆಗೆ ನಾಲ್ಕೂ ದಿಕ್ಕಿನಿಂದ ಬಾಗಿಲುಗಳಿವೆ. ಸುಮಾರು ನೂರು ವರ್ಷಗಳ ಹಿಂದೆ ರಾಮಯ್ಯ ಗೌಡರು ಮಣ್ಣಿನ ಗೋಡೆ, ಹುಲ್ಲಿನ ಛಾವಣಿಯೊಂದಿಗೆ ಇದನ್ನು ಕಟ್ಟಿಸಿದರು ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ನಂತರ ಹೆಂಚು ಬಂತು; ಈಗ ಕಲ್ಲಿನ ಗೋಡೆಗಳಿವೆ.",
+    "category": "Culture",
+    "category_local": "ಸಂಸ್ಕೃತಿ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%A6%E0%B3%87%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%86",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%A6%E0%B3%87%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%86",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "karangolu-dance",
+    "fact": "Karangolu is a harvest-season dance in Sullia and other parts of Tulu Nadu. Kannada Wikipedia says it takes place in early April, on the day before the Suggi full moon. It's performed by the Adi Dravida community, whose close connection to farming is part of the tradition.",
+    "fact_local": "ಕರಂಗೋಲು ಸುಳ್ಯ ಮತ್ತು ತುಳುನಾಡಿನ ಇತರ ಭಾಗಗಳ ಸುಗ್ಗಿ ಕಾಲದ ಕುಣಿತ. ಏಪ್ರಿಲ್ ಮೊದಲ ವಾರ, ಸುಗ್ಗಿ ಹುಣ್ಣಿಮೆಯ ಹಿಂದಿನ ದಿನ ಇದು ನಡೆಯುತ್ತದೆ ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಇದನ್ನು ಆದಿದ್ರಾವಿಡ ಸಮುದಾಯ ನಡೆಸುತ್ತದೆ; ಕೃಷಿಯೊಂದಿಗಿನ ಅವರ ನಿಕಟ ಸಂಬಂಧ ಈ ಸಂಪ್ರದಾಯದ ಭಾಗ.",
+    "category": "Culture",
+    "category_local": "ಸಂಸ್ಕೃತಿ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%B0%E0%B2%82%E0%B2%97%E0%B3%8B%E0%B2%B2%E0%B3%81_%E0%B2%95%E0%B3%81%E0%B2%A3%E0%B2%BF%E0%B2%A4",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%B0%E0%B2%82%E0%B2%97%E0%B3%8B%E0%B2%B2%E0%B3%81_%E0%B2%95%E0%B3%81%E0%B2%A3%E0%B2%BF%E0%B2%A4",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "kudure-kola",
+    "fact": "Kudure Kola is a form of worship and folk performance found in Sullia, Puttur and Bantwal taluks. Performed by the Nalike community before the Suggi season, it's part of the farming year. Kandada Kori, another field tradition, marks the day the fields are fully ploughed for sowing.",
+    "fact_local": "ಕುದುರೆ ಕೋಲ ಸುಳ್ಯ, ಪುತ್ತೂರು ಮತ್ತು ಬಂಟ್ವಾಳ ತಾಲೂಕುಗಳ ಆರಾಧನಾ ಪದ್ಧತಿ ಮತ್ತು ಜಾನಪದ ಕಲೆ. ನಲಿಕೆ ಸಮುದಾಯದವರು ಸುಗ್ಗಿಗೆ ಮೊದಲು ನಡೆಸುವ ಇದು ಕೃಷಿ ಚಟುವಟಿಕೆಗಳೊಂದಿಗೆ ಬೆರೆತಿದೆ. ಬಿತ್ತನೆಗಾಗಿ ಗದ್ದೆ ಉಳುಮೆ ಪೂರ್ಣಗೊಳ್ಳುವ ದಿನವನ್ನು ‘ಕಂಡದ ಕೋರಿ’ ಎನ್ನುತ್ತಾರೆ.",
+    "category": "Culture",
+    "category_local": "ಸಂಸ್ಕೃತಿ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%81%E0%B2%A6%E0%B3%81%E0%B2%B0%E0%B3%86_%E0%B2%95%E0%B3%8B%E0%B2%B2",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%81%E0%B2%A6%E0%B3%81%E0%B2%B0%E0%B3%86_%E0%B2%95%E0%B3%8B%E0%B2%B2",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "pilipanji-dance",
+    "fact": "Pili means tiger and panji means pig in Tulu. Pilipanji, a dance of worship, features both animals. Kannada Wikipedia says it's performed in some villages at the foot of the Ghats in Sullia, Puttur and Belthangady taluks. The Mogera community performs it for a week from the Suggi full moon.",
+    "fact_local": "ತುಳುವಿನಲ್ಲಿ ‘ಪಿಲಿ’ ಎಂದರೆ ಹುಲಿ, ‘ಪಂಜಿ’ ಎಂದರೆ ಹಂದಿ. ಈ ಎರಡು ವೇಷಗಳಿರುವ ಪಿಲಿಪಂಜಿ ಒಂದು ಆರಾಧನಾ ಕುಣಿತ. ಸುಳ್ಯ, ಪುತ್ತೂರು ಮತ್ತು ಬೆಳ್ತಂಗಡಿ ತಾಲೂಕುಗಳ ಘಟ್ಟದ ತಪ್ಪಲಿನ ಕೆಲವು ಗ್ರಾಮಗಳಲ್ಲಿ ಇದು ನಡೆಯುತ್ತದೆ ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಮೊಗೇರ ಸಮುದಾಯದವರು ಸುಗ್ಗಿ ಹುಣ್ಣಿಮೆಯಿಂದ ಒಂದು ವಾರ ಇದನ್ನು ನಡೆಸುತ್ತಾರೆ.",
+    "category": "Culture",
+    "category_local": "ಸಂಸ್ಕೃತಿ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B2%BF%E0%B2%B2%E0%B2%BF%E0%B2%AA%E0%B2%82%E0%B2%9C%E0%B2%BF_%E0%B2%95%E0%B3%81%E0%B2%A3%E0%B2%BF%E0%B2%A4",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B2%BF%E0%B2%B2%E0%B2%BF%E0%B2%AA%E0%B2%82%E0%B2%9C%E0%B2%BF_%E0%B2%95%E0%B3%81%E0%B2%A3%E0%B2%BF%E0%B2%A4",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "arebhashe-academy",
+    "fact": "Arebhashe has its own state academy. Wikipedia says the Karnataka government set it up in 2011, when D. V. Sadananda Gowda, whose family is from Mandekolu, was Chief Minister. It supports the language's culture and literature. Presidents from Sullia taluk include Lakshminarayana Kajegadde and Sadananda Mavaji.",
+    "fact_local": "ಅರೆಭಾಷೆಗೆ ತನ್ನದೇ ಆದ ರಾಜ್ಯ ಅಕಾಡೆಮಿ ಇದೆ. ಮಂಡೆಕೋಲಿನ ಕುಟುಂಬದ ಡಿ. ವಿ. ಸದಾನಂದ ಗೌಡ ಮುಖ್ಯಮಂತ್ರಿಯಾಗಿದ್ದಾಗ, 2011ರಲ್ಲಿ ಇದನ್ನು ಸ್ಥಾಪಿಸಲಾಯಿತು ಎಂದು ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಇದು ಅರೆಭಾಷೆಯ ಸಂಸ್ಕೃತಿ ಮತ್ತು ಸಾಹಿತ್ಯವನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ. ಸುಳ್ಯ ತಾಲೂಕಿನ ಲಕ್ಷ್ಮೀನಾರಾಯಣ ಕಜೆಗದ್ದೆ ಮತ್ತು ಸದಾನಂದ ಮಾವಜಿ ಅಧ್ಯಕ್ಷರಾದವರಲ್ಲಿ ಸೇರಿದ್ದಾರೆ.",
+    "category": "Language",
+    "category_local": "ಭಾಷೆ",
+    "source": "https://en.wikipedia.org/wiki/Arebhashe_dialect",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arebhashe_dialect",
+    "fetchedAt": "2026-11-30",
+    "moreSources": [
+      "https://kn.wikipedia.org/wiki/%E0%B2%B2%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%8D%E0%B2%AE%E0%B3%80%E0%B2%A8%E0%B2%BE%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B2%A3_%E0%B2%95%E0%B2%9C%E0%B3%86%E0%B2%97%E0%B2%A6%E0%B3%8D%E0%B2%A6%E0%B3%86",
+      "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B2%A6%E0%B2%BE%E0%B2%A8%E0%B2%82%E0%B2%A6_%E0%B2%AE%E0%B2%BE%E0%B2%B5%E0%B2%9C%E0%B2%BF"
+    ]
+  },
+  {
+    "id": "river-water",
+    "fact": "The Payaswini is more than a landmark. Wikipedia describes it as the main source of water for homes and farms in Sullia taluk. It rises in Kodagu's Talakaveri Wildlife Sanctuary, flows past Sullia and Jalsoor, and reaches the Arabian Sea in Kerala as the Chandragiri.",
+    "fact_local": "ಪಯಸ್ವಿನಿ ಸುಳ್ಯದ ಗುರುತು ಮಾತ್ರವಲ್ಲ. ತಾಲೂಕಿನ ಮನೆ ಮತ್ತು ಕೃಷಿಗೆ ಇದೇ ಮುಖ್ಯ ನೀರಿನ ಮೂಲ ಎಂದು ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಕೊಡಗಿನ ತಲಕಾವೇರಿ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯದಲ್ಲಿ ಹುಟ್ಟಿ, ಸುಳ್ಯ ಮತ್ತು ಜಾಲ್ಸೂರು ಮೂಲಕ ಹರಿದು, ಕೇರಳದಲ್ಲಿ ಚಂದ್ರಗಿರಿಯಾಗಿ ಅರಬ್ಬಿ ಸಮುದ್ರ ಸೇರುತ್ತದೆ.",
+    "category": "Nature",
+    "category_local": "ಪ್ರಕೃತಿ",
+    "source": "https://en.wikipedia.org/wiki/Chandragiri_River",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chandragiri_River",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "forest-trees",
+    "fact": "Sullia's forests contain teak, rosewood, matti and wild jackfruit, as well as bamboo and rattan. Kannada Wikipedia gives their area as 46,626 hectares, but not the year. That may date from before the taluk's boundaries changed, so it can't be compared directly with today's map.",
+    "fact_local": "ಸುಳ್ಯದ ಕಾಡುಗಳಲ್ಲಿ ಸಾಗುವಾನಿ, ಬೀಟೆ, ಮತ್ತಿ, ಕಾಡುಹಲಸು, ಬಿದಿರು ಮತ್ತು ಬೆತ್ತ ಬೆಳೆಯುತ್ತವೆ. ಅರಣ್ಯ 46,626 ಹೆಕ್ಟೇರ್ ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ, ಆದರೆ ವರ್ಷ ನೀಡಿಲ್ಲ. ಇದು ತಾಲೂಕಿನ ಗಡಿ ಬದಲಾಗುವ ಮೊದಲಿನದಾಗಿರಬಹುದು, ಆದ್ದರಿಂದ ಈಗಿನ ನಕ್ಷೆಯೊಂದಿಗೆ ನೇರವಾಗಿ ಹೋಲಿಸಲಾಗದು.",
+    "category": "Nature",
+    "category_local": "ಪ್ರಕೃತಿ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "steepest-area",
+    "fact": "Madappady isn't only the highest village area on average. It also has the most steep land: about 63% slopes 15 degrees or more, compared with about 10% in Peruvaje. These are our calculations from Copernicus and KGIS data. Forest edges can look like slopes, and this isn't a landslide warning.",
+    "fact_local": "ಮಡಪ್ಪಾಡಿಯಲ್ಲಿ ಸರಾಸರಿ ಎತ್ತರದ ಜೊತೆಗೆ ಕಡಿದಾದ ಭೂಮಿಯೂ ಅತಿ ಹೆಚ್ಚು. ಅಲ್ಲಿ ಸುಮಾರು 63% ಭೂಮಿ 15 ಡಿಗ್ರಿ ಅಥವಾ ಹೆಚ್ಚು ಇಳಿಜಾರಾಗಿದೆ; ಪೆರುವಾಜೆಯಲ್ಲಿ ಸುಮಾರು 10%. ಇದು ಕೋಪರ್ನಿಕಸ್ ಮತ್ತು KGIS ಮಾಹಿತಿಯಿಂದ ನಾವು ಮಾಡಿದ ಲೆಕ್ಕ. ಕಾಡಿನ ಅಂಚುಗಳೂ ಇಳಿಜಾರಿನಂತೆ ಕಾಣಬಹುದು; ಇದು ಭೂಕುಸಿತದ ಎಚ್ಚರಿಕೆಯಲ್ಲ.",
+    "category": "Geography",
+    "category_local": "ಭೂಗೋಳ",
+    "source": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+    "sourceUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+    "fetchedAt": "2026-11-30",
+    "moreSources": [
+      "https://kgis.ksrsac.in/kgismaps2/rest/services"
+    ]
+  },
+  {
+    "id": "built-up-ward",
+    "fact": "Navoor Gandhinagara is Sullia's most built-up ward. About 67% of its land was mapped as built-up in 2021, compared with under 0.1% in Koikuli. We worked this out from ESA WorldCover and KGIS data. Satellites often miss houses under areca trees, so greener wards may look emptier than they are.",
+    "fact_local": "ನಾವೂರು ಗಾಂಧಿನಗರ ಸುಳ್ಯದ ಅತಿ ಹೆಚ್ಚು ನಿರ್ಮಾಣವಿರುವ ವಾರ್ಡ್. 2021ರಲ್ಲಿ ಅದರ ಸುಮಾರು 67% ಭೂಮಿ ನಿರ್ಮಿತ ಪ್ರದೇಶ; ಕೊಯಿಕುಳಿಯಲ್ಲಿ 0.1%ಕ್ಕಿಂತ ಕಡಿಮೆ. ಇದು ESA WorldCover ಮತ್ತು KGIS ಮಾಹಿತಿಯಿಂದ ನಮ್ಮ ಲೆಕ್ಕ. ಅಡಿಕೆ ಮರಗಳ ಕೆಳಗಿನ ಮನೆಗಳು ಉಪಗ್ರಹಕ್ಕೆ ಕಾಣದೇ ಇರಬಹುದು, ಹಾಗಾಗಿ ಹಸಿರು ವಾರ್ಡ್‌ಗಳು ಖಾಲಿಯಾಗಿ ಕಾಣಬಹುದು.",
+    "category": "Geography",
+    "category_local": "ಭೂಗೋಳ",
+    "source": "https://esa-worldcover.org/",
+    "sourceUrl": "https://esa-worldcover.org/",
+    "fetchedAt": "2026-11-30",
+    "moreSources": [
+      "https://kgis.ksrsac.in/kgismaps2/rest/services"
+    ]
+  },
+  {
+    "id": "mandekolu-cm",
+    "fact": "Mandekolu, a village on the Kerala border, is about 12 km west of Sullia town. Kannada Wikipedia says it was once seen as remote. D. V. Sadananda Gowda, whose family comes from the village, went on to become Karnataka's 26th Chief Minister.",
+    "fact_local": "ಕೇರಳದ ಗಡಿಯ ಮಂಡೆಕೋಲು ಸುಳ್ಯ ಪಟ್ಟಣದ ಪಶ್ಚಿಮಕ್ಕೆ ಸುಮಾರು 12 ಕಿ.ಮೀ. ದೂರದಲ್ಲಿದೆ. ಒಂದು ಕಾಲದಲ್ಲಿ ಇದನ್ನು ಕುಗ್ರಾಮವೆಂದು ಪರಿಗಣಿಸಲಾಗಿತ್ತು ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಇದೇ ಊರಿನ ಕುಟುಂಬದ ಡಿ. ವಿ. ಸದಾನಂದ ಗೌಡರು ಕರ್ನಾಟಕದ 26ನೇ ಮುಖ್ಯಮಂತ್ರಿಯಾದರು.",
+    "category": "History",
+    "category_local": "ಇತಿಹಾಸ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%AE%E0%B2%82%E0%B2%A1%E0%B3%86%E0%B2%95%E0%B3%8B%E0%B2%B2%E0%B3%81",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%AE%E0%B2%82%E0%B2%A1%E0%B3%86%E0%B2%95%E0%B3%8B%E0%B2%B2%E0%B3%81",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "ottekola",
+    "fact": "Ottekola is a form of spirit worship found along the border between Dakshina Kannada and Kerala. Kannada Wikipedia says the name means “single kola”, because only the spirit Vishnumurthy is honoured, often to fulfil a vow. The performer wears a costume made of coconut fronds and passes through fire.",
+    "fact_local": "ಒತ್ತೆಕೋಲ ದಕ್ಷಿಣ ಕನ್ನಡ ಮತ್ತು ಕೇರಳದ ಗಡಿ ಪ್ರದೇಶದ ದೈವಾರಾಧನೆಯ ಒಂದು ರೂಪ. ಇದರಲ್ಲಿ ವಿಷ್ಣುಮೂರ್ತಿ ದೈವವನ್ನು ಮಾತ್ರ ಆರಾಧಿಸುವುದರಿಂದ ‘ಒಂದೇ ಕೋಲ’ ಎಂಬ ಹೆಸರು ಬಂತು ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಇದನ್ನು ಹರಕೆಯಾಗಿ ನಡೆಸುವ ಪದ್ಧತಿಯಿದೆ. ಪಾತ್ರಿ ತೆಂಗಿನ ಗರಿಯ ವೇಷ ಧರಿಸಿ ಉರಿಯುವ ಕೊಂಡ ಹಾಯುತ್ತಾರೆ.",
+    "category": "Faith",
+    "category_local": "ಧಾರ್ಮಿಕ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%92%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%86%E0%B2%95%E0%B3%8B%E0%B2%B2",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%92%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%86%E0%B2%95%E0%B3%8B%E0%B2%B2",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "aranthodu-name",
+    "fact": "Aranthodu's name is traced to six streams. English Wikipedia links it to “aaru thodu”, meaning six streams, and Kannada Wikipedia also says six streams surround the place. The village is on the road from Sullia towards Madikeri.",
+    "fact_local": "ಅರಂತೋಡು ಎಂಬ ಹೆಸರಿಗೂ ಆರು ತೋಡುಗಳಿಗೂ ನಂಟಿದೆ. ‘ಆರು ತೋಡು’ ಎಂಬುದರಿಂದ ಹೆಸರು ಬಂತು ಎಂದು ಇಂಗ್ಲಿಷ್ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಆರು ತೋಡುಗಳು ಈ ಸ್ಥಳವನ್ನು ಸುತ್ತುವರಿದಿವೆ ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯವೂ ಹೇಳುತ್ತದೆ. ಈ ಗ್ರಾಮ ಸುಳ್ಯದಿಂದ ಮಡಿಕೇರಿ ಕಡೆಯ ರಸ್ತೆಯಲ್ಲಿದೆ.",
+    "category": "Place names",
+    "category_local": "ಸ್ಥಳನಾಮ",
+    "source": "https://en.wikipedia.org/wiki/Aranthodu",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Aranthodu",
+    "fetchedAt": "2026-11-30",
+    "moreSources": [
+      "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%B0%E0%B2%82%E0%B2%A4%E0%B3%8A%E0%B2%A1%E0%B3%81_%E0%B2%97%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%AE"
+    ]
+  },
+  {
+    "id": "duggaladka-name",
+    "fact": "Duggaladka takes its name from Duggalaya, a spirit worshipped there. Wikipedia explains “Duggalayana Adka” as Duggalaya's land. It says the spirit's shrine is at Nadubettu and its original place is at Neerabidire, both within walking distance of Duggaladka bus stand.",
+    "fact_local": "ದುಗ್ಗಲಡ್ಕ ಎಂಬ ಹೆಸರು ಅಲ್ಲಿ ಆರಾಧಿಸುವ ‘ದುಗ್ಗಲಾಯ’ ದೈವದಿಂದ ಬಂದಿದೆ. ‘ದುಗ್ಗಲಾಯನ ಅಡ್ಕ’ ಎಂದರೆ ದುಗ್ಗಲಾಯನ ಜಾಗ ಎಂದು ವಿಕಿಪೀಡಿಯ ವಿವರಿಸುತ್ತದೆ. ದೈವಸ್ಥಾನ ನಡುಬೆಟ್ಟುವಿನಲ್ಲಿ, ಮೂಲಸ್ಥಾನ ನೀರಬಿದಿರೆಯಲ್ಲಿದೆ. ದುಗ್ಗಲಡ್ಕ ಬಸ್ ನಿಲ್ದಾಣದಿಂದ ಎರಡಕ್ಕೂ ನಡೆದು ಹೋಗಬಹುದು ಎಂದೂ ಅದು ಹೇಳುತ್ತದೆ.",
+    "category": "Place names",
+    "category_local": "ಸ್ಥಳನಾಮ",
+    "source": "https://en.wikipedia.org/wiki/Duggaladka",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Duggaladka",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "nayar-kallu",
+    "fact": "Nayar Kallu, in Amaramudnuru village, is named after a rock. Local tradition says Chathu Nayar, who ruled from Sullia Kodi and later became a spirit, rested on it. Kannada Wikipedia says people considered ritually impure must not approach or climb it.",
+    "fact_local": "ಅಮರಮುಡ್ನೂರು ಗ್ರಾಮದ ನಾಯರ್ ಕಲ್ಲಿಗೆ ಒಂದು ಕಲ್ಲಿನಿಂದ ಹೆಸರು ಬಂದಿದೆ. ಸುಳ್ಯ ಕೋಡಿಯಿಂದ ಆಡಳಿತ ನಡೆಸಿ, ನಂತರ ದೈವವಾದ ಚಾತು ನಾಯರ್ ಈ ಕಲ್ಲಿನ ಮೇಲೆ ವಿಶ್ರಾಂತಿ ಪಡೆದರು ಎಂಬುದು ಸ್ಥಳೀಯ ನಂಬಿಕೆ. ಸೂತಕದಂತಹ ಮೈಲಿಗೆ ಇರುವವರು ಕಲ್ಲಿನ ಹತ್ತಿರ ಹೋಗಬಾರದು, ಹತ್ತಬಾರದು ಎಂಬ ಕಟ್ಟಳೆ ಇದೆ ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ.",
+    "category": "Place names",
+    "category_local": "ಸ್ಥಳನಾಮ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%A8%E0%B2%BE%E0%B2%AF%E0%B2%B0%E0%B3%8D_%E0%B2%95%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%81",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%A8%E0%B2%BE%E0%B2%AF%E0%B2%B0%E0%B3%8D_%E0%B2%95%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%81",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "kunchadka-1837",
+    "fact": "Two fighters from Aletty families took the 1837 uprising towards Kasaragod. Kannada Wikipedia says Kudekallu Putta and Kunchadka Thimma helped lead fighters towards Bekal and Kumble. They survived British cannon fire by the Netravati, but were later captured and punished.",
+    "fact_local": "1837ರ ಹೋರಾಟವನ್ನು ಕಾಸರಗೋಡಿನ ಕಡೆಗೆ ಒಯ್ದವರಲ್ಲಿ ಅಲೆಟ್ಟಿಯ ಮನೆತನಗಳ ಇಬ್ಬರಿದ್ದರು. ಕುಡೆಕಲ್ಲು ಪುಟ್ಟ ಮತ್ತು ಕುಂಚಡ್ಕ ತಿಮ್ಮ ಹೋರಾಟಗಾರರನ್ನು ಬೇಕಲ ಮತ್ತು ಕುಂಬ್ಳೆ ಕಡೆಗೆ ಕರೆದೊಯ್ಯಲು ನೆರವಾದರು ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ನೇತ್ರಾವತಿ ದಡದಲ್ಲಿ ಬ್ರಿಟಿಷರ ಫಿರಂಗಿ ದಾಳಿಯಿಂದ ಪಾರಾದರೂ, ನಂತರ ಸೆರೆಸಿಕ್ಕು ಶಿಕ್ಷೆ ಅನುಭವಿಸಿದರು.",
+    "category": "History",
+    "category_local": "ಇತಿಹಾಸ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%81%E0%B2%82%E0%B2%9A%E0%B2%A1%E0%B3%8D%E0%B2%95",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%81%E0%B2%82%E0%B2%9A%E0%B2%A1%E0%B3%8D%E0%B2%95",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "maduvegadde",
+    "fact": "A field at Mavanji, in Mandekolu village, has a link to the 1837 uprising. Kannada Wikipedia says the farmer fighters were here before going to the bungalow at Bellare. The field is now called Maduvegadde, which means “wedding field”.",
+    "fact_local": "ಮಂಡೆಕೋಲು ಗ್ರಾಮದ ಮಾವಂಜಿಯ ಒಂದು ಗದ್ದೆಗೂ 1837ರ ಹೋರಾಟಕ್ಕೂ ನಂಟಿದೆ. ರೈತ ಹೋರಾಟಗಾರರು ಬೆಳ್ಳಾರೆಯ ಬಂಗಲೆಗೆ ಹೋಗುವ ಮೊದಲು ಈ ಗದ್ದೆಯಲ್ಲಿದ್ದರು ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಈ ಗದ್ದೆಯನ್ನು ಈಗ ‘ಮದುವೆಗದ್ದೆ’ ಎಂದು ಕರೆಯುತ್ತಾರೆ.",
+    "category": "History",
+    "category_local": "ಇತಿಹಾಸ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%AE%E0%B2%BE%E0%B2%B5%E0%B2%82%E0%B2%9C%E0%B2%BF",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%AE%E0%B2%BE%E0%B2%B5%E0%B2%82%E0%B2%9C%E0%B2%BF",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "siddavesa",
+    "fact": "Siddavesa is an all-night folk dance performed by Sullia's Arebhashe-speaking people around the full moon in Suggi, a Tulu calendar month. Wikipedia says it mixes acting, singing, dancing and mimicry. Dancers visit homes across social groups from late evening until morning.",
+    "fact_local": "ಸಿದ್ಧವೇಷವು ಸುಳ್ಯದ ಅರೆಭಾಷೆ ಮಾತನಾಡುವವರು ತುಳು ಪಂಚಾಂಗದ ಸುಗ್ಗಿ ತಿಂಗಳ ಹುಣ್ಣಿಮೆಯ ವೇಳೆ ರಾತ್ರಿಯಿಡೀ ಪ್ರದರ್ಶಿಸುವ ಜನಪದ ಕುಣಿತ. ಇದರಲ್ಲಿ ಅಭಿನಯ, ಹಾಡು, ಕುಣಿತ ಮತ್ತು ಅಣಕು ಇರುತ್ತದೆ ಎಂದು ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಕುಣಿತದವರು ಸಂಜೆ ತಡವಾಗಿ ಹೊರಟು ಬೆಳಗಿನವರೆಗೆ ಎಲ್ಲ ಸಾಮಾಜಿಕ ವರ್ಗಗಳವರ ಮನೆಗಳಿಗೂ ಹೋಗುತ್ತಾರೆ.",
+    "category": "Culture",
+    "category_local": "ಸಂಸ್ಕೃತಿ",
+    "source": "https://en.wikipedia.org/wiki/Siddavesa",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Siddavesa",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "jalata",
+    "fact": "Spirit worship in Tulu Nadu has several names, including kola, nema and ottekola. Another is jalata. Kannada Wikipedia says Kayarthodi in Sullia taluk is one of the places where that word is still used.",
+    "fact_local": "ತುಳುನಾಡಿನ ದೈವಾರಾಧನೆಗೆ ಕೋಲ, ನೇಮ, ಒತ್ತೆಕೋಲ ಮುಂತಾದ ಹೆಸರುಗಳಿವೆ. ‘ಜಾಲಾಟ’ ಎಂಬುದೂ ಅಂತಹ ಒಂದು ಹೆಸರು. ಇಂದಿಗೂ ಈ ಪದ ಬಳಸುವ ಸ್ಥಳಗಳಲ್ಲಿ ಸುಳ್ಯ ತಾಲೂಕಿನ ಕಾಯರ್ತೋಡಿಯೂ ಒಂದು ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ.",
+    "category": "Faith",
+    "category_local": "ಧಾರ್ಮಿಕ",
+    "source": "https://kn.wikipedia.org/wiki/%E0%B2%9C%E0%B2%BE%E0%B2%B2%E0%B2%BE%E0%B2%9F",
+    "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9C%E0%B2%BE%E0%B2%B2%E0%B2%BE%E0%B2%9F",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "id": "sneha-school",
+    "fact": "Sneha, the name of a group of schools in Sullia, means “friendship”. Wikipedia says friends including doctors, academics and industrialists run the schools. The first opened in 1996 and the second in 2000. They teach from pre-kindergarten to Class 10 (SSLC).",
+    "fact_local": "ಸುಳ್ಯದ ‘ಸ್ನೇಹ’ ಶಾಲೆಗಳ ಹೆಸರಿನ ಅರ್ಥ ಗೆಳೆತನ. ವೈದ್ಯರು, ಶಿಕ್ಷಣ ತಜ್ಞರು ಮತ್ತು ಉದ್ಯಮಿಗಳು ಸೇರಿದಂತೆ ಗೆಳೆಯರ ಗುಂಪು ಇವನ್ನು ನಡೆಸುತ್ತದೆ ಎಂದು ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಮೊದಲ ಶಾಲೆ 1996ರಲ್ಲಿ, ಎರಡನೆಯದು 2000ರಲ್ಲಿ ಆರಂಭವಾಯಿತು. ಪೂರ್ವ ಪ್ರಾಥಮಿಕದಿಂದ 10ನೇ ತರಗತಿಯವರೆಗೆ (ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ) ಕಲಿಸಲಾಗುತ್ತದೆ.",
+    "category": "Education",
+    "category_local": "ಶಿಕ್ಷಣ",
+    "source": "https://en.wikipedia.org/wiki/Sneha_Shikshana_Samsthe_Sullia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sneha_Shikshana_Samsthe_Sullia",
+    "fetchedAt": "2026-11-30"
+  }
+]

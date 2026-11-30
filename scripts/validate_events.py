@@ -26,6 +26,7 @@ ALLOWED_CATEGORIES = {
     "culture",
     "education",
     "community",
+    "health",
 }
 
 

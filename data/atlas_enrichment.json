@@ -1,36 +1,549 @@
 {
-  "fetched_at": "2026-01-01T00:00:00+05:30",
+  "fetched_at": "2026-11-30",
   "sources": [
-    "Replace with real open-data sources (e.g. NASA VIIRS Nightlights, CGWB Groundwater, CPCB AQI, Municipal Budget)"
+    {
+      "name": "Copernicus DEM GLO-30"
+    },
+    {
+      "name": "ESA WorldCover 2021 v200"
+    }
   ],
   "themes": [
     {
-      "id": "urban-growth",
-      "label": "Urban Growth",
-      "metricKey": "growth_pct",
-      "unit": "%",
-      "min": 0,
-      "max": 50,
-      "palette": ["#edf8e9", "#bae4b3", "#74c476", "#31a354", "#006d2c"]
+      "id": "height",
+      "metricKey": "height_m",
+      "unit": "m",
+      "label": "Average height",
+      "label_local": "ಸರಾಸರಿ ಎತ್ತರ",
+      "palette": [
+        "#f6ecd2",
+        "#e3c98f",
+        "#c79a58",
+        "#966536",
+        "#5e3a1f"
+      ],
+      "note": "Average height above sea level, from the Payaswini valley up towards the Western Ghats. Higher areas often have fewer direct roads. Darker colours are higher. The satellite measures the tops of trees and roofs, so forested areas can read several metres too high.",
+      "note_local": "ಪಯಸ್ವಿನಿ ಕಣಿವೆಯಿಂದ ಪಶ್ಚಿಮ ಘಟ್ಟದ ಕಡೆಗೆ ಸಮುದ್ರ ಮಟ್ಟದಿಂದ ಇರುವ ಸರಾಸರಿ ಎತ್ತರ. ಎತ್ತರದ ಪ್ರದೇಶಗಳಲ್ಲಿ ನೇರ ರಸ್ತೆಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಕಡಿಮೆ. ಗಾಢ ಬಣ್ಣ ಎಂದರೆ ಹೆಚ್ಚು ಎತ್ತರ. ಉಪಗ್ರಹವು ಮರ ಮತ್ತು ಛಾವಣಿಗಳ ಮೇಲ್ಭಾಗವನ್ನು ಅಳೆಯುವುದರಿಂದ, ಕಾಡಿನಲ್ಲಿ ಎತ್ತರ ಕೆಲವು ಮೀಟರ್ ಹೆಚ್ಚಾಗಿ ಕಾಣಬಹುದು.",
+      "source": "Copernicus DEM GLO-30",
+      "scales": {
+        "villages": {
+          "min": 112,
+          "max": 359,
+          "breaks": [
+            127,
+            155,
+            184,
+            229
+          ]
+        },
+        "wards": {
+          "min": 101,
+          "max": 143,
+          "breaks": [
+            106,
+            110,
+            113,
+            128
+          ]
+        }
+      }
     },
     {
-      "id": "green-cover",
-      "label": "Green Cover",
-      "metricKey": "green_pct",
+      "id": "steep",
+      "metricKey": "steep_pct",
       "unit": "%",
-      "min": 0,
-      "max": 60,
-      "palette": ["#f7fcb9", "#addd8e", "#41ab5d", "#238443", "#005a32"]
+      "label": "Steep land",
+      "label_local": "ಕಡಿದಾದ ಭೂಮಿ",
+      "palette": [
+        "#f7e9e1",
+        "#e9bfa6",
+        "#d08a66",
+        "#a65334",
+        "#6b2a18"
+      ],
+      "note": "Share of land sloping 15 degrees or more. Steep ground makes farming, building and road repairs harder. Darker colours mean more steep land. Forest edges can look like slopes to the satellite, and slope is only one cause of landslides, so don't use this as a landslide warning.",
+      "note_local": "15 ಡಿಗ್ರಿ ಅಥವಾ ಹೆಚ್ಚು ಇಳಿಜಾರಿರುವ ಭೂಮಿಯ ಪಾಲು. ಕಡಿದಾದ ನೆಲದಲ್ಲಿ ಕೃಷಿ, ಕಟ್ಟಡ ಮತ್ತು ರಸ್ತೆ ದುರಸ್ತಿ ಕಷ್ಟ. ಗಾಢ ಬಣ್ಣ ಎಂದರೆ ಹೆಚ್ಚು ಕಡಿದಾದ ಭೂಮಿ. ಕಾಡಿನ ಅಂಚುಗಳೂ ಉಪಗ್ರಹಕ್ಕೆ ಇಳಿಜಾರಿನಂತೆ ಕಾಣಬಹುದು. ಭೂಕುಸಿತಕ್ಕೆ ಇಳಿಜಾರು ಒಂದು ಕಾರಣ ಮಾತ್ರ; ಇದನ್ನು ಭೂಕುಸಿತದ ಎಚ್ಚರಿಕೆಯಾಗಿ ಬಳಸಬೇಡಿ.",
+      "source": "Copernicus DEM GLO-30",
+      "scales": {
+        "villages": {
+          "min": 9.8,
+          "max": 62.7,
+          "breaks": [
+            15.2,
+            22.0,
+            28.5,
+            40.0
+          ]
+        },
+        "wards": {
+          "min": 0.0,
+          "max": 46.9,
+          "breaks": [
+            2.8,
+            6.4,
+            12.1,
+            20.1
+          ]
+        }
+      }
+    },
+    {
+      "id": "trees",
+      "metricKey": "tree_pct",
+      "unit": "%",
+      "label": "Tree cover",
+      "label_local": "ಮರಗಳ ಹೊದಿಕೆ",
+      "palette": [
+        "#eef5dc",
+        "#c3dfa0",
+        "#86bf6d",
+        "#458f4c",
+        "#1c5f38"
+      ],
+      "note": "Share of land mapped as trees in 2021. Tree cover shades the ground and helps hold soil on slopes. Darker colours mean more trees. Areca, rubber and coconut plantations can count as trees, so a high figure doesn't mean natural forest. Newer planting or felling isn't included.",
+      "note_local": "2021ರಲ್ಲಿ ಮರಗಳೆಂದು ಗುರುತಿಸಲಾದ ಭೂಮಿಯ ಪಾಲು. ಮರಗಳು ನೆರಳು ನೀಡಿ, ಇಳಿಜಾರಿನ ಮಣ್ಣನ್ನು ಹಿಡಿದಿಡಲು ನೆರವಾಗುತ್ತವೆ. ಗಾಢ ಬಣ್ಣ ಎಂದರೆ ಹೆಚ್ಚು ಮರಗಳು. ಅಡಿಕೆ, ರಬ್ಬರ್ ಮತ್ತು ತೆಂಗಿನ ತೋಟಗಳೂ ಸೇರಬಹುದು, ಆದ್ದರಿಂದ ಹೆಚ್ಚಿನ ಪಾಲು ನೈಸರ್ಗಿಕ ಕಾಡನ್ನೇ ಸೂಚಿಸುವುದಿಲ್ಲ. ನಂತರದ ಬದಲಾವಣೆಗಳು ಸೇರಿಲ್ಲ.",
+      "source": "ESA WorldCover 2021 v200",
+      "scales": {
+        "villages": {
+          "min": 90.9,
+          "max": 99.9,
+          "breaks": [
+            98.2,
+            99.0,
+            99.4,
+            99.6
+          ]
+        },
+        "wards": {
+          "min": 28.9,
+          "max": 99.3,
+          "breaks": [
+            67.9,
+            87.8,
+            92.4,
+            97.6
+          ]
+        }
+      }
+    },
+    {
+      "id": "built",
+      "metricKey": "built_pct",
+      "unit": "%",
+      "label": "Built-up land",
+      "label_local": "ನಿರ್ಮಿತ ಪ್ರದೇಶ",
+      "palette": [
+        "#f3ecf3",
+        "#d5c0d9",
+        "#ab8bb5",
+        "#7a5688",
+        "#4a2c59"
+      ],
+      "note": "Share of land mapped as buildings or other built surfaces in 2021. It shows where the town and village centres are concentrated. Darker colours mean more built-up land. Houses under areca or coconut trees are often missed, so scattered villages can look emptier than they are.",
+      "note_local": "2021ರಲ್ಲಿ ಕಟ್ಟಡ ಅಥವಾ ಇತರ ನಿರ್ಮಿತ ಮೇಲ್ಮೈ ಎಂದು ಗುರುತಿಸಲಾದ ಭೂಮಿಯ ಪಾಲು. ಪಟ್ಟಣ ಮತ್ತು ಗ್ರಾಮ ಕೇಂದ್ರಗಳು ಎಲ್ಲಿವೆ ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತದೆ. ಗಾಢ ಬಣ್ಣ ಎಂದರೆ ಹೆಚ್ಚು ನಿರ್ಮಾಣ. ಅಡಿಕೆ ಅಥವಾ ತೆಂಗಿನ ಮರಗಳ ಕೆಳಗಿನ ಮನೆಗಳು ಹಲವು ಬಾರಿ ಕಾಣುವುದಿಲ್ಲ, ಹಾಗಾಗಿ ಚದುರಿದ ಗ್ರಾಮಗಳು ಖಾಲಿಯಾಗಿ ಕಾಣಬಹುದು.",
+      "source": "ESA WorldCover 2021 v200",
+      "scales": {
+        "villages": {
+          "min": 0.01,
+          "max": 7.12,
+          "breaks": [
+            0.09,
+            0.15,
+            0.27,
+            0.43
+          ]
+        },
+        "wards": {
+          "min": 0.05,
+          "max": 67.37,
+          "breaks": [
+            3.5,
+            7.18,
+            12.47,
+            33.18
+          ]
+        }
+      }
     }
   ],
   "metrics": {
-    "zone-north": {
-      "growth_pct": 28,
-      "green_pct": 34
+    "village-2405010001": {
+      "height_m": 120,
+      "steep_pct": 17.5,
+      "tree_pct": 90.9,
+      "built_pct": 7.12,
+      "land_km2": 16.65
     },
-    "zone-south": {
-      "growth_pct": 42,
-      "green_pct": 21
+    "village-2405010002": {
+      "height_m": 124,
+      "steep_pct": 14.6,
+      "tree_pct": 97.9,
+      "built_pct": 0.27,
+      "land_km2": 24.62
+    },
+    "village-2405010003": {
+      "height_m": 225,
+      "steep_pct": 40.0,
+      "tree_pct": 99.6,
+      "built_pct": 0.13,
+      "land_km2": 43.35
+    },
+    "village-2405010004": {
+      "height_m": 182,
+      "steep_pct": 28.5,
+      "tree_pct": 99.4,
+      "built_pct": 0.24,
+      "land_km2": 21.81
+    },
+    "village-2405010005": {
+      "height_m": 157,
+      "steep_pct": 22.0,
+      "tree_pct": 99.0,
+      "built_pct": 0.32,
+      "land_km2": 11.49
+    },
+    "village-2405010006": {
+      "height_m": 189,
+      "steep_pct": 32.0,
+      "tree_pct": 99.0,
+      "built_pct": 0.13,
+      "land_km2": 24.68
+    },
+    "village-2405010007": {
+      "height_m": 135,
+      "steep_pct": 24.4,
+      "tree_pct": 99.3,
+      "built_pct": 0.43,
+      "land_km2": 10.64
+    },
+    "village-2405010008": {
+      "height_m": 143,
+      "steep_pct": 24.1,
+      "tree_pct": 99.1,
+      "built_pct": 0.17,
+      "land_km2": 11.08
+    },
+    "village-2405010009": {
+      "height_m": 137,
+      "steep_pct": 16.3,
+      "tree_pct": 98.9,
+      "built_pct": 0.31,
+      "land_km2": 6.42
+    },
+    "village-2405010010": {
+      "height_m": 120,
+      "steep_pct": 9.8,
+      "tree_pct": 98.4,
+      "built_pct": 0.35,
+      "land_km2": 11.24
+    },
+    "village-2405010011": {
+      "height_m": 127,
+      "steep_pct": 11.1,
+      "tree_pct": 98.9,
+      "built_pct": 0.43,
+      "land_km2": 6.27
+    },
+    "village-2405010012": {
+      "height_m": 138,
+      "steep_pct": 12.0,
+      "tree_pct": 98.2,
+      "built_pct": 0.44,
+      "land_km2": 5.09
+    },
+    "village-2405010013": {
+      "height_m": 359,
+      "steep_pct": 62.7,
+      "tree_pct": 99.7,
+      "built_pct": 0.01,
+      "land_km2": 59.37
+    },
+    "village-2405010014": {
+      "height_m": 184,
+      "steep_pct": 23.1,
+      "tree_pct": 99.4,
+      "built_pct": 0.1,
+      "land_km2": 19.64
+    },
+    "village-2405010015": {
+      "height_m": 151,
+      "steep_pct": 28.2,
+      "tree_pct": 99.3,
+      "built_pct": 0.1,
+      "land_km2": 40.2
+    },
+    "village-2405010016": {
+      "height_m": 188,
+      "steep_pct": 40.5,
+      "tree_pct": 99.7,
+      "built_pct": 0.07,
+      "land_km2": 23.65
+    },
+    "village-2405010017": {
+      "height_m": 127,
+      "steep_pct": 11.4,
+      "tree_pct": 94.3,
+      "built_pct": 1.97,
+      "land_km2": 10.27
+    },
+    "village-2405010018": {
+      "height_m": 166,
+      "steep_pct": 21.4,
+      "tree_pct": 99.3,
+      "built_pct": 0.14,
+      "land_km2": 24.18
+    },
+    "village-2405010019": {
+      "height_m": 193,
+      "steep_pct": 26.8,
+      "tree_pct": 99.6,
+      "built_pct": 0.19,
+      "land_km2": 14.23
+    },
+    "village-2405010020": {
+      "height_m": 112,
+      "steep_pct": 20.9,
+      "tree_pct": 98.3,
+      "built_pct": 1.13,
+      "land_km2": 14.36
+    },
+    "village-2405010021": {
+      "height_m": 185,
+      "steep_pct": 26.4,
+      "tree_pct": 98.4,
+      "built_pct": 0.66,
+      "land_km2": 14.52
+    },
+    "village-2405010022": {
+      "height_m": 229,
+      "steep_pct": 55.1,
+      "tree_pct": 99.5,
+      "built_pct": 0.2,
+      "land_km2": 68.75
+    },
+    "village-2405020001": {
+      "height_m": 125,
+      "steep_pct": 15.2,
+      "tree_pct": 98.1,
+      "built_pct": 0.69,
+      "land_km2": 9.71
+    },
+    "village-2405020002": {
+      "height_m": 241,
+      "steep_pct": 38.8,
+      "tree_pct": 99.6,
+      "built_pct": 0.15,
+      "land_km2": 16.99
+    },
+    "village-2405020003": {
+      "height_m": 119,
+      "steep_pct": 10.9,
+      "tree_pct": 98.2,
+      "built_pct": 0.32,
+      "land_km2": 10.17
+    },
+    "village-2405020005": {
+      "height_m": 239,
+      "steep_pct": 49.5,
+      "tree_pct": 99.9,
+      "built_pct": 0.02,
+      "land_km2": 37.23
+    },
+    "village-2405020008": {
+      "height_m": 175,
+      "steep_pct": 15.7,
+      "tree_pct": 99.6,
+      "built_pct": 0.09,
+      "land_km2": 14.5
+    },
+    "village-2405020009": {
+      "height_m": 155,
+      "steep_pct": 16.8,
+      "tree_pct": 99.6,
+      "built_pct": 0.17,
+      "land_km2": 12.1
+    },
+    "village-2405020010": {
+      "height_m": 338,
+      "steep_pct": 51.4,
+      "tree_pct": 99.6,
+      "built_pct": 0.02,
+      "land_km2": 17.55
+    },
+    "village-2405020012": {
+      "height_m": 241,
+      "steep_pct": 42.8,
+      "tree_pct": 99.4,
+      "built_pct": 0.3,
+      "land_km2": 12.13
+    },
+    "village-2405020014": {
+      "height_m": 184,
+      "steep_pct": 30.6,
+      "tree_pct": 97.6,
+      "built_pct": 0.14,
+      "land_km2": 6.68
+    },
+    "village-2405020015": {
+      "height_m": 169,
+      "steep_pct": 29.1,
+      "tree_pct": 99.4,
+      "built_pct": 0.25,
+      "land_km2": 26.76
+    },
+    "village-2405020016": {
+      "height_m": 190,
+      "steep_pct": 36.0,
+      "tree_pct": 99.8,
+      "built_pct": 0.06,
+      "land_km2": 23.29
+    },
+    "village-2405020017": {
+      "height_m": 246,
+      "steep_pct": 37.9,
+      "tree_pct": 99.6,
+      "built_pct": 0.05,
+      "land_km2": 34.78
+    },
+    "ward-1": {
+      "height_m": 127,
+      "steep_pct": 11.6,
+      "tree_pct": 98.5,
+      "built_pct": 0.88,
+      "land_km2": 2.08
+    },
+    "ward-2": {
+      "height_m": 130,
+      "steep_pct": 20.1,
+      "tree_pct": 99.3,
+      "built_pct": 0.05,
+      "land_km2": 2.84
+    },
+    "ward-3": {
+      "height_m": 143,
+      "steep_pct": 46.9,
+      "tree_pct": 99.3,
+      "built_pct": 0.14,
+      "land_km2": 2.4
+    },
+    "ward-4": {
+      "height_m": 110,
+      "steep_pct": 16.6,
+      "tree_pct": 92.4,
+      "built_pct": 7.18,
+      "land_km2": 0.64
+    },
+    "ward-5": {
+      "height_m": 101,
+      "steep_pct": 2.5,
+      "tree_pct": 83.0,
+      "built_pct": 12.47,
+      "land_km2": 0.98
+    },
+    "ward-6": {
+      "height_m": 105,
+      "steep_pct": 10.8,
+      "tree_pct": 88.4,
+      "built_pct": 8.94,
+      "land_km2": 0.69
+    },
+    "ward-7": {
+      "height_m": 110,
+      "steep_pct": 1.3,
+      "tree_pct": 57.6,
+      "built_pct": 38.04,
+      "land_km2": 0.46
+    },
+    "ward-8": {
+      "height_m": 106,
+      "steep_pct": 6.0,
+      "tree_pct": 67.9,
+      "built_pct": 31.46,
+      "land_km2": 0.35
+    },
+    "ward-9": {
+      "height_m": 130,
+      "steep_pct": 13.6,
+      "tree_pct": 97.6,
+      "built_pct": 1.31,
+      "land_km2": 0.25
+    },
+    "ward-10": {
+      "height_m": 128,
+      "steep_pct": 34.3,
+      "tree_pct": 58.1,
+      "built_pct": 33.18,
+      "land_km2": 0.38
+    },
+    "ward-11": {
+      "height_m": 110,
+      "steep_pct": 10.2,
+      "tree_pct": 94.6,
+      "built_pct": 3.5,
+      "land_km2": 0.76
+    },
+    "ward-12": {
+      "height_m": 107,
+      "steep_pct": 2.8,
+      "tree_pct": 74.4,
+      "built_pct": 25.03,
+      "land_km2": 0.24
+    },
+    "ward-13": {
+      "height_m": 109,
+      "steep_pct": 12.8,
+      "tree_pct": 69.8,
+      "built_pct": 16.3,
+      "land_km2": 0.2
+    },
+    "ward-14": {
+      "height_m": 118,
+      "steep_pct": 24.0,
+      "tree_pct": 90.5,
+      "built_pct": 7.71,
+      "land_km2": 0.88
+    },
+    "ward-15": {
+      "height_m": 113,
+      "steep_pct": 0.0,
+      "tree_pct": 28.9,
+      "built_pct": 67.37,
+      "land_km2": 0.09
+    },
+    "ward-16": {
+      "height_m": 115,
+      "steep_pct": 12.1,
+      "tree_pct": 94.8,
+      "built_pct": 3.68,
+      "land_km2": 1.46
+    },
+    "ward-17": {
+      "height_m": 106,
+      "steep_pct": 2.2,
+      "tree_pct": 58.3,
+      "built_pct": 36.58,
+      "land_km2": 0.32
+    },
+    "ward-18": {
+      "height_m": 103,
+      "steep_pct": 3.1,
+      "tree_pct": 94.3,
+      "built_pct": 3.53,
+      "land_km2": 0.68
+    },
+    "ward-19": {
+      "height_m": 111,
+      "steep_pct": 3.0,
+      "tree_pct": 87.8,
+      "built_pct": 9.3,
+      "land_km2": 0.3
+    },
+    "ward-20": {
+      "height_m": 103,
+      "steep_pct": 6.4,
+      "tree_pct": 88.2,
+      "built_pct": 7.04,
+      "land_km2": 0.65
     }
   }
 }

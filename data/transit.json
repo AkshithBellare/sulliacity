@@ -1,5 +1,67 @@
 {
-  "updated_at": "2026-01-01",
-  "hubs": [],
-  "routes": []
+  "updated_at": "2026-11-30",
+  "note": "No current official timetable we're allowed to republish was found, so no times are shown. Use the official links or ask at the bus stand.",
+  "note_local": "ಮರುಪ್ರಕಟಿಸಲು ಅನುಮತಿಯಿರುವ ಪ್ರಸ್ತುತ ಅಧಿಕೃತ ವೇಳಾಪಟ್ಟಿ ಸಿಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಸಮಯಗಳನ್ನು ತೋರಿಸಿಲ್ಲ. ಅಧಿಕೃತ ಲಿಂಕ್ ಬಳಸಿ ಅಥವಾ ಬಸ್ ನಿಲ್ದಾಣದಲ್ಲಿ ವಿಚಾರಿಸಿ.",
+  "hubs": [
+    {
+      "id": "ksrtc-stand",
+      "name": "KSRTC Bus Stand",
+      "name_local": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಬಸ್ ನಿಲ್ದಾಣ",
+      "mode": "Bus",
+      "mode_local": "ಬಸ್",
+      "code": "",
+      "notes": "State-run buses",
+      "notes_local": "ಸರ್ಕಾರಿ ಬಸ್‌ಗಳು",
+      "lat": 12.5571791,
+      "lon": 75.3934171,
+      "url": "https://ksrtc.in/",
+      "sourceUrl": "https://www.openstreetmap.org/node/1874349312",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "id": "private-stand",
+      "name": "Private Bus Stand",
+      "name_local": "ಖಾಸಗಿ ಬಸ್ ನಿಲ್ದಾಣ",
+      "mode": "Bus",
+      "mode_local": "ಬಸ್",
+      "code": "",
+      "notes": "Private buses",
+      "notes_local": "ಖಾಸಗಿ ಬಸ್‌ಗಳು",
+      "lat": 12.5575751,
+      "lon": 75.3924012,
+      "url": "https://www.openstreetmap.org/node/1988172137",
+      "sourceUrl": "https://www.openstreetmap.org/node/1988172137",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "id": "sbhr",
+      "name": "Subrahmanya Road station",
+      "name_local": "ಸುಬ್ರಹ್ಮಣ್ಯ ರೋಡ್ ನಿಲ್ದಾಣ",
+      "mode": "Train",
+      "mode_local": "ರೈಲು",
+      "code": "SBHR",
+      "notes": "About 48 km by road, according to Wikipedia. Sullia has no railway station.",
+      "notes_local": "ವಿಕಿಪೀಡಿಯ ಪ್ರಕಾರ ರಸ್ತೆ ಮೂಲಕ ಸುಮಾರು 48 ಕಿ.ಮೀ. ಸುಳ್ಯದಲ್ಲಿ ರೈಲು ನಿಲ್ದಾಣವಿಲ್ಲ.",
+      "lat": null,
+      "lon": null,
+      "url": "https://enquiry.indianrail.gov.in/mntes/",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sullia",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "id": "ixe",
+      "name": "Mangaluru International Airport",
+      "name_local": "ಮಂಗಳೂರು ಅಂತರರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ",
+      "mode": "Air",
+      "mode_local": "ವಿಮಾನ",
+      "code": "IXE",
+      "notes": "About 88 km away, according to Wikipedia",
+      "notes_local": "ವಿಕಿಪೀಡಿಯ ಪ್ರಕಾರ ಸುಮಾರು 88 ಕಿ.ಮೀ. ದೂರ",
+      "lat": null,
+      "lon": null,
+      "url": "https://www.adani.com/mangaluru-airport",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sullia",
+      "fetchedAt": "2026-11-30"
+    }
+  ]
 }

@@ -42,7 +42,8 @@ FETCH_BUDGET_SECONDS = 40
 
 def _run_module_cli(module_name: str, output_path: Path) -> None:
     mod = importlib.import_module(module_name)
-    mod.main(["--output", str(output_path), "--verbose"])
+    if mod.main(["--output", str(output_path), "--verbose"]):
+        raise RuntimeError(f"{module_name} refused to save its data; see the logs")
 
 
 # Registry of live data fetchers. Add or remove entries to match your city's enabledSections.
@@ -53,18 +54,51 @@ FETCHERS: dict[str, dict] = {
         "commit_message": "chore(data): refresh weather & AQI",
         "runner": lambda out: _run_module_cli("fetch_weather", out),
     },
-    # Example additional fetchers to register once created:
-    # "news": {
-    #     "repo_path": "data/news.json",
-    #     "commit_message": "chore(data): refresh local news headlines",
-    #     "runner": lambda out: _run_module_cli("fetch_news", out),
-    # },
-    # "rates": {
-    #     "repo_path": "data/rates.json",
-    #     "commit_message": "chore(data): refresh fuel & gold rates",
-    #     "runner": lambda out: _run_module_cli("fetch_rates", out),
-    # },
+    "rates": {
+        "repo_path": "data/rates.json",
+        "commit_message": "chore(data): refresh fuel & gold rates",
+        "runner": lambda out: _run_module_cli("fetch_rates", out),
+    },
+    "news": {
+        "repo_path": "data/news.json",
+        "commit_message": "chore(data): refresh local headlines",
+        "runner": lambda out: _run_module_cli("fetch_news", out),
+    },
+    "mandi": {
+        "repo_path": "data/mandi.json",
+        "commit_message": "chore(data): refresh Sulya APMC prices",
+        "runner": lambda out: _run_module_cli("fetch_mandi", out),
+    },
+    "events": {
+        "repo_path": "data/events.json",
+        "commit_message": "chore(data): refresh events",
+        "runner": lambda out: _run_module_cli("fetch_events", out),
+    },
+    "power": {
+        "repo_path": "data/powercuts.json",
+        "commit_message": "chore(data): refresh MESCOM outages",
+        "runner": lambda out: _run_module_cli("fetch_powercuts", out),
+    },
 }
+
+
+FETCHERS["content"] = {
+    "repo_path": "data/content_review.json",
+    "commit_message": "chore(data): update the content review list",
+    "runner": lambda out: _run_module_cli("check_content", out),
+}
+
+
+class WarningCollector(logging.Handler):
+    """Fetchers keep their last good data when a source fails. This reports those warnings to the workflow."""
+
+    def __init__(self) -> None:
+        super().__init__(level=logging.WARNING)
+        self.messages: list[str] = []
+
+    def emit(self, record: logging.LogRecord) -> None:
+        if record.name != "cloud_refresh":
+            self.messages.append(f"{record.name}: {record.getMessage()}"[:300])
 
 
 def github_request(method: str, path: str, token: str, payload: dict | None = None) -> dict:
@@ -137,6 +171,15 @@ def sync_file(
 
 def run_refresh() -> dict:
     started_at = time.monotonic()
+    collector = WarningCollector()
+    logging.getLogger().addHandler(collector)
+    try:
+        return {**_refresh(started_at), "warnings": collector.messages}
+    finally:
+        logging.getLogger().removeHandler(collector)
+
+
+def _refresh(started_at: float) -> dict:
     repo = os.environ.get("GITHUB_REPO", "").strip()
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     branch = os.environ.get("GITHUB_BRANCH", "main").strip() or "main"
@@ -227,7 +270,7 @@ def run_refresh() -> dict:
 
     elapsed = round(time.monotonic() - started_at, 2)
     return {
-        "ok": True,
+        "ok": not errors and not timed_out_tasks,
         "repo": repo,
         "branch": branch,
         "elapsed_seconds": elapsed,
@@ -240,8 +283,10 @@ def run_refresh() -> dict:
 
 def main() -> int:
     try:
-        run_refresh()
-        return 0
+        result = run_refresh()
+        for message in result["warnings"]:
+            logger.warning(message)
+        return 0 if result["ok"] else 1
     except (ValueError, HTTPError, URLError, OSError) as exc:
         logger.error("Cloud refresh failed: %s", exc)
         return 1

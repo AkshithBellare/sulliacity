@@ -9,6 +9,10 @@ let initialized = false;
 export function initAnalytics() {
   if (initialized) return;
   initialized = true;
+  // The GitHub Pages copy has no analytics.
+  if (import.meta.env.VITE_PAGES) return;
+  // Vercel serves the analytics script only on deployments; a local preview would log a 404.
+  if (!import.meta.env.DEV && ['localhost', '127.0.0.1'].includes(window.location.hostname)) return;
   try {
     inject({ mode: import.meta.env.DEV ? 'development' : 'production' });
   } catch {

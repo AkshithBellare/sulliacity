@@ -1,17 +1,22 @@
 {
-  "name": "city-portal-template",
+  "name": "sullia-city",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/generate_share_pages.mjs",
+    "build:pages": "VITE_PAGES=1 BASE_PATH=/sulliacity/ SITE_URL=https://akshithbellare.github.io/sulliacity npm run build && touch dist-pages/.nojekyll",
     "generate:share": "node scripts/generate_share_pages.mjs",
     "preview": "vite preview",
     "fetch:weather": "python3 scripts/fetch_weather.py --verbose",
+    "fetch:all": "for f in weather rates news events mandi powercuts; do python3 scripts/fetch_$f.py --verbose; done; python3 scripts/check_content.py --verbose",
+    "build:atlas": "python3 scripts/build_atlas_data.py",
+    "validate": "python3 scripts/validate_events.py && python3 scripts/validate_people.py && python3 scripts/validate_content.py",
     "build:map": "python3 scripts/build_map_data.py",
     "validate:events": "python3 scripts/validate_events.py",
-    "validate:people": "python3 scripts/validate_people.py"
+    "validate:people": "python3 scripts/validate_people.py",
+    "validate:content": "python3 scripts/validate_content.py"
   },
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",

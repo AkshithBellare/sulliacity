@@ -15,25 +15,25 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#18201B" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#142124" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Customize the regional Noto Sans font (e.g., Devanagari, Tamil, Telugu, Malayalam, Bengali, etc.) -->
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700;800&display=swap"
     />
     <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="stylesheet" href="/src/city.css" />
     <script>
       (function () {
         try {
-          var t = localStorage.getItem('city-portal:theme');
+          var t = localStorage.getItem('sullia-city:theme');
           if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
         } catch (e) {}
         // Launch splash: once per browser session.
         var seen = false;
-        try { seen = sessionStorage.getItem('city-portal:splash') === '1'; } catch (e) {}
+        try { seen = sessionStorage.getItem('sullia-city:splash') === '1'; } catch (e) {}
         if (/[?&]splash\b/.test(location.search)) seen = false; // ?splash forces a replay
         document.documentElement.classList.add(seen ? 'splash-off' : 'splash-on');
       })();
@@ -43,14 +43,9 @@
     <div id="splash" class="splash" role="presentation" aria-hidden="true">
       <div class="splash-inner">
         <span class="splash-mark">
-          <!-- Replace with your city's custom 64x64 SVG landmark crest -->
           <svg viewBox="0 0 64 64">
-            <circle cx="32" cy="14" r="3.2" class="splash-mark-gold splash-dots" />
-            <path
-              class="splash-mark-tower"
-              fill-rule="evenodd"
-              d="M22 24 C22 17 42 17 42 24 H46 V28 H49 V52 H39 V38 C39 33 25 33 25 38 V52 H15 V28 H18 V24 Z M18 32 H22 V38 H18 Z M42 32 H46 V38 H42 Z"
-            />
+            <path class="splash-mark-gold" d="M32 8c4.200 3.200 6 6.600 6 9.600a6 6 0 0 1-12 0C26 14.600 27.800 11.200 32 8z" />
+            <path class="splash-mark-tower" d="M12 19h6v30h-6z M46 19h6v30h-6z M18 20.500Q32 43 46 20.500V24Q32 46.500 18 24z M22 29h1.600v8.500H22z M27 33.500h1.600v5H27z M35.400 33.500H37v5h-1.600z M40.400 29H42v8.500h-1.600z M5 36.500Q32 43 59 36.500V41Q32 47.500 5 41z M6 53c4.300-3.600 8.700-3.600 13 0s8.700 3.600 13 0 8.700-3.600 13 0 8.700 3.600 13 0v4.500c-4.300 3.600-8.700 3.600-13 0s-8.700-3.600-13 0-8.700 3.600-13 0-8.700-3.600-13 0z" />
           </svg>
         </span>
         <p class="splash-kicker">Welcome to</p>
@@ -69,7 +64,7 @@
         var splash = document.getElementById('splash');
         if (!splash) return;
         if (!root.classList.contains('splash-on')) { splash.remove(); return; }
-        try { sessionStorage.setItem('city-portal:splash', '1'); } catch (e) {}
+        try { sessionStorage.setItem('sullia-city:splash', '1'); } catch (e) {}
 
         var done = false;
         function finish() {
@@ -89,14 +84,9 @@
       <div class="header-inner">
         <a class="brand" href="#top">
           <span class="brand-mark" aria-hidden="true">
-            <!-- Replace with your city's custom 64x64 SVG landmark crest -->
             <svg viewBox="0 0 64 64" aria-hidden="true">
-              <circle cx="32" cy="14" r="3.2" class="brand-mark-gold" />
-              <path
-                class="brand-mark-tower"
-                fill-rule="evenodd"
-                d="M22 24 C22 17 42 17 42 24 H46 V28 H49 V52 H39 V38 C39 33 25 33 25 38 V52 H15 V28 H18 V24 Z M18 32 H22 V38 H18 Z M42 32 H46 V38 H42 Z"
-              />
+              <path class="brand-mark-gold" d="M32 8c4.200 3.200 6 6.600 6 9.600a6 6 0 0 1-12 0C26 14.600 27.800 11.200 32 8z" />
+            <path class="brand-mark-tower" d="M12 19h6v30h-6z M46 19h6v30h-6z M18 20.500Q32 43 46 20.500V24Q32 46.500 18 24z M22 29h1.600v8.500H22z M27 33.500h1.600v5H27z M35.400 33.500H37v5h-1.600z M40.400 29H42v8.500h-1.600z M5 36.500Q32 43 59 36.500V41Q32 47.500 5 41z M6 53c4.300-3.600 8.700-3.600 13 0s8.700 3.600 13 0 8.700-3.600 13 0 8.700 3.600 13 0v4.500c-4.300 3.600-8.700 3.600-13 0s-8.700-3.600-13 0-8.700 3.600-13 0-8.700-3.600-13 0z" />
             </svg>
           </span>
           <span class="brand-text">
@@ -106,7 +96,7 @@
         </a>
 
         <div class="header-actions">
-          <a class="map-link-pill" href="/map.html" title="Explore interactive city map" aria-label="Open interactive city map">
+          <a class="map-link-pill" href="/map.html" title="Open the interactive Sullia Town Map" aria-label="Open the interactive Sullia Town Map">
             <span class="map-swatch" aria-hidden="true">
               <svg class="map-swatch-svg" viewBox="0 0 32 32">
                 <rect width="32" height="32" class="map-swatch-land" />
@@ -176,8 +166,9 @@
           </button>
         </div>
       </div>
-      <div id="sos-panel" class="sos-panel" role="dialog" aria-label="Emergency numbers" hidden></div>
     </header>
+    <div id="sos-scrim" class="sos-scrim" hidden></div>
+    <aside id="sos-panel" class="sos-panel" role="dialog" aria-modal="true" aria-label="Emergency numbers" tabindex="-1" hidden></aside>
 
     <nav id="section-nav" class="section-nav" aria-label="Jump to section"></nav>
 
@@ -185,28 +176,16 @@
       <div class="page-hero">
         <div class="page-title">
           <span id="hero-kicker" class="page-kicker">__SITE_REGION__ · __SITE_PIN__</span>
-          <h1 id="hero-title">Today in __SITE_NAME__</h1>
+          <h1 id="hero-title">Today in Sullia</h1>
           <p id="today-date" class="page-date"></p>
         </div>
-        <!-- Replace with generated city landmark watercolor/editorial hero art (.webp + .jpg) -->
         <picture class="hero-art hero-art--light" aria-hidden="true">
-          <img
-            src="/assets/hero-light.svg"
-            alt=""
-            width="1280"
-            height="714"
-            decoding="async"
-            fetchpriority="high"
-          />
+          <source type="image/webp" srcset="/assets/hero-light.webp" />
+          <img src="/assets/hero-light.jpg" alt="" width="1280" height="714" decoding="async" fetchpriority="high" />
         </picture>
         <picture class="hero-art hero-art--dark" aria-hidden="true">
-          <img
-            src="/assets/hero-dark.svg"
-            alt=""
-            width="1280"
-            height="714"
-            decoding="async"
-          />
+          <source type="image/webp" srcset="/assets/hero-dark.webp" />
+          <img src="/assets/hero-dark.jpg" alt="" width="1280" height="714" decoding="async" />
         </picture>
       </div>
 
@@ -221,14 +200,11 @@
         <div class="group-grid">
           <div class="col">
             <section id="power" class="card" aria-labelledby="power-h" hidden></section>
-            <section id="mandi" class="card" aria-labelledby="mandi-h" hidden></section>
             <section id="rates" class="card" aria-labelledby="rates-h" hidden></section>
-            <section id="wildcard1" class="card" aria-labelledby="wildcard1-h" hidden></section>
           </div>
           <div class="col col--side">
             <section id="weather" class="card" aria-labelledby="weather-h" hidden></section>
-            <section id="movies" class="card" aria-labelledby="movies-h" hidden></section>
-            <section id="wildcard2" class="card" aria-labelledby="wildcard2-h" hidden></section>
+            <section id="mandi" class="card" aria-labelledby="mandi-h" hidden></section>
           </div>
         </div>
         <div class="group-grid group-grid--even">
@@ -254,14 +230,14 @@
       </section>
 
       <section id="g-atlas" class="group" aria-labelledby="g-atlas-h">
-        <h2 id="g-atlas-h" class="group-title">Civic Data Atlas</h2>
+        <h2 id="g-atlas-h" class="group-title">Ward atlas</h2>
         <div class="group-stack">
           <section id="civic-atlas" class="card card--atlas" aria-labelledby="civic-atlas-h" hidden></section>
         </div>
       </section>
 
       <section id="g-know" class="group" aria-labelledby="g-know-h">
-        <h2 id="g-know-h" class="group-title">Know __SITE_NAME__</h2>
+        <h2 id="g-know-h" class="group-title">Know Sullia</h2>
         <div class="group-stack">
           <section id="trivia" class="card card--trivia" aria-labelledby="trivia-h" hidden></section>
           <section id="people" class="card card--people" aria-labelledby="people-h" hidden></section>
@@ -278,11 +254,12 @@
         <p id="footer-identity"></p>
         <p id="footer-line1">Civic data sourced from official open-data APIs and verified public directories. Refreshed twice a day.</p>
         <p id="footer-line2">News headlines and event listings are credited and linked to their original publishers.</p>
+        <p class="footer-credit"><span id="footer-credit-label">Built with ♥ by</span> <a href="https://akshithbellare.com" target="_blank" rel="noopener">Akshith Bellare</a> · <a href="https://github.com/AkshithBellare" target="_blank" rel="noopener">GitHub</a></p>
       </footer>
     </main>
 
     <!-- Mobile: floating Interactive Map pill -->
-    <a class="map-link-pill map-fab" href="/map.html" title="Explore interactive city map" aria-label="Open interactive city map">
+    <a class="map-link-pill map-fab" href="/map.html" title="Open the interactive Sullia Town Map" aria-label="Open the interactive Sullia Town Map">
       <span class="map-swatch" aria-hidden="true">
         <svg class="map-swatch-svg" viewBox="0 0 32 32">
           <rect width="32" height="32" class="map-swatch-land" />

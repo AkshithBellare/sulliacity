@@ -1,10 +1,53 @@
 {
-  "updated_at": "2026-01-01",
+  "updated_at": "2026-11-30",
   "portals": [
     {
-      "name": "National Portal of India",
-      "description": "Official gateway to central, state, and district citizen services",
-      "url": "https://www.india.gov.in/"
+      "name": "Sullia Town Panchayat",
+      "name_local": "ಸುಳ್ಯ ಪಟ್ಟಣ ಪಂಚಾಯತ್",
+      "description": "Official town website",
+      "description_local": "ಪಟ್ಟಣದ ಅಧಿಕೃತ ಜಾಲತಾಣ",
+      "url": "http://www.sulliatown.mrc.gov.in/",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "name": "Dakshina Kannada district",
+      "name_local": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆ",
+      "description": "Official district website",
+      "description_local": "ಜಿಲ್ಲಾಡಳಿತದ ಅಧಿಕೃತ ಜಾಲತಾಣ",
+      "url": "https://dk.nic.in/en/",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "name": "Seva Sindhu",
+      "name_local": "ಸೇವಾ ಸಿಂಧು",
+      "description": "State certificates and services",
+      "description_local": "ರಾಜ್ಯದ ಪ್ರಮಾಣಪತ್ರಗಳು ಮತ್ತು ಸೇವೆಗಳು",
+      "url": "https://sevasindhu.karnataka.gov.in/",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "name": "Public complaints (iPGRS)",
+      "name_local": "ಸಾರ್ವಜನಿಕ ದೂರುಗಳು (iPGRS)",
+      "description": "State complaints system",
+      "description_local": "ರಾಜ್ಯ ದೂರು ವ್ಯವಸ್ಥೆ",
+      "url": "https://ipgrs.karnataka.gov.in/",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "name": "MESCOM power outages",
+      "name_local": "ಮೆಸ್ಕಾಂ ವಿದ್ಯುತ್ ವ್ಯತ್ಯಯ",
+      "description": "Official outage lists",
+      "description_local": "ಅಧಿಕೃತ ಪಟ್ಟಿಗಳು",
+      "url": "https://mescom.karnataka.gov.in/7/power-outages/en",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "name": "Dakshina Kannada Police",
+      "name_local": "ದಕ್ಷಿಣ ಕನ್ನಡ ಪೊಲೀಸ್",
+      "description": "Police station contacts",
+      "description_local": "ಠಾಣೆಗಳ ಸಂಪರ್ಕ ವಿವರ",
+      "url": "https://dkpolice.karnataka.gov.in/",
+      "fetchedAt": "2026-11-30"
     }
   ]
 }

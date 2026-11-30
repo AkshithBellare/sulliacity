@@ -1,0 +1,459 @@
+{
+  "note": "Possible updates to review by hand. Published text is never changed automatically.",
+  "checked_at": "2026-11-30T14:01:47+05:30",
+  "needs_review": [],
+  "articles": {
+    "en:Amara Sullia Rebellion": {
+      "reviewed": 1366787191,
+      "latest": 1366787191,
+      "used_by": [
+        "facts:uprising-1837"
+      ]
+    },
+    "en:Aramboor": {
+      "reviewed": 1374745984,
+      "latest": 1374745984,
+      "used_by": [
+        "facts:aramburu-bridge"
+      ]
+    },
+    "en:Aranthodu": {
+      "reviewed": 1373655758,
+      "latest": 1373655758,
+      "used_by": [
+        "facts:aranthodu-name"
+      ]
+    },
+    "en:Arebhashe dialect": {
+      "reviewed": 1387977405,
+      "latest": 1387977405,
+      "used_by": [
+        "facts:arebhashe-academy"
+      ]
+    },
+    "en:Bakila Hukrappa": {
+      "reviewed": 1329199579,
+      "latest": 1329199579,
+      "used_by": [
+        "people:bakila-hukrappa"
+      ]
+    },
+    "en:Bhageerathi Murulya": {
+      "reviewed": 1387669369,
+      "latest": 1387669369,
+      "used_by": [
+        "facts:first-woman-mla",
+        "people:bhageerathi-murulya"
+      ]
+    },
+    "en:Chandragiri River": {
+      "reviewed": 1386191571,
+      "latest": 1386191571,
+      "used_by": [
+        "facts:river-water"
+      ]
+    },
+    "en:Duggaladka": {
+      "reviewed": 1375803160,
+      "latest": 1375803160,
+      "used_by": [
+        "facts:duggaladka-name"
+      ]
+    },
+    "en:Girish Bharadwaj": {
+      "reviewed": 1387687512,
+      "latest": 1387687512,
+      "used_by": [
+        "facts:aramburu-bridge",
+        "map_places:aramburu",
+        "people:girish-bharadwaj"
+      ]
+    },
+    "en:Guddemane Appaiah Gowda": {
+      "reviewed": 1354900686,
+      "latest": 1354900686,
+      "used_by": [
+        "people:guddemane-appaiah-gowda"
+      ]
+    },
+    "en:K. Chidananda Gowda": {
+      "reviewed": 1372269685,
+      "latest": 1372269685,
+      "used_by": [
+        "people:chidananda-gowda"
+      ]
+    },
+    "en:KVG College of Engineering": {
+      "reviewed": 1384689944,
+      "latest": 1384689944,
+      "used_by": [
+        "map_places:kvg-engineering"
+      ]
+    },
+    "en:KVG Medical College and Hospital": {
+      "reviewed": 1369450450,
+      "latest": 1369450450,
+      "used_by": [
+        "map_places:kvg-hospital"
+      ]
+    },
+    "en:Kedambadi Ramaiah Gowda": {
+      "reviewed": 1388133943,
+      "latest": 1388133943,
+      "used_by": [
+        "people:kedambadi-ramaiah-gowda"
+      ]
+    },
+    "en:Kurunji Venkataramana Gowda": {
+      "reviewed": 1376467468,
+      "latest": 1376467468,
+      "used_by": [
+        "facts:nmc-1976",
+        "map_places:kvg-campus",
+        "map_places:kvg-dental",
+        "people:kurunji-venkataramana-gowda"
+      ]
+    },
+    "en:Nehru Memorial College, Sullia": {
+      "reviewed": 1376467371,
+      "latest": 1376467371,
+      "used_by": [
+        "map_places:nmc"
+      ]
+    },
+    "en:Ramachandra Deva": {
+      "reviewed": 1381646274,
+      "latest": 1381646274,
+      "used_by": [
+        "people:ramachandra-deva"
+      ]
+    },
+    "en:S. Angara": {
+      "reviewed": 1372819471,
+      "latest": 1372819471,
+      "used_by": [
+        "facts:first-woman-mla",
+        "people:s-angara"
+      ]
+    },
+    "en:Siddavesa": {
+      "reviewed": 1242467320,
+      "latest": 1242467320,
+      "used_by": [
+        "facts:siddavesa"
+      ]
+    },
+    "en:Sneha Shikshana Samsthe Sullia": {
+      "reviewed": 1369195594,
+      "latest": 1369195594,
+      "used_by": [
+        "facts:sneha-school"
+      ]
+    },
+    "en:Thodikana": {
+      "reviewed": 1376964286,
+      "latest": 1376964286,
+      "used_by": [
+        "facts:thodikana-fish",
+        "map_places:private-stand"
+      ]
+    },
+    "kn:ಅರಂತೊಡು ಗ್ರಾಮ": {
+      "reviewed": 1335346,
+      "latest": 1335346,
+      "used_by": [
+        "facts:aranthodu-name"
+      ]
+    },
+    "kn:ಅರೆಭಾಷೆ": {
+      "reviewed": 1427917,
+      "latest": 1427917,
+      "used_by": [
+        "facts:arebhashe-migration",
+        "facts:arebhashe-radio",
+        "facts:arebhashe-verbs",
+        "facts:farm-crops"
+      ]
+    },
+    "kn:ಎಚ್.ಎಂ ಕುಮಾರ ಸ್ವಾಮಿ": {
+      "reviewed": 1338938,
+      "latest": 1338938,
+      "used_by": [
+        "people:h-m-kumaraswamy"
+      ]
+    },
+    "kn:ಒತ್ತೆಕೋಲ": {
+      "reviewed": 1340026,
+      "latest": 1340026,
+      "used_by": [
+        "facts:ottekola"
+      ]
+    },
+    "kn:ಕರಂಗೋಲು ಕುಣಿತ": {
+      "reviewed": 1340932,
+      "latest": 1340932,
+      "used_by": [
+        "facts:karangolu-dance"
+      ]
+    },
+    "kn:ಕಾಂತಮಂಗಲ": {
+      "reviewed": 1341802,
+      "latest": 1341802,
+      "used_by": [
+        "facts:kanthamangala-name",
+        "map_places:kanthamangala-bridge"
+      ]
+    },
+    "kn:ಕುಂಚಡ್ಕ": {
+      "reviewed": 1438361,
+      "latest": 1438361,
+      "used_by": [
+        "facts:kunchadka-1837"
+      ]
+    },
+    "kn:ಕುಡೆಕಲ್ಲು": {
+      "reviewed": 1342581,
+      "latest": 1342581,
+      "used_by": [
+        "facts:kudekallu-house"
+      ]
+    },
+    "kn:ಕುದುರೆ ಕೋಲ": {
+      "reviewed": 1438368,
+      "latest": 1438368,
+      "used_by": [
+        "facts:kudure-kola"
+      ]
+    },
+    "kn:ಕೊಳಂಬೆ ಪುಟ್ಟಪ್ಪ ಗೌಡ": {
+      "reviewed": 1343662,
+      "latest": 1343662,
+      "used_by": [
+        "people:kolambe-puttanna-gowda"
+      ]
+    },
+    "kn:ಕೋಡಿ ಕುಶಾಲಪ್ಪ ಗೌಡ": {
+      "reviewed": 1438703,
+      "latest": 1438703,
+      "used_by": [
+        "people:kodi-kushalappa-gowda"
+      ]
+    },
+    "kn:ಜಯಮ್ಮ ಚೆಟ್ಟಿಮಾಡ": {
+      "reviewed": 1347240,
+      "latest": 1347240,
+      "used_by": [
+        "people:jayamma-chettimada"
+      ]
+    },
+    "kn:ಜಾಲಾಟ": {
+      "reviewed": 1347674,
+      "latest": 1347674,
+      "used_by": [
+        "facts:jalata"
+      ]
+    },
+    "kn:ಜೀವನ್ ರಾಂ ಸುಳ್ಯ": {
+      "reviewed": 1347953,
+      "latest": 1347953,
+      "used_by": [
+        "people:jeevan-ram-sullia"
+      ]
+    },
+    "kn:ಟಿ.ಜಿ.ಮುಡೂರು": {
+      "reviewed": 1439443,
+      "latest": 1439443,
+      "used_by": [
+        "people:t-g-mudoor"
+      ]
+    },
+    "kn:ಡಿ. ವಿ. ಸದಾನಂದ ಗೌಡ": {
+      "reviewed": 1375446,
+      "latest": 1375446,
+      "used_by": [
+        "people:sadananda-gowda"
+      ]
+    },
+    "kn:ತೊಡಿಕಾನ": {
+      "reviewed": 1350007,
+      "latest": 1350007,
+      "used_by": [
+        "facts:thodikana-name"
+      ]
+    },
+    "kn:ದೇರಾಜೆ": {
+      "reviewed": 1350750,
+      "latest": 1350750,
+      "used_by": [
+        "facts:deraje-house"
+      ]
+    },
+    "kn:ದೇರಾಜೆ ಸೀತಾರಾಮಯ್ಯ": {
+      "reviewed": 1350751,
+      "latest": 1350751,
+      "used_by": [
+        "people:deraje-seetharamaiah"
+      ]
+    },
+    "kn:ನಾಯರ್ ಕಲ್ಲು": {
+      "reviewed": 1351745,
+      "latest": 1351745,
+      "used_by": [
+        "facts:nayar-kallu"
+      ]
+    },
+    "kn:ಪಯಸ್ವಿನಿ": {
+      "reviewed": 1373668,
+      "latest": 1373668,
+      "used_by": [
+        "facts:payaswini-course",
+        "map_places:paichar"
+      ]
+    },
+    "kn:ಪಿಲಿಪಂಜಿ ಕುಣಿತ": {
+      "reviewed": 1353402,
+      "latest": 1353402,
+      "used_by": [
+        "facts:pilipanji-dance"
+      ]
+    },
+    "kn:ಪುರುಷೋತ್ತಮ ಬಿಳಿಮಲೆ": {
+      "reviewed": 1436313,
+      "latest": 1436313,
+      "used_by": [
+        "people:purushottama-bilimale"
+      ]
+    },
+    "kn:ಪೂಮಲೆ ಬೆಟ್ಟ": {
+      "reviewed": 1353634,
+      "latest": 1353634,
+      "used_by": [
+        "facts:poomale-hill"
+      ]
+    },
+    "kn:ಪೂವಪ್ಪ ಕಣಿಯೂರು": {
+      "reviewed": 1353674,
+      "latest": 1353674,
+      "used_by": [
+        "people:poovappa-kaniyoor"
+      ]
+    },
+    "kn:ಪ್ರಶಾಂತ್ ಮಾಡ್ತ": {
+      "reviewed": 1427130,
+      "latest": 1427130,
+      "used_by": [
+        "people:prashant-madtha"
+      ]
+    },
+    "kn:ಬಾಲಸುಬ್ರಹ್ಮಣ್ಯ ಕಂಜರ್ಪಣೆ": {
+      "reviewed": 1355353,
+      "latest": 1355353,
+      "used_by": [
+        "people:balasubrahmanya-kanjarpane"
+      ]
+    },
+    "kn:ಬಿ. ಪ್ರಭಾಕರ ಶಿಶಿಲ": {
+      "reviewed": 1355488,
+      "latest": 1355488,
+      "used_by": [
+        "people:prabhakara-shishila"
+      ]
+    },
+    "kn:ಭವ್ಯಶ್ರೀ ಕುಲ್ಕುಂದ": {
+      "reviewed": 1356783,
+      "latest": 1356783,
+      "used_by": [
+        "people:bhavyashree-kulkunda"
+      ]
+    },
+    "kn:ಮಂಡೆಕೋಲು": {
+      "reviewed": 1357661,
+      "latest": 1357661,
+      "used_by": [
+        "facts:mandekolu-cm"
+      ]
+    },
+    "kn:ಮಾವಂಜಿ": {
+      "reviewed": 1359158,
+      "latest": 1359158,
+      "used_by": [
+        "facts:maduvegadde"
+      ]
+    },
+    "kn:ರಂಗಮನೆ": {
+      "reviewed": 1436764,
+      "latest": 1436764,
+      "used_by": [
+        "facts:rangamane"
+      ]
+    },
+    "kn:ಲಕ್ಷ್ಮೀನಾರಾಯಣ ಕಜೆಗದ್ದೆ": {
+      "reviewed": 1375026,
+      "latest": 1375026,
+      "used_by": [
+        "facts:arebhashe-academy",
+        "map_places:kvg-polytechnic",
+        "people:lakshminarayana-kajegadde"
+      ]
+    },
+    "kn:ವಸಂತ ಶೆಟ್ಟಿ ಬೆಳ್ಳಾರೆ.": {
+      "reviewed": 1436895,
+      "latest": 1436895,
+      "used_by": [
+        "people:vasantha-shetty-bellare"
+      ]
+    },
+    "kn:ವಿಶ್ವನಾಥ ಬದಿಕಾನ": {
+      "reviewed": 1438843,
+      "latest": 1438843,
+      "used_by": [
+        "people:vishwanatha-badikana"
+      ]
+    },
+    "kn:ಸಂತ ಜೋಸೆಫ್ ಆಂಗ್ಲ ಮಾಧ್ಯಮ ಪ್ರೌಢಶಾಲೆ, ಸುಳ್ಯ": {
+      "reviewed": 1365846,
+      "latest": 1365846,
+      "used_by": [
+        "map_places:st-joseph"
+      ]
+    },
+    "kn:ಸದಾನಂದ ಮಾವಜಿ": {
+      "reviewed": 1437087,
+      "latest": 1437087,
+      "used_by": [
+        "facts:arebhashe-academy",
+        "people:sadananda-mavaji"
+      ]
+    },
+    "kn:ಸುಬ್ರಾಯ ಚೊಕ್ಕಾಡಿ": {
+      "reviewed": 1367498,
+      "latest": 1367498,
+      "used_by": [
+        "people:subraya-chokkadi"
+      ]
+    },
+    "kn:ಸುಳ್ಯ": {
+      "reviewed": 1433661,
+      "latest": 1433661,
+      "used_by": [
+        "facts:farm-crops",
+        "facts:forest-trees",
+        "facts:koti-chennaya",
+        "facts:many-languages",
+        "facts:name-origin",
+        "facts:rainfall",
+        "facts:rubber-refugees",
+        "facts:taluk-1965",
+        "map_places:apmc",
+        "map_places:gfgc"
+      ]
+    },
+    "kn:ಸ್ಮಿತಾ ಅಮೃತರಾಜ್": {
+      "reviewed": 1378118,
+      "latest": 1378118,
+      "used_by": [
+        "people:smitha-amritharaj"
+      ]
+    }
+  }
+}

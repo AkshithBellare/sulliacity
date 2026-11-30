@@ -1,26 +1,501 @@
 {
-  "city_name": "Sample City",
-  "native_name": "सिटी पोर्टल",
-  "district": "Sample District",
-  "state": "India",
-  "pin_codes": ["110001"],
+  "city_name": "Sullia",
+  "alternate_names": [
+    "Sulya"
+  ],
+  "native_name": "ಸುಳ್ಯ",
+  "district": "Dakshina Kannada",
+  "state": "Karnataka",
+  "pin_codes": [
+    "574239"
+  ],
   "timezone": "Asia/Kolkata",
-  "coordinates": {
-    "lat": 28.6139,
-    "lon": 77.2090
+  "input_coordinates": {
+    "lat": 12.558159223615226,
+    "lon": 75.39080634064011
   },
-  "tier": 2,
-  "character_tags": ["heritage", "civic-hub"],
+  "coordinates": {
+    "lat": 12.558159,
+    "lon": 75.390806
+  },
+  "tier": 1,
+  "tier_rationale": "Taluk headquarters with a town panchayat. The 2011 census counted 19,958 people in the town, and the map frame is under 8 km across.",
+  "character_tags": [
+    "agricultural",
+    "riverfront",
+    "education-hub",
+    "heritage"
+  ],
+  "population": {
+    "value": 19958,
+    "year": 2011,
+    "note": "Sulya town panchayat, 2011 census",
+    "sourceUrl": "https://www.census2011.co.in/data/town/803186-sulya-karnataka.html",
+    "fetchedAt": "2026-11-30"
+  },
+  "administration": {
+    "kgis_taluk_code": "2405",
+    "kgis_town_code": "2408",
+    "town_type": "Town panchayat",
+    "wards": 20,
+    "revenue_village_codes": 34,
+    "note": "Other websites give 18 or 20 wards. The atlas uses the 20 wards mapped by KGIS.",
+    "sourceUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+    "fetchedAt": "2026-11-30"
+  },
   "map_bbox": {
-    "south": 28.56,
-    "west": 77.15,
-    "north": 28.66,
-    "east": 77.26
+    "south": 12.524,
+    "west": 75.355,
+    "north": 12.594,
+    "east": 75.425
   },
   "visual_identity": {
-    "iconic_landmark": "Civic Arch",
-    "primary_accent": "#1B5E3F",
-    "secondary_accent": "#C98612"
+    "iconic_landmark": "The hanging footbridge over the Payaswini at Aramburu, between areca palms",
+    "primary_accent": "#A8480F",
+    "secondary_accent": "#1F6B5C",
+    "rationale": "The orange of ripe areca nuts with the green of the Payaswini valley. It is distinct from Puttur's and Mangaluru's palettes.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Girish_Bharadwaj"
   },
-  "easter_egg_concept": "Replace src/easter-egg.js with a city-authentic interactive map toy"
+  "easter_egg_concept": "Adike Jeep: drive a hill jeep on Sullia's real connected roads, load sacks of areca nut, hop over potholes and deliver to the places that order.",
+  "must_not_miss": [
+    {
+      "name": "Chennakeshava Temple",
+      "group": "Heritage & faith",
+      "status": "on the map, iconic",
+      "place_id": "chennakeshava",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org",
+        "https://srikateeltravels.com/sullya-chennakeshava-temple/"
+      ]
+    },
+    {
+      "name": "Aramburu hanging bridge",
+      "group": "Heritage & faith",
+      "status": "on the map, iconic",
+      "place_id": "aramburu",
+      "note": "The marker shows Aramburu bus stop, as the bridge's exact location couldn't be confirmed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Girish_Bharadwaj",
+        "https://en.wikipedia.org/wiki/Aramboor",
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "name": "KVG Group of Institutions",
+      "group": "Education",
+      "status": "on the map, iconic",
+      "place_id": "kvg-campus",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org",
+        "https://en.wikipedia.org/wiki/Kurunji_Venkataramana_Gowda"
+      ]
+    },
+    {
+      "name": "KSRTC Bus Stand",
+      "group": "Transit",
+      "status": "on the map, iconic",
+      "place_id": "ksrtc-stand",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org",
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "name": "Private Bus Stand",
+      "group": "Transit",
+      "status": "on the map",
+      "place_id": "private-stand",
+      "note": "Not iconic: 119 m from the KSRTC stand, so the two overlap when the map opens.",
+      "sources": [
+        "https://www.openstreetmap.org"
+      ]
+    },
+    {
+      "name": "KSRTC depot",
+      "group": "Transit",
+      "status": "on the map",
+      "place_id": "ksrtc-depot",
+      "note": "",
+      "sources": [
+        "https://kgis.ksrsac.in/kgismaps2/rest/services",
+        "https://www.wikipedia.org/wiki/List_of_bus_depots_in_Karnataka"
+      ]
+    },
+    {
+      "name": "Kanthamangala Bridge",
+      "group": "Nature & leisure",
+      "status": "on the map, iconic",
+      "place_id": "kanthamangala-bridge",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org"
+      ]
+    },
+    {
+      "name": "St. Brigid of Ireland Church",
+      "group": "Heritage & faith",
+      "status": "on the map, iconic",
+      "place_id": "st-brigid",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org",
+        "https://dioceseofmangalore.com/parishes/s/sullia/"
+      ]
+    },
+    {
+      "name": "APMC Market",
+      "group": "Industry",
+      "status": "on the map",
+      "place_id": "apmc",
+      "note": "Not iconic: too close to the temple, so the two overlap when the map opens.",
+      "sources": [
+        "https://www.openstreetmap.org"
+      ]
+    },
+    {
+      "name": "KVG Medical College Hospital",
+      "group": "Health",
+      "status": "on the map",
+      "place_id": "kvg-hospital",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org",
+        "https://kgis.ksrsac.in/kgismaps2/rest/services",
+        "https://en.wikipedia.org/wiki/KVG_Medical_College_and_Hospital"
+      ]
+    },
+    {
+      "name": "Taluk Government Hospital",
+      "group": "Health",
+      "status": "on the map",
+      "place_id": "taluk-hospital",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org",
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "name": "Sullia Police Station",
+      "group": "Police & civic",
+      "status": "on the map",
+      "place_id": "police",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org",
+        "https://dkpolice.karnataka.gov.in/"
+      ]
+    },
+    {
+      "name": "Taluk Office",
+      "group": "Police & civic",
+      "status": "on the map",
+      "place_id": "taluk-office",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org"
+      ]
+    },
+    {
+      "name": "Sullia Court",
+      "group": "Police & civic",
+      "status": "on the map",
+      "place_id": "court",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org",
+        "https://kgis.ksrsac.in/kgismaps2/rest/services"
+      ]
+    },
+    {
+      "name": "Post Office",
+      "group": "Police & civic",
+      "status": "on the map",
+      "place_id": "post-office",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org"
+      ]
+    },
+    {
+      "name": "Nehru Memorial College",
+      "group": "Education",
+      "status": "on the map",
+      "place_id": "nmc",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org",
+        "https://en.wikipedia.org/wiki/Nehru_Memorial_College,_Sullia"
+      ]
+    },
+    {
+      "name": "Government First Grade College",
+      "group": "Education",
+      "status": "on the map",
+      "place_id": "gfgc",
+      "note": "Left out of tours because it's too far from a connected mapped road.",
+      "sources": [
+        "https://www.openstreetmap.org"
+      ]
+    },
+    {
+      "name": "BSNL exchange",
+      "group": "Utilities",
+      "status": "on the map",
+      "place_id": "bsnl",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org"
+      ]
+    },
+    {
+      "name": "Rangamane",
+      "group": "Nature & leisure",
+      "status": "missing",
+      "place_id": "",
+      "note": "In the facts and biographies, but no source we could use gave its location. Please supply it.",
+      "sources": [
+        "https://kn.wikipedia.org/wiki/ರಂಗಮನೆ"
+      ]
+    },
+    {
+      "name": "Fire station",
+      "group": "Police & civic",
+      "status": "on the map",
+      "place_id": "fire-station",
+      "note": "",
+      "sources": [
+        "https://www.openstreetmap.org/node/1987151036"
+      ]
+    },
+    {
+      "name": "MESCOM office",
+      "group": "Utilities",
+      "status": "missing",
+      "place_id": "",
+      "note": "No verified location found. 1912 is listed.",
+      "sources": [
+        "https://dk.nic.in/en/helpline/"
+      ]
+    },
+    {
+      "name": "Mosques in the town",
+      "group": "Heritage & faith",
+      "status": "missing",
+      "place_id": "",
+      "note": "Mogarpane Masjid is named on Wikivoyage, and a PIN code directory lists Moideen Juma Masjid on Main Road, but no open source gave a location for either. OpenStreetMap shows no mosque in the town; the two it shows elsewhere in the taluk (Guthigar and Pallimajal) are outside this map. Please supply locations.",
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Sullia",
+        "https://www.openstreetmap.org"
+      ]
+    },
+    {
+      "name": "Town panchayat office",
+      "group": "Police & civic",
+      "status": "missing",
+      "place_id": "",
+      "note": "Justdial lists it on Junior College Road, but no verified coordinates were found. Its website is listed.",
+      "sources": [
+        "http://www.sulliatown.mrc.gov.in/"
+      ]
+    },
+    {
+      "name": "Sneha school",
+      "group": "Education",
+      "status": "missing",
+      "place_id": "",
+      "note": "Wikipedia says it's about 1.25 km from the KSRTC stand, but gives no coordinates.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sneha_Shikshana_Samsthe_Sullia"
+      ]
+    },
+    {
+      "name": "Santrupthi restaurant",
+      "group": "Food",
+      "status": "on the map",
+      "place_id": "santrupthi",
+      "note": "Location from Wikivoyage's map link.",
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Sullia",
+        "https://restaurant-guru.in/Sullia"
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "city": "Puttur",
+      "road": "NH 275",
+      "opens": "https://putturcity.vercel.app/map.html"
+    },
+    {
+      "city": "Mangaluru",
+      "road": "NH 275, then NH 73",
+      "opens": "https://akshithbellare.github.io/mangalorecity/map.html"
+    },
+    {
+      "city": "Madikeri",
+      "road": "NH 275"
+    },
+    {
+      "city": "Subrahmanya",
+      "road": "SH 85"
+    }
+  ],
+  "local_voice": {
+    "note": "Arebhashe words are from Kannada Wikipedia. Tulu phrases and their credits come from the Mangaluru build; its source pages (Wikivoyage, yogish.com and raveeshkumar.com) were not rechecked. A local speaker should check every phrase.",
+    "phrases": [
+      {
+        "roman": "Hone",
+        "kn": "ಹೋನೆ",
+        "meaning": "I'll go",
+        "language": "Arebhashe",
+        "source": "https://kn.wikipedia.org/wiki/ಅರೆಭಾಷೆ"
+      },
+      {
+        "roman": "Banne",
+        "kn": "ಬನ್ನೆ",
+        "meaning": "I'll come",
+        "language": "Arebhashe",
+        "source": "https://kn.wikipedia.org/wiki/ಅರೆಭಾಷೆ"
+      },
+      {
+        "roman": "Tindane",
+        "kn": "ತಿಂದನೆ",
+        "meaning": "I'll eat",
+        "language": "Arebhashe",
+        "source": "https://kn.wikipedia.org/wiki/ಅರೆಭಾಷೆ"
+      },
+      {
+        "roman": "Poyi",
+        "kn": "ಪೋಯಿ",
+        "meaning": "Let's go",
+        "language": "Tulu",
+        "source": "Mangaluru build"
+      },
+      {
+        "roman": "Encha ullar?",
+        "kn": "ಎಂಚ ಉಲ್ಲರ್?",
+        "meaning": "How are you?",
+        "language": "Tulu",
+        "source": "Mangaluru build"
+      },
+      {
+        "roman": "Bale",
+        "kn": "ಬಲೆ",
+        "meaning": "Come",
+        "language": "Tulu",
+        "source": "Mangaluru build"
+      },
+      {
+        "roman": "Vanas aanda?",
+        "kn": "ವಣಸ್ ಆಂಡಾ?",
+        "meaning": "Had your meal?",
+        "language": "Tulu",
+        "source": "Mangaluru build"
+      },
+      {
+        "roman": "Solmelu",
+        "kn": "ಸೊಲ್ಮೆಲು",
+        "meaning": "Thank you",
+        "language": "Tulu",
+        "source": "Mangaluru build"
+      },
+      {
+        "roman": "Daane aand?",
+        "kn": "ದಾನೆ ಆಂಡ್?",
+        "meaning": "What happened?",
+        "language": "Tulu",
+        "source": "Mangaluru build"
+      },
+      {
+        "roman": "Ir dura povondullar?",
+        "kn": "ಈರ್ ದೂರ ಪೋವೊಂದುಲ್ಲರ್?",
+        "meaning": "Where are you going?",
+        "language": "Tulu",
+        "source": "Mangaluru build"
+      },
+      {
+        "roman": "Maatergla swaagata",
+        "kn": "ಮಾತೆರೆಗ್ಲಾ ಸ್ವಾಗತ",
+        "meaning": "Everyone's welcome",
+        "language": "Tulu",
+        "source": "Mangaluru build"
+      }
+    ]
+  },
+  "other_sounds": [
+    {
+      "item": "Car",
+      "sound_idea": "A short horn",
+      "sound_reason": "A car horn"
+    },
+    {
+      "item": "Motorbike",
+      "sound_idea": "A revving engine and a beep",
+      "sound_reason": "A motorbike"
+    },
+    {
+      "item": "Auto-rickshaw",
+      "sound_idea": "A two-note horn over a puttering engine",
+      "sound_reason": "An auto-rickshaw"
+    },
+    {
+      "item": "Jeep",
+      "sound_idea": "A low engine and two beeps",
+      "sound_reason": "Wikipedia's Thodikana article says jeeps can be hired in Sullia"
+    },
+    {
+      "item": "Private bus",
+      "sound_idea": "A quick musical horn",
+      "sound_reason": "Different from the KSRTC bus"
+    },
+    {
+      "item": "KSRTC bus",
+      "sound_idea": "One long, deep horn",
+      "sound_reason": "A state-run bus"
+    },
+    {
+      "item": "Truck",
+      "sound_idea": "Two low horn blasts",
+      "sound_reason": "A truck"
+    },
+    {
+      "item": "Road signs",
+      "sound_idea": "A vehicle passing by",
+      "sound_reason": "They stand beside highways"
+    },
+    {
+      "item": "Tour",
+      "sound_idea": "A guide's two-note bell",
+      "sound_reason": "It starts a guided tour"
+    },
+    {
+      "item": "Filters",
+      "sound_idea": "A short sound for each group, such as one heartbeat for hospitals",
+      "sound_reason": "Tells people which group they chose"
+    },
+    {
+      "item": "Game: load a sack",
+      "sound_idea": "Nuts rattling into a sack",
+      "sound_reason": "Loading areca nut"
+    },
+    {
+      "item": "Game: pothole",
+      "sound_idea": "A thud and loose gravel",
+      "sound_reason": "A jeep hitting a pothole"
+    },
+    {
+      "item": "Game: hop",
+      "sound_idea": "An engine revving",
+      "sound_reason": "The jeep jumping"
+    },
+    {
+      "item": "Game: delivery",
+      "sound_idea": "A sack landing, a rising tune, then the place's own sound",
+      "sound_reason": "The place receives its order"
+    }
+  ]
 }

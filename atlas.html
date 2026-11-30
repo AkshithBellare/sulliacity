@@ -2,21 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <title>Civic Data Atlas — __SITE_NAME__</title>
-    <meta name="description" content="Interactive thematic civic data atlas for __SITE_NAME__: administrative boundaries, choropleth data lenses, civic overlays, and GPS lookup." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taluk Atlas — __SITE_NAME__</title>
+    <meta name="description" content="Compare Sullia taluk's villages and the town's 20 wards by height, steep land, tree cover and built-up land." />
+    <link rel="canonical" href="__SITE_URL__/atlas.html" />
+    <meta property="og:title" content="Taluk Atlas — __SITE_NAME__" />
+    <meta property="og:description" content="Compare Sullia taluk's villages and the town's 20 wards by height, steep land, tree cover and built-up land." />
+    <meta property="og:url" content="__SITE_URL__/atlas.html" />
+    <meta property="og:image" content="__SITE_URL__/og/home.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700;800&display=swap"
     />
     <link rel="stylesheet" href="/src/atlas.css" />
+    <link rel="stylesheet" href="/src/city.css" />
     <script>
       (function () {
         try {
-          var t = localStorage.getItem('city-portal:theme');
+          var t = localStorage.getItem('sullia-city:theme');
           if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
         } catch (e) {}
       })();
@@ -28,7 +35,7 @@
         <a class="back-pill" href="/">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" /></svg>
           <span id="back-label" class="back-label-text">__SITE_NAME__</span>
-          <span id="atlas-badge" class="topbar-badge">Data Atlas</span>
+          <span id="atlas-badge" class="topbar-badge">Taluk Atlas</span>
         </a>
 
         <div id="search-wrap" class="topbar-search-wrap">
@@ -40,7 +47,7 @@
             id="atlas-search"
             class="atlas-search"
             type="search"
-            placeholder="Find ward, zone, area, or overlay…"
+            placeholder="Find a village or ward"
             autocomplete="off"
             aria-label="Search administrative units or map overlays"
           />
@@ -78,9 +85,9 @@
       <div id="theme-strip" class="theme-strip" role="radiogroup" aria-label="Choropleth data lens" hidden></div>
     </header>
 
-    <main id="atlas-viewport" class="atlas-viewport" aria-label="Interactive thematic civic data atlas">
+    <main id="atlas-viewport" class="atlas-viewport" aria-label="Taluk atlas map">
       <div id="atlas-stage" class="atlas-stage">
-        <svg id="atlas-svg" class="atlas-svg" role="img" aria-label="Civic Data Atlas map"></svg>
+        <svg id="atlas-svg" class="atlas-svg" role="img" aria-label="Map of Sullia taluk villages and town wards"></svg>
       </div>
     </main>
 

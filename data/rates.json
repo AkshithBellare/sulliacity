@@ -1,17 +1,30 @@
 {
-  "generated_at": "2026-01-01T08:00:00+05:30",
-  "region": "Sample District, India",
+  "generated_at": "2026-11-30T11:29:28+05:30",
+  "region": "Dakshina Kannada",
+  "gold_city": "Mangaluru",
   "fuel": {
-    "petrol_inr": null,
-    "diesel_inr": null,
-    "lpg_14kg_inr": null,
-    "source": ""
+    "petrol_inr": 110.1,
+    "diesel_inr": 98.03,
+    "lpg_14kg_inr": 949.5,
+    "source": "Goodreturns",
+    "as_of": {
+      "petrol_inr": "2026-11-30",
+      "diesel_inr": "2026-11-30",
+      "lpg_14kg_inr": "2026-11-30"
+    },
+    "source_urls": {
+      "petrol_inr": "https://www.goodreturns.in/petrol-price-in-dakshina-kannada.html",
+      "diesel_inr": "https://www.goodreturns.in/diesel-price-in-dakshina-kannada.html",
+      "lpg_14kg_inr": "https://www.goodreturns.in/lpg-price-in-dakshina-kannada.html"
+    },
+    "fetched_at": "2026-11-30T11:29:28+05:30"
   },
   "metals": {
-    "gold_22k_10g_inr": null,
-    "gold_24k_10g_inr": null,
-    "silver_1kg_inr": null,
-    "source": ""
-  },
-  "disclaimer": "Populate via a live fuel & gold fetcher for your city."
+    "gold_22k_10g_inr": 117450,
+    "gold_24k_10g_inr": 128130,
+    "as_of": "2026-11-30",
+    "source": "Goodreturns",
+    "source_url": "https://www.goodreturns.in/gold-rates/mangalore.html",
+    "fetched_at": "2026-11-30T11:29:28+05:30"
+  }
 }

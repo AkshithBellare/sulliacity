@@ -1,5 +1,32 @@
 {
-  "updated_at": "2026-01-01",
+  "updated_at": "2026-11-30",
   "schema_version": 1,
-  "representatives": []
+  "note": "We couldn't confirm the current town panchayat president, so no one is listed for that role.",
+  "note_local": "ಪಟ್ಟಣ ಪಂಚಾಯತ್‌ನ ಈಗಿನ ಅಧ್ಯಕ್ಷರ ಹೆಸರನ್ನು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಅದನ್ನು ತೋರಿಸಿಲ್ಲ.",
+  "representatives": [
+    {
+      "role": "Member of Parliament",
+      "role_local": "ಸಂಸದರು",
+      "name": "Capt. Brijesh Chowta",
+      "name_local": "ಕ್ಯಾ. ಬ್ರಿಜೇಶ್ ಚೌಟ",
+      "constituency": "Dakshina Kannada",
+      "constituency_local": "ದಕ್ಷಿಣ ಕನ್ನಡ",
+      "party": "BJP",
+      "party_local": "ಬಿಜೆಪಿ",
+      "sourceUrl": "https://prsindia.org/mptrack/18-lok-sabha/captain-brijesh-chowta",
+      "fetchedAt": "2026-11-30"
+    },
+    {
+      "role": "MLA",
+      "role_local": "ಶಾಸಕಿ",
+      "name": "Bhagirathi Murulya",
+      "name_local": "ಭಾಗೀರಥಿ ಮುರುಳ್ಯ",
+      "constituency": "Sullia",
+      "constituency_local": "ಸುಳ್ಯ",
+      "party": "BJP",
+      "party_local": "ಬಿಜೆಪಿ",
+      "sourceUrl": "https://prsindia.org/mlatrack/bhagirathi-murulya",
+      "fetchedAt": "2026-11-30"
+    }
+  ]
 }

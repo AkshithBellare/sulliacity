@@ -10,10 +10,29 @@ import siteConfig from '../site.config.json';
 import snapshot from '../data/atlas_snapshot.json';
 import enrichment from '../data/atlas_enrichment.json';
 import { initAnalytics, trackEvent } from './analytics.js';
+import { getLang, initLang, LOCAL_LANG, pickText, setLang } from './i18n.js';
+
+const UI = {
+  en: {
+    back: 'Sullia City', badge: 'Taluk Atlas', find: 'Find a village or ward', ward: 'Ward', village: 'Village', area: 'Land area',
+    rank: 'Rank', of: 'of', highest: 'highest first', layers: 'Map layers', none: 'No matching villages or wards', close: 'Close',
+    locating: 'Finding your village or ward…', noGps: "Couldn't get your location. Check your browser's location permission.",
+    outside: "You're outside Sullia taluk, or outside the town if you're viewing wards.", inWard: "You're in", source: 'Source', compared: 'Compared with other areas of the same type.',
+    note: 'Permanent water is left out.', credit: `Boundaries: KGIS · As of ${snapshot.fetched_at.slice(0, 10)}`,
+  },
+  local: {
+    back: 'ಸುಳ್ಯ', badge: 'ತಾಲೂಕು ಅಟ್ಲಾಸ್', find: 'ಗ್ರಾಮ ಅಥವಾ ವಾರ್ಡ್ ಹುಡುಕಿ', ward: 'ವಾರ್ಡ್', village: 'ಗ್ರಾಮ', area: 'ಭೂಪ್ರದೇಶ',
+    rank: 'ಸ್ಥಾನ', of: '/', highest: 'ಹೆಚ್ಚಿನಿಂದ ಕಡಿಮೆಗೆ', layers: 'ನಕ್ಷೆಯ ಪದರಗಳು', none: 'ಯಾವುದೇ ಗ್ರಾಮ ಅಥವಾ ವಾರ್ಡ್ ಸಿಗಲಿಲ್ಲ', close: 'ಮುಚ್ಚಿ',
+    locating: 'ನಿಮ್ಮ ಗ್ರಾಮ ಅಥವಾ ವಾರ್ಡ್ ಹುಡುಕಲಾಗುತ್ತಿದೆ…', noGps: 'ನಿಮ್ಮ ಸ್ಥಳ ಸಿಗಲಿಲ್ಲ. ಬ್ರೌಸರ್‌ನ ಸ್ಥಳ ಅನುಮತಿ ಪರಿಶೀಲಿಸಿ.',
+    outside: 'ನೀವು ಸುಳ್ಯ ತಾಲೂಕಿನ ಹೊರಗಿದ್ದೀರಿ (ವಾರ್ಡ್‌ಗಳನ್ನು ನೋಡುತ್ತಿದ್ದರೆ, ಪಟ್ಟಣದ ಹೊರಗಿದ್ದೀರಿ).', inWard: 'ನೀವು ಇರುವ ಸ್ಥಳ:', source: 'ಮೂಲ', compared: 'ಇದೇ ಬಗೆಯ ಇತರ ಪ್ರದೇಶಗಳೊಂದಿಗೆ ಹೋಲಿಕೆ.',
+    note: 'ಶಾಶ್ವತ ಜಲಪ್ರದೇಶ ಸೇರಿಲ್ಲ.', credit: `ಗಡಿಗಳು: KGIS · ${snapshot.fetched_at.slice(0, 10)}ರಂತೆ`,
+  },
+};
+const ui = (key) => (getLang() === LOCAL_LANG ? UI.local : UI.en)[key];
+const label = (item) => pickText(item.label, item.label_local);
 
 const STORAGE_PREFIX = siteConfig.storagePrefix || 'city-portal';
-const LOCAL_LANG = siteConfig.localLang || 'hi';
-const LOCAL_LABEL = siteConfig.localLangLabel || 'हिन्दी';
+const LOCAL_LABEL = siteConfig.localLangLabel || 'ಕನ್ನಡ';
 
 const LEVELS = snapshot?.levels || [];
 const OVERLAYS = snapshot?.overlays || [];
@@ -25,7 +44,6 @@ const SVG_H = 820;
 const PAD = 48;
 
 const state = {
-  lang: 'en',
   levelId: LEVELS[0]?.id || '',
   themeId: THEMES[0]?.id || 'none',
   activeOverlays: new Set(OVERLAYS.filter((o) => o.defaultVisible).map((o) => o.id)),
@@ -99,6 +117,9 @@ function geometryToPath(geom) {
   if (geom.type === 'MultiPolygon') {
     return (geom.coordinates || []).flatMap((poly) => poly.map(ringToPath)).join(' ');
   }
+  if (geom.type === 'MultiLineString') {
+    return (geom.coordinates || []).map((coordinates) => geometryToPath({ type: 'LineString', coordinates })).join('');
+  }
   if (geom.type === 'LineString') {
     return (geom.coordinates || [])
       .map(([lon, lat], i) => {
@@ -129,28 +150,27 @@ function pointInFeature(lon, lat, feat) {
   return false;
 }
 
-/* ---------- Choropleth Color Ramp ---------- */
-function activeLevel() {
-  return LEVELS.find((l) => l.id === state.levelId) || LEVELS[0];
+/* ---------- Colours and ranks ---------- */
+const features = () => (LEVELS.find((l) => l.id === state.levelId) || LEVELS[0])?.features || [];
+const activeTheme = () => THEMES.find((x) => x.id === state.themeId) || THEMES[0];
+const metricsOf = (f) => METRICS[f.id] || {};
+/** Villages and town wards are measured on separate colour scales. */
+const scaleOf = (theme) => theme.scales[state.levelId] || theme;
+const kindOf = (f) => (f.id.startsWith('ward-') ? `${ui('ward')} ${f.properties.number}` : ui('village'));
+const wardName = (f) => pickText(f.properties.name, f.properties.name_local);
+
+function colorFor(value, theme) {
+  if (value == null) return 'var(--line)';
+  return theme.palette[scaleOf(theme).breaks.filter((b) => value >= b).length];
 }
 
-function activeTheme() {
-  return THEMES.find((t) => t.id === state.themeId) || null;
-}
-
-function colorForValue(val, theme) {
-  if (!theme || val == null || Number.isNaN(Number(val))) return 'var(--zone-a-fill)';
-  const palette = theme.palette || ['#e5f5e0', '#a1d99b', '#41ab5d', '#006d2c'];
-  const min = theme.min ?? 0;
-  const max = theme.max ?? 100;
-  const ratio = Math.max(0, Math.min(1, (Number(val) - min) / Math.max(0.0001, max - min)));
-  const idx = Math.min(palette.length - 1, Math.floor(ratio * palette.length));
-  return palette[idx];
+/** 1 is the highest value. Wards with the same value share a rank. */
+function rankOf(value, key) {
+  return 1 + features().filter((f) => metricsOf(f)[key] > value).length;
 }
 
 let toastTimer = 0;
 function showToast(msg) {
-  if (!els.toast) return;
   els.toast.textContent = msg;
   els.toast.hidden = false;
   clearTimeout(toastTimer);
@@ -159,352 +179,438 @@ function showToast(msg) {
   }, 3200);
 }
 
-/* ---------- Pan & Zoom ---------- */
+/* ---------- Pan and zoom ---------- */
+const MIN_SCALE = 0.3;
+const MAX_SCALE = 24; // the town is small compared with the taluk
+let suppressClick = false;
+
 function applyTransform() {
-  if (!els.stage) return;
+  const { width, height } = els.viewport.getBoundingClientRect();
+  state.tx = Math.min(width / 2, Math.max(width / 2 - SVG_W * state.scale, state.tx));
+  state.ty = Math.min(height / 2, Math.max(height / 2 - SVG_H * state.scale, state.ty));
   els.stage.style.transform = `translate3d(${state.tx}px, ${state.ty}px, 0) scale(${state.scale})`;
+  els.stage.style.setProperty('--dot', String(5.5 / state.scale));
+  els.stage.style.setProperty('--px', `${1 / state.scale}px`); // one screen pixel at any zoom
+}
+
+function zoomAt(factor, clientX, clientY) {
+  const rect = els.viewport.getBoundingClientRect();
+  const x = clientX - rect.left;
+  const y = clientY - rect.top;
+  const next = Math.max(MIN_SCALE, Math.min(MAX_SCALE, state.scale * factor));
+  state.tx = x - ((x - state.tx) * next) / state.scale;
+  state.ty = y - ((y - state.ty) * next) / state.scale;
+  state.scale = next;
+  applyTransform();
+}
+
+function zoomCenter(factor) {
+  const r = els.viewport.getBoundingClientRect();
+  zoomAt(factor, r.left + r.width / 2, r.top + r.height / 2);
+}
+
+/** Bounds of the level being shown, in drawing units. */
+function levelBox() {
+  let [x0, y0, x1, y1] = [Infinity, Infinity, -Infinity, -Infinity];
+  for (const f of features()) {
+    const polys = f.geometry.type === 'MultiPolygon' ? f.geometry.coordinates : [f.geometry.coordinates];
+    for (const [lon, lat] of polys.flatMap((poly) => poly[0])) {
+      const [x, y] = project(lat, lon);
+      [x0, y0, x1, y1] = [Math.min(x0, x), Math.min(y0, y), Math.max(x1, x), Math.max(y1, y)];
+    }
+  }
+  return { x: x0, y: y0, w: x1 - x0, h: y1 - y0 };
 }
 
 function resetView() {
-  if (!els.viewport) return;
   const rect = els.viewport.getBoundingClientRect();
-  const s = Math.min(rect.width / SVG_W, rect.height / SVG_H) * 0.92;
-  state.scale = Math.max(0.45, Math.min(2.2, s));
-  state.tx = (rect.width - SVG_W * state.scale) / 2;
-  state.ty = (rect.height - SVG_H * state.scale) / 2 + 24;
+  const top = document.getElementById('atlas-topbar').getBoundingClientRect().bottom + 8;
+  // On phones the legend runs along the bottom, so fit the city above it.
+  const bottom = rect.width < 820 ? rect.height - els.legend.getBoundingClientRect().top + 10 : 24;
+  const { x, y, w, h } = levelBox();
+  const space = Math.max(160, rect.height - top - bottom);
+  state.scale = Math.max(MIN_SCALE, Math.min((rect.width - 24) / w, space / h));
+  state.tx = rect.width / 2 - (x + w / 2) * state.scale;
+  state.ty = top + space / 2 - (y + h / 2) * state.scale;
+  applyTransform();
+}
+
+function focusFeature(f) {
+  const box = els.svg.querySelector(`path[data-fid="${f.id}"]`)?.getBBox();
+  if (!box) return;
+  const rect = els.viewport.getBoundingClientRect();
+  const mobile = rect.width < 820;
+  state.scale = Math.max(state.scale, Math.min(MAX_SCALE / 2, rect.width / (box.width * 3)));
+  state.tx = rect.width * (mobile ? 0.5 : 0.6) - (box.x + box.width / 2) * state.scale;
+  state.ty = rect.height * (mobile ? 0.38 : 0.55) - (box.y + box.height / 2) * state.scale;
   applyTransform();
 }
 
 function bindPanZoom() {
-  if (!els.viewport) return;
-  els.viewport.style.touchAction = 'none';
   const pointers = new Map();
   let lastDist = 0;
+  let lastMid = null;
+  let travelled = 0;
 
+  // A drag can start on a ward. Moving more than 6px counts as a drag, not a tap.
   els.viewport.addEventListener('pointerdown', (e) => {
-    if (e.target.closest('path[data-fid], circle[data-oid]')) return;
-    els.viewport.setPointerCapture(e.pointerId);
+    if (!pointers.size) {
+      travelled = 0;
+      suppressClick = false;
+    }
     pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     lastDist = 0;
+    lastMid = null;
   });
-
-  els.viewport.addEventListener('pointermove', (e) => {
-    if (!pointers.has(e.pointerId)) return;
+  window.addEventListener('pointermove', (e) => {
     const prev = pointers.get(e.pointerId);
+    if (!prev) return;
     pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    if (pointers.size === 1) {
+    travelled += Math.hypot(e.clientX - prev.x, e.clientY - prev.y);
+    if (travelled > 6 || pointers.size > 1) suppressClick = true;
+    if (pointers.size === 1 && suppressClick) {
       state.tx += e.clientX - prev.x;
       state.ty += e.clientY - prev.y;
       applyTransform();
     } else if (pointers.size === 2) {
-      const [p1, p2] = Array.from(pointers.values());
+      const [p1, p2] = [...pointers.values()];
       const dist = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+      const mid = { x: (p1.x + p2.x) / 2, y: (p1.y + p2.y) / 2 };
       if (lastDist > 0) {
-        state.scale = Math.max(0.4, Math.min(4.5, state.scale * (dist / lastDist)));
-        applyTransform();
+        state.tx += mid.x - lastMid.x;
+        state.ty += mid.y - lastMid.y;
+        zoomAt(dist / lastDist, mid.x, mid.y);
       }
       lastDist = dist;
+      lastMid = mid;
     }
   });
-
   const end = (e) => {
     pointers.delete(e.pointerId);
     lastDist = 0;
+    lastMid = null;
   };
-  els.viewport.addEventListener('pointerup', end);
-  els.viewport.addEventListener('pointercancel', end);
-
-  els.viewport.addEventListener(
-    'wheel',
-    (e) => {
-      e.preventDefault();
-      state.scale = Math.max(0.4, Math.min(4.5, state.scale * (e.deltaY < 0 ? 1.12 : 0.89)));
-      applyTransform();
-    },
-    { passive: false }
-  );
+  window.addEventListener('pointerup', end);
+  window.addEventListener('pointercancel', end);
+  els.viewport.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    zoomAt(Math.exp(-Math.max(-60, Math.min(60, e.deltaY)) * 0.004), e.clientX, e.clientY);
+  }, { passive: false });
 }
 
-/* ---------- UI Chrome ---------- */
-function renderTabsAndChips() {
-  if (els.modeTabs) {
-    els.modeTabs.innerHTML = LEVELS.map(
-      (lv) => `
-      <button type="button" class="mode-tab ${lv.id === state.levelId ? 'is-active' : ''}" data-level="${esc(lv.id)}" role="tab" aria-selected="${lv.id === state.levelId}">
-        ${esc(lv.label)}
-      </button>`
-    ).join('');
-    els.modeTabs.onclick = (e) => {
-      const btn = e.target.closest('button[data-level]');
-      if (!btn) return;
-      state.levelId = btn.dataset.level;
-      state.selectedFeatureId = null;
-      els.detailSheet?.classList.remove('is-open');
-      renderTabsAndChips();
-      renderMap();
-    };
-  }
-
-  if (els.overlayChips) {
-    els.overlayChips.innerHTML = OVERLAYS.map(
-      (ov) => `
-      <button type="button" class="overlay-chip ${state.activeOverlays.has(ov.id) ? 'is-active' : ''}" data-overlay="${esc(ov.id)}" aria-pressed="${state.activeOverlays.has(ov.id)}">
-        <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${esc(ov.color || 'var(--accent)')};margin-right:6px;"></span>
-        ${esc(ov.label)}
-      </button>`
-    ).join('');
-    els.overlayChips.onclick = (e) => {
-      const btn = e.target.closest('button[data-overlay]');
-      if (!btn) return;
-      const id = btn.dataset.overlay;
-      if (state.activeOverlays.has(id)) state.activeOverlays.delete(id);
-      else state.activeOverlays.add(id);
-      renderTabsAndChips();
-      renderMap();
-    };
-  }
-
-  if (els.layersCount) {
-    els.layersCount.textContent = String(state.activeOverlays.size);
-  }
-
-  if (els.themeStrip) {
-    if (!THEMES.length) {
-      els.themeStrip.hidden = true;
-    } else {
-      els.themeStrip.hidden = false;
-      els.themeStrip.innerHTML = [
-        { id: 'none', label: 'Boundaries Only' },
-        ...THEMES,
-      ]
-        .map(
-          (th) => `
-        <button type="button" class="theme-chip ${th.id === state.themeId ? 'is-active' : ''}" data-theme-id="${esc(th.id)}" role="radio" aria-checked="${th.id === state.themeId}">
-          ${esc(th.label)}
-        </button>`
-        )
-        .join('');
-      els.themeStrip.onclick = (e) => {
-        const btn = e.target.closest('button[data-theme-id]');
-        if (!btn) return;
-        state.themeId = btn.dataset.themeId;
-        renderTabsAndChips();
-        renderMap();
-      };
-    }
-  }
-
-  if (els.snapshotPill) {
-    els.snapshotPill.textContent = snapshot?.source ? `Source: ${snapshot.source}` : 'Civic Data Atlas';
-  }
+/* ---------- Controls ---------- */
+function renderControls() {
+  els.modeTabs.innerHTML = LEVELS.map((lv) =>
+    `<button type="button" class="mode-tab" role="tab" data-level="${esc(lv.id)}" aria-selected="${lv.id === state.levelId}">${esc(label(lv))}</button>`).join('');
+  els.themeStrip.hidden = !THEMES.length;
+  els.themeStrip.innerHTML = THEMES.map((th) =>
+    `<button type="button" class="theme-pill" role="radio" data-theme-id="${esc(th.id)}" aria-checked="${th.id === state.themeId}">${esc(label(th))}</button>`).join('');
+  els.overlayChips.innerHTML = OVERLAYS.map((ov) =>
+    `<button type="button" class="overlay-chip" data-overlay="${esc(ov.id)}" aria-pressed="${state.activeOverlays.has(ov.id)}"><span class="swatch" style="background:${esc(ov.color)}"></span>${esc(label(ov))}</button>`).join('');
+  els.layersCount.textContent = String(state.activeOverlays.size);
+  els.layersSheet.innerHTML = `
+    <div class="sheet-top"><h2>${esc(ui('layers'))}</h2><button type="button" class="mc-close" data-close aria-label="${esc(ui('close'))}">×</button></div>
+    ${OVERLAYS.map((ov) => `<button type="button" class="layer-row" data-overlay="${esc(ov.id)}" aria-pressed="${state.activeOverlays.has(ov.id)}">
+      <span class="swatch" style="background:${esc(ov.color)}"></span>${esc(label(ov))}<b aria-hidden="true">${state.activeOverlays.has(ov.id) ? '✓' : ''}</b></button>`).join('')}`;
 }
 
 function renderLegend() {
-  if (!els.legend) return;
-  const theme = activeTheme();
-  if (!theme) {
-    els.legend.innerHTML = `<div style="font-size:12px;font-weight:600;">${esc(activeLevel()?.label || 'Boundaries')}</div>`;
-    return;
-  }
-  const palette = theme.palette || ['#e5f5e0', '#a1d99b', '#41ab5d', '#006d2c'];
+  const th = activeTheme();
+  const edges = [scaleOf(th).min, ...scaleOf(th).breaks];
+  const pct = th.unit === '%' ? '%' : '';
   els.legend.innerHTML = `
-    <div style="font-size:12px;font-weight:700;margin-bottom:6px;">${esc(theme.label)} ${theme.unit ? `(${esc(theme.unit)})` : ''}</div>
-    <div style="display:flex;height:10px;border-radius:999px;overflow:hidden;min-width:140px;">
-      ${palette.map((c) => `<span style="flex:1;background:${esc(c)};"></span>`).join('')}
-    </div>
-    <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:4px;">
-      <span>${esc(theme.min ?? 0)}</span>
-      <span>${esc(theme.max ?? 100)}</span>
-    </div>
-  `;
+    <strong>${esc(label(th))} (${esc(th.unit)})</strong>
+    <div class="legend-scale">${th.palette.map((c, i) => `<span><i style="background:${esc(c)}"></i>${esc(edges[i])}${pct}${i === 4 ? '+' : ''}</span>`).join('')}</div>
+    <p>${esc(pickText(th.note, th.note_local))}</p>
+    <p>${esc(ui('source'))}: ${esc(th.source)}</p>`;
 }
 
-/* ---------- SVG Map Render ---------- */
+/* ---------- Map ---------- */
 function renderMap() {
-  if (!els.svg) return;
-  const level = activeLevel();
-  const theme = activeTheme();
-  const features = level?.features || [];
-
+  const th = activeTheme();
   els.svg.setAttribute('viewBox', `0 0 ${SVG_W} ${SVG_H}`);
-  els.svg.setAttribute('width', String(SVG_W));
-  els.svg.setAttribute('height', String(SVG_H));
+  els.svg.style.width = `${SVG_W}px`;
+  els.svg.style.height = `${SVG_H}px`;
 
-  const polyMarkup = features
-    .map((f) => {
-      const fid = f.id || f.properties?.id || f.properties?.name;
-      const metrics = METRICS[fid] || f.properties?.metrics || {};
-      const val = theme ? metrics[theme.metricKey] : null;
-      const fill = state.selectedFeatureId === fid ? 'var(--selected-fill)' : theme ? colorForValue(val, theme) : 'var(--zone-a-fill)';
-      const stroke = state.selectedFeatureId === fid ? 'var(--selected-stroke)' : 'var(--zone-a-stroke)';
-      return `<path data-fid="${esc(fid)}" d="${geometryToPath(f.geometry)}" fill="${fill}" stroke="${stroke}" stroke-width="${state.selectedFeatureId === fid ? 2.6 : 1.2}" style="cursor:pointer;transition:fill .15s ease;" />`;
-    })
-    .join('');
+  const wards = features().map((f) => {
+    const value = metricsOf(f)[th.metricKey];
+    const selected = f.id === state.selectedFeatureId;
+    return `<path class="ward ${selected ? 'is-selected' : ''}" data-fid="${esc(f.id)}" tabindex="0" role="button" d="${geometryToPath(f.geometry)}" fill="${colorFor(value, th)}"
+      aria-label="${esc(`${wardName(f)}, ${label(th)} ${value} ${th.unit}`)}" />`;
+  });
+  // Draw the selected ward last so its neighbours don't cover its outline.
+  const selectedIndex = features().findIndex((f) => f.id === state.selectedFeatureId);
+  if (selectedIndex >= 0) wards.push(wards.splice(selectedIndex, 1)[0]);
 
-  const overlayMarkup = OVERLAYS.filter((ov) => state.activeOverlays.has(ov.id))
-    .map((ov) => {
-      const color = ov.color || 'var(--accent)';
-      return (ov.features || [])
-        .map((f, idx) => {
-          if (f.geometry?.type === 'Point') {
-            const [lon, lat] = f.geometry.coordinates;
-            const [x, y] = project(lat, lon);
-            return `<circle data-oid="${esc(ov.id)}:${idx}" cx="${x}" cy="${y}" r="6" fill="${esc(color)}" stroke="#fff" stroke-width="1.8" style="cursor:pointer;" />`;
-          }
-          return `<path d="${geometryToPath(f.geometry)}" fill="none" stroke="${esc(color)}" stroke-width="2.5" stroke-linecap="round" />`;
-        })
-        .join('');
-    })
-    .join('');
+  const overlays = OVERLAYS.filter((ov) => state.activeOverlays.has(ov.id)).map((ov) =>
+    ov.features.map((f, i) => {
+      if (f.geometry.type === 'Point') {
+        const [x, y] = project(f.geometry.coordinates[1], f.geometry.coordinates[0]);
+        return `<circle data-point="${esc(ov.id)}:${i}" cx="${x}" cy="${y}" style="r:calc(var(--dot) * 1px);cursor:pointer" fill="${esc(ov.color)}" stroke="#fff" class="atlas-dot" />`;
+      }
+      const area = f.geometry.type.endsWith('Polygon');
+      return `<path d="${geometryToPath(f.geometry)}" fill="${area ? esc(ov.color) : 'none'}" stroke="${esc(ov.color)}" class="${area ? 'atlas-area' : 'atlas-line'}" pointer-events="none" />`;
+    }).join('')).join('');
 
-  els.svg.innerHTML = `<g id="atlas-polys">${polyMarkup}</g><g id="atlas-overlays">${overlayMarkup}</g>`;
-
-  els.svg.onclick = (e) => {
-    const poly = e.target.closest('path[data-fid]');
-    if (poly) {
-      const fid = poly.dataset.fid;
-      const feat = features.find((f) => (f.id || f.properties?.id || f.properties?.name) === fid);
-      if (feat) openDetail(feat);
-    }
-  };
-
+  els.svg.innerHTML = `<g>${wards.join('')}</g><g>${overlays}</g>`;
   renderLegend();
 }
 
-function openDetail(feat) {
-  const fid = feat.id || feat.properties?.id || feat.properties?.name;
-  state.selectedFeatureId = fid;
-  renderMap();
-  if (!els.detailSheet) return;
-  const props = feat.properties || {};
-  const metrics = METRICS[fid] || props.metrics || {};
-
-  els.detailSheet.classList.add('is-open');
-  els.detailSheet.innerHTML = `
-    <div style="padding:18px 20px;">
-      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;">
-        <div>
-          <span style="font-size:11px;font-weight:700;text-transform:uppercase;color:var(--accent);">${esc(activeLevel()?.label || 'Area')}</span>
-          <h2 style="margin:4px 0 0;font-family:var(--font-display);font-size:20px;">${esc(props.name || fid)}</h2>
-          ${props.parent ? `<div style="font-size:12px;color:var(--muted);margin-top:2px;">${esc(props.parent)}</div>` : ''}
-        </div>
-        <button type="button" id="detail-close" style="min-width:44px;min-height:44px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);border-radius:12px;font-size:18px;cursor:pointer;" aria-label="Close inspector">×</button>
-      </div>
-      ${
-        THEMES.length
-          ? `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:14px;">
-              ${THEMES.map(
-                (th) => `
-                <div style="padding:10px 12px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);">
-                  <div style="font-size:11px;color:var(--muted);">${esc(th.label)}</div>
-                  <strong style="font-size:17px;">${metrics[th.metricKey] != null ? esc(metrics[th.metricKey]) : '—'}${th.unit && metrics[th.metricKey] != null ? ` ${esc(th.unit)}` : ''}</strong>
-                </div>`
-              ).join('')}
-            </div>`
-          : ''
-      }
-      ${props.notes ? `<p style="margin:12px 0 0;font-size:13px;color:var(--ink-2);line-height:1.5;">${esc(props.notes)}</p>` : ''}
-    </div>
-  `;
-  els.detailSheet.querySelector('#detail-close')?.addEventListener('click', () => {
-    state.selectedFeatureId = null;
-    els.detailSheet.classList.remove('is-open');
-    renderMap();
-  });
-  trackEvent('atlas_feature_select', { id: fid });
+function pointAt(target) {
+  const ref = target.closest?.('[data-point]')?.dataset.point;
+  if (!ref) return null;
+  const [id, i] = ref.split(':');
+  const ov = OVERLAYS.find((o) => o.id === id);
+  const p = ov.features[Number(i)].properties;
+  return `${label(ov)}: ${pickText(p.name, p.name_local)}`;
 }
 
-/* ---------- Search & Controls ---------- */
-function bindSearchAndControls() {
-  if (els.searchInput && els.searchResults) {
-    els.searchInput.addEventListener('input', () => {
-      const q = els.searchInput.value.trim().toLowerCase();
-      if (!q) {
-        els.searchResults.hidden = true;
-        return;
-      }
-      const features = activeLevel()?.features || [];
-      const hits = features
-        .filter((f) => String(f.properties?.name || f.id || '').toLowerCase().includes(q))
-        .slice(0, 8);
-      els.searchResults.hidden = false;
-      els.searchResults.innerHTML = hits.length
-        ? hits
-            .map(
-              (f) =>
-                `<button type="button" data-hit="${esc(f.id || f.properties?.id || f.properties?.name)}" style="display:block;width:100%;text-align:left;padding:10px 12px;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;font-size:13px;">${esc(f.properties?.name || f.id)}</button>`
-            )
-            .join('')
-        : `<div style="padding:10px 12px;font-size:13px;color:var(--muted);">No matching areas</div>`;
-    });
+function closeSheets() {
+  state.selectedFeatureId = null;
+  for (const sheet of [els.detailSheet, els.layersSheet]) {
+    sheet.classList.remove('is-open');
+    sheet.inert = true;
+  }
+  document.body.classList.remove('has-sheet-open');
+  renderMap();
+}
 
-    els.searchResults.addEventListener('click', (e) => {
-      const btn = e.target.closest('button[data-hit]');
-      if (!btn) return;
-      const feat = (activeLevel()?.features || []).find(
-        (f) => (f.id || f.properties?.id || f.properties?.name) === btn.dataset.hit
-      );
-      if (feat) openDetail(feat);
-      els.searchResults.hidden = true;
+function openSheet(sheet) {
+  const other = sheet === els.detailSheet ? els.layersSheet : els.detailSheet;
+  other.classList.remove('is-open');
+  other.inert = true;
+  sheet.inert = false;
+  sheet.classList.add('is-open');
+  // On desktop the panel doesn't cover the map controls, so they stay visible.
+  document.body.classList.toggle('has-sheet-open', window.innerWidth < 820);
+}
+
+function openDetail(f, { focus = false } = {}) {
+  state.selectedFeatureId = f.id;
+  renderMap();
+  if (focus) focusFeature(f);
+  const m = metricsOf(f);
+  const total = features().length;
+  els.detailSheet.innerHTML = `
+    <div class="sheet-top">
+      <div><span class="mc-when">${esc(kindOf(f))}</span><h2>${esc(wardName(f))}</h2></div>
+      <button type="button" class="mc-close" data-close aria-label="${esc(ui('close'))}">×</button>
+    </div>
+    <div class="metric-list">${THEMES.map((th) => {
+      const v = m[th.metricKey];
+      const { min, max } = scaleOf(th);
+      const width = max > min ? (100 * (v - min)) / (max - min) : 0;
+      return `<div class="metric-row"><span>${esc(label(th))}</span><strong>${esc(v)}${th.unit === '%' ? '%' : ` ${esc(th.unit)}`}</strong>
+        <div class="metric-bar"><i style="width:${width.toFixed(1)}%"></i></div>
+        <small>${esc(ui('rank'))} ${rankOf(v, th.metricKey)} ${esc(ui('of'))} ${total}, ${esc(ui('highest'))}</small></div>`;
+    }).join('')}</div>
+    <small>${esc(ui('area'))}: ${esc(m.land_km2)} km². ${esc(ui('note'))} ${esc(ui('compared'))}</small>`;
+  openSheet(els.detailSheet);
+  trackEvent('atlas_feature_select', { id: f.id });
+}
+
+/** Switch to the level that holds this area, and return the area. */
+function showLevelOf(id) {
+  const level = LEVELS.find((lv) => lv.features.some((f) => f.id === id));
+  if (!level) return null;
+  if (level.id !== state.levelId) {
+    state.levelId = level.id;
+    renderControls();
+    renderMap();
+  }
+  return level.features.find((f) => f.id === id);
+}
+
+/* ---------- Events ---------- */
+function bindEvents() {
+  const findWard = (target) => {
+    const id = target.closest?.('path[data-fid]')?.dataset.fid;
+    return id && features().find((f) => f.id === id);
+  };
+  els.svg.addEventListener('click', (e) => {
+    if (suppressClick) return;
+    const point = pointAt(e.target);
+    if (point) {
+      showToast(point);
+      return;
+    }
+    const ward = findWard(e.target);
+    if (ward) openDetail(ward);
+  });
+  els.svg.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const ward = findWard(e.target);
+    if (!ward) return;
+    e.preventDefault();
+    openDetail(ward);
+    els.detailSheet.querySelector('[data-close]').focus();
+  });
+  if (window.matchMedia('(hover: hover)').matches) {
+    els.svg.addEventListener('pointermove', (e) => {
+      const ward = findWard(e.target);
+      const th = activeTheme();
+      const text = pointAt(e.target) || (ward && `${wardName(ward)}: ${metricsOf(ward)[th.metricKey]}${th.unit === '%' ? '%' : ` ${th.unit}`}`);
+      els.tooltip.hidden = !text;
+      if (!text) return;
+      els.tooltip.textContent = text;
+      els.tooltip.style.left = `${Math.min(e.clientX + 14, window.innerWidth - els.tooltip.offsetWidth - 10)}px`;
+      els.tooltip.style.top = `${e.clientY + 14}px`;
+    });
+    els.svg.addEventListener('pointerleave', () => {
+      els.tooltip.hidden = true;
     });
   }
 
-  document.getElementById('zoom-in')?.addEventListener('click', () => {
-    state.scale = Math.min(4.5, state.scale * 1.22);
-    applyTransform();
+  els.modeTabs.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-level]');
+    if (!btn) return;
+    state.levelId = btn.dataset.level;
+    renderControls();
+    closeSheets();
+    resetView();
   });
-  document.getElementById('zoom-out')?.addEventListener('click', () => {
-    state.scale = Math.max(0.4, state.scale * 0.82);
-    applyTransform();
+  els.themeStrip.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-theme-id]');
+    if (!btn) return;
+    state.themeId = btn.dataset.themeId;
+    renderControls();
+    renderMap();
+    els.themeStrip.querySelector('[aria-checked="true"]').focus({ preventScroll: true });
   });
-  document.getElementById('zoom-reset')?.addEventListener('click', resetView);
+  const toggleOverlay = (e) => {
+    const btn = e.target.closest('[data-overlay]');
+    if (!btn) return;
+    const id = btn.dataset.overlay;
+    const parent = e.currentTarget;
+    if (!state.activeOverlays.delete(id)) state.activeOverlays.add(id);
+    renderControls();
+    renderMap();
+    parent.querySelector(`[data-overlay="${id}"]`)?.focus({ preventScroll: true });
+  };
+  els.overlayChips.addEventListener('click', toggleOverlay);
+  els.layersSheet.addEventListener('click', toggleOverlay);
+  document.getElementById('layers-btn').addEventListener('click', () => openSheet(els.layersSheet));
 
-  document.getElementById('locate-me')?.addEventListener('click', () => {
+  for (const sheet of [els.detailSheet, els.layersSheet]) {
+    sheet.addEventListener('click', (e) => {
+      if (e.target.closest('[data-close]')) closeSheets();
+    });
+    let startY = null;
+    sheet.addEventListener('touchstart', (e) => {
+      startY = sheet.scrollTop <= 0 ? e.touches[0].clientY : null;
+    }, { passive: true });
+    sheet.addEventListener('touchend', (e) => {
+      if (startY !== null && e.changedTouches[0].clientY - startY > 60) closeSheets();
+      startY = null;
+    });
+  }
+
+  // Search
+  const wrap = document.getElementById('search-wrap');
+  const closeSearch = () => {
+    wrap.classList.remove('is-open');
+    els.searchResults.hidden = true;
+    els.searchInput.value = '';
+  };
+  document.getElementById('search-toggle').addEventListener('click', () => {
+    wrap.classList.add('is-open');
+    els.searchInput.focus();
+  });
+  document.getElementById('search-close').addEventListener('click', closeSearch);
+  els.searchInput.addEventListener('input', () => {
+    const q = els.searchInput.value.trim().toLowerCase();
+    els.searchResults.hidden = !q;
+    if (!q) return;
+    const hits = LEVELS.flatMap((lv) => lv.features).filter((f) => {
+      const p = f.properties;
+      return `${p.name} ${p.name_local} ${p.kgis_name}`.toLowerCase().includes(q) || String(p.number) === q;
+    }).slice(0, 8);
+    els.searchResults.innerHTML = hits.length
+      ? hits.map((f) => `<button type="button" class="atlas-hit" data-hit="${esc(f.id)}">${esc(wardName(f))} <small>${esc(kindOf(f))}</small></button>`).join('')
+      : `<div class="mc-empty">${esc(ui('none'))}</div>`;
+  });
+  els.searchInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') els.searchResults.querySelector('button')?.click();
+  });
+  els.searchResults.addEventListener('click', (e) => {
+    const id = e.target.closest('[data-hit]')?.dataset.hit;
+    const ward = id && showLevelOf(id);
+    if (!ward) return;
+    closeSearch();
+    openDetail(ward, { focus: true });
+  });
+  window.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    closeSearch();
+    closeSheets();
+  });
+
+  document.getElementById('zoom-in').addEventListener('click', () => zoomCenter(1.35));
+  document.getElementById('zoom-out').addEventListener('click', () => zoomCenter(0.74));
+  document.getElementById('zoom-reset').addEventListener('click', resetView);
+  window.addEventListener('resize', resetView);
+
+  document.getElementById('locate-me').addEventListener('click', () => {
     if (!navigator.geolocation) {
-      showToast('GPS location is not supported in this browser.');
+      showToast(ui('noGps'));
       return;
     }
-    showToast('Checking your area via GPS…');
+    showToast(ui('locating'));
     navigator.geolocation.getCurrentPosition(
-      (pos) => {
-        const { latitude, longitude } = pos.coords;
-        const match = (activeLevel()?.features || []).find((f) => pointInFeature(longitude, latitude, f));
-        if (match) {
-          openDetail(match);
-          showToast(`You are in ${match.properties?.name || match.id}`);
-        } else {
-          showToast('Your GPS position is outside the current atlas boundary.');
+      ({ coords }) => {
+        const ward = features().find((f) => pointInFeature(coords.longitude, coords.latitude, f));
+        if (!ward) {
+          showToast(ui('outside'));
+          return;
         }
+        openDetail(ward, { focus: true });
+        showToast(`${ui('inWard')} ${wardName(ward)}`);
       },
-      () => showToast('Could not access GPS location.')
+      () => showToast(ui('noGps')),
+      { timeout: 12000 }
     );
   });
 
-  document.getElementById('theme-toggle')?.addEventListener('click', () => {
-    const isDark = document.documentElement.dataset.theme === 'dark';
-    const next = isDark ? 'light' : 'dark';
-    document.documentElement.dataset.theme = next;
+  document.getElementById('theme-toggle').addEventListener('click', () => {
+    const saved = document.documentElement.dataset.theme;
+    const isDark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.dataset.theme = isDark ? 'light' : 'dark';
     try {
-      localStorage.setItem(`${STORAGE_PREFIX}:theme`, next);
+      localStorage.setItem(`${STORAGE_PREFIX}:theme`, isDark ? 'light' : 'dark');
     } catch {
-      // ignore
+      // Storage can be blocked; the theme still changes for this visit.
     }
   });
-
-  const langBtn = document.getElementById('lang-toggle');
-  if (langBtn) {
-    langBtn.addEventListener('click', () => {
-      state.lang = state.lang === 'en' ? LOCAL_LANG : 'en';
-      document.documentElement.lang = state.lang;
-      langBtn.textContent = state.lang === 'en' ? LOCAL_LABEL : 'EN';
-    });
-  }
+  document.getElementById('lang-toggle').addEventListener('click', () => {
+    setLang(getLang() === LOCAL_LANG ? 'en' : LOCAL_LANG);
+    renderText();
+  });
 }
 
-/* ---------- Boot ---------- */
+function renderText() {
+  document.getElementById('back-label').textContent = ui('back');
+  document.getElementById('atlas-badge').textContent = ui('badge');
+  document.getElementById('lang-toggle').textContent = getLang() === LOCAL_LANG ? 'EN' : LOCAL_LABEL;
+  els.searchInput.placeholder = ui('find');
+  els.searchInput.setAttribute('aria-label', ui('find'));
+  els.snapshotPill.textContent = ui('credit');
+  renderControls();
+  renderMap();
+  const open = state.selectedFeatureId && features().find((f) => f.id === state.selectedFeatureId);
+  if (open) openDetail(open);
+}
+
+/* ---------- Start ---------- */
 initAnalytics();
-renderTabsAndChips();
-renderMap();
+initLang();
+els.detailSheet.inert = true;
+els.layersSheet.inert = true;
+renderText();
 bindPanZoom();
-bindSearchAndControls();
+bindEvents();
 resetView();
+
+// Links from home page search: /atlas.html?ward=<id>
+const wanted = new URLSearchParams(window.location.search).get('ward');
+const linked = wanted && showLevelOf(wanted);
+if (linked) openDetail(linked, { focus: true });

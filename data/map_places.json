@@ -1,46 +1,2086 @@
 {
-  "updated_at": "2026-01-01",
+  "updated_at": "2026-11-30",
   "initialCenter": {
-    "lat": 28.6139,
-    "lon": 77.2090
+    "lat": 12.55942,
+    "lon": 75.38791
   },
-  "initialZoom": 0.65,
+  "mobileZoom": 0.92,
   "categories": [
-    { "id": "heritage", "label": "Heritage", "label_local": "धरोहर" },
-    { "id": "transit", "label": "Transit", "label_local": "परिवहन" },
-    { "id": "civic", "label": "Civic", "label_local": "नागरिक" },
-    { "id": "parks", "label": "Parks & Water", "label_local": "उद्यान" }
+    {
+      "id": "transit",
+      "label": "Buses",
+      "label_local": "ಬಸ್"
+    },
+    {
+      "id": "food",
+      "label": "Food",
+      "label_local": "ಊಟ-ತಿಂಡಿ"
+    },
+    {
+      "id": "health",
+      "label": "Hospitals",
+      "label_local": "ಆಸ್ಪತ್ರೆಗಳು"
+    },
+    {
+      "id": "civic",
+      "label": "Police & offices",
+      "label_local": "ಪೊಲೀಸ್ ಮತ್ತು ಕಚೇರಿಗಳು"
+    },
+    {
+      "id": "education",
+      "label": "Schools & colleges",
+      "label_local": "ಶಾಲಾ-ಕಾಲೇಜುಗಳು"
+    },
+    {
+      "id": "heritage",
+      "label": "Heritage & faith",
+      "label_local": "ಪರಂಪರೆ ಮತ್ತು ಧರ್ಮ"
+    },
+    {
+      "id": "nature",
+      "label": "River & grounds",
+      "label_local": "ನದಿ ಮತ್ತು ಮೈದಾನ"
+    },
+    {
+      "id": "work",
+      "label": "Market, stays & banks",
+      "label_local": "ಮಾರುಕಟ್ಟೆ, ವಸತಿ, ಬ್ಯಾಂಕ್"
+    }
   ],
   "places": [
     {
-      "id": "central-square",
-      "name": "Central Civic Square",
-      "name_local": "केंद्रीय चौक",
+      "id": "chennakeshava",
+      "name": "Chennakeshava Temple",
+      "name_local": "ಚೆನ್ನಕೇಶವ ದೇವಸ್ಥಾನ",
       "category": "heritage",
-      "icon": "★",
-      "lat": 28.6139,
-      "lon": 77.2090,
-      "description": "Replace with curated, verified landmarks or major neighborhoods for your target city."
+      "categories": [
+        "heritage"
+      ],
+      "lat": 12.55533,
+      "lon": 75.3891044,
+      "art": "chennakeshava",
+      "description": "One of Sullia's best-known temples, in the town centre. Sources disagree about its age: some say about 600 years and others about 850, with different accounts of who founded it. Local travel guides say its annual festival, the Jatrotsava, is held every January and draws large crowds.",
+      "description_local": "ಪಟ್ಟಣದ ಮಧ್ಯದಲ್ಲಿರುವ ಸುಳ್ಯದ ಪ್ರಸಿದ್ಧ ದೇವಸ್ಥಾನ. ಇದರ ಕಾಲದ ಬಗ್ಗೆ ಮೂಲಗಳು ಒಪ್ಪುವುದಿಲ್ಲ: ಕೆಲವು ಸುಮಾರು 600 ವರ್ಷ, ಕೆಲವು 850 ವರ್ಷ ಹಳೆಯದು ಎನ್ನುತ್ತವೆ; ಸ್ಥಾಪಕರ ಬಗ್ಗೆಯೂ ಬೇರೆ ಬೇರೆ ಕಥೆಗಳಿವೆ. ಪ್ರತಿ ಜನವರಿಯ ಜಾತ್ರೋತ್ಸವಕ್ಕೆ ಬಹಳ ಜನ ಸೇರುತ್ತಾರೆ ಎಂದು ಸ್ಥಳೀಯ ಪ್ರವಾಸಿ ಮಾರ್ಗದರ್ಶಿಗಳು ಹೇಳುತ್ತವೆ.",
+      "tips": [
+        {
+          "en": "Check the exact January festival dates locally. They change each year.",
+          "kn": "ಜನವರಿಯ ಜಾತ್ರೆಯ ದಿನಾಂಕ ಪ್ರತಿ ವರ್ಷ ಬದಲಾಗುತ್ತದೆ; ಸ್ಥಳೀಯವಾಗಿ ಪರಿಶೀಲಿಸಿ."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 7 (Devasya Ambatiadka).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 7ರಲ್ಲಿದೆ (ದೇವಸ್ಯ ಅಂಬಟಿಅಡ್ಕ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 510 m south-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 510 ಮೀಟರ್, ನೈಋತ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Temple",
+          "kn": "ದೇವಸ್ಥಾನ"
+        },
+        {
+          "en": "January festival",
+          "kn": "ಜನವರಿ ಜಾತ್ರೆ"
+        }
+      ],
+      "sourceUrl": "https://srikateeltravels.com/sullya-chennakeshava-temple/",
+      "locationUrl": "https://www.openstreetmap.org/way/329831839",
+      "fetchedAt": "2026-11-30",
+      "rank": 0,
+      "short": "Chennakeshava",
+      "short_local": "ಚೆನ್ನಕೇಶವ",
+      "iconic": true,
+      "sound_idea": "Two soft bronze temple bells, the second lower and longer",
+      "sound_reason": "It is a Hindu temple; bells suit it without copying any prayer or ritual."
     },
     {
-      "id": "main-station",
-      "name": "Main Railway Junction",
-      "name_local": "मुख्य रेलवे स्टेशन",
+      "id": "aramburu",
+      "name": "Aramburu and its hanging bridge",
+      "name_local": "ಅರಂಬೂರು ಮತ್ತು ತೂಗುಸೇತುವೆ",
+      "category": "heritage",
+      "categories": [
+        "heritage",
+        "nature"
+      ],
+      "lat": 12.53182,
+      "lon": 75.41052,
+      "art": "aramburu",
+      "description": "This village on the Payaswini is known for its hanging footbridge. Girish Bharadwaj, later called the “Bridge Man of India”, built their first bridge here in 1989 and received the Padma Shri in 2017. The marker shows Aramburu bus stop, as the bridge's exact location couldn't be confirmed.",
+      "description_local": "ಪಯಸ್ವಿನಿ ತೀರದ ಈ ಗ್ರಾಮ ತೂಗುಸೇತುವೆಗೆ ಹೆಸರುವಾಸಿ. ಮುಂದೆ ‘ಭಾರತದ ಸೇತುವೆ ಮನುಷ್ಯ’ ಎಂದು ಹೆಸರಾದ ಗಿರೀಶ್ ಭಾರದ್ವಾಜ್ 1989ರಲ್ಲಿ ತಮ್ಮ ಮೊದಲ ಸೇತುವೆಯನ್ನು ಇಲ್ಲಿ ಕಟ್ಟಿದರು; 2017ರಲ್ಲಿ ಪದ್ಮಶ್ರೀ ಪಡೆದರು. ಸೇತುವೆಯ ನಿಖರ ಸ್ಥಳ ಖಚಿತವಾಗದ ಕಾರಣ ಗುರುತು ಅರಂಬೂರು ಬಸ್ ನಿಲ್ದಾಣವನ್ನು ತೋರಿಸುತ್ತದೆ.",
+      "tips": [
+        {
+          "en": "Directions lead to the bus stop. Ask there for the footbridge.",
+          "kn": "ದಾರಿ ಬಸ್ ನಿಲ್ದಾಣಕ್ಕೆ ತೋರಿಸುತ್ತದೆ. ತೂಗುಸೇತುವೆಗೆ ಅಲ್ಲಿ ವಿಚಾರಿಸಿ."
+        },
+        {
+          "en": "KGIS boundaries place this point in Aletty village, outside the town's wards.",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ಪಟ್ಟಣದ ವಾರ್ಡ್‌ಗಳ ಹೊರಗೆ, ಆಲೆಟ್ಟಿ ಗ್ರಾಮದಲ್ಲಿದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 3.4 km south-east of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 3.4 ಕಿ.ಮೀ, ಆಗ್ನೇಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Hanging bridge",
+          "kn": "ತೂಗುಸೇತುವೆ"
+        },
+        {
+          "en": "Payaswini",
+          "kn": "ಪಯಸ್ವಿನಿ"
+        }
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/Girish_Bharadwaj",
+      "locationUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "fetchedAt": "2026-11-30",
+      "rank": 1,
+      "short": "Aramburu",
+      "short_local": "ಅರಂಬೂರು",
+      "iconic": true,
+      "sound_idea": "Footsteps on planks, a creaking cable and running water",
+      "sound_reason": "Aramburu is known for its hanging footbridge over the Payaswini."
+    },
+    {
+      "id": "kvg-campus",
+      "name": "KVG Group of Institutions",
+      "name_local": "ಕೆವಿಜಿ ವಿದ್ಯಾಸಂಸ್ಥೆಗಳು",
+      "category": "education",
+      "categories": [
+        "education"
+      ],
+      "lat": 12.5540697,
+      "lon": 75.3823975,
+      "art": "kvg-campus",
+      "description": "This group of colleges at Kurunjibhag helped make Sullia an education centre. Kurunji Venkataramana Gowda founded the Academy of Liberal Education in 1976. Nehru Memorial College came first, followed by engineering in 1986 and, later, medical, dental, Ayurveda, nursing and law colleges.",
+      "description_local": "ಕುರುಂಜಿಬಾಗ್‌ನ ಈ ವಿದ್ಯಾಸಂಸ್ಥೆಗಳು ಸುಳ್ಯವನ್ನು ಶಿಕ್ಷಣ ಕೇಂದ್ರವಾಗಿಸಲು ನೆರವಾದವು. ಕುರುಂಜಿ ವೆಂಕಟ್ರಮಣ ಗೌಡರು 1976ರಲ್ಲಿ ಅಕಾಡೆಮಿ ಆಫ್ ಲಿಬರಲ್ ಎಜುಕೇಶನ್ ಸ್ಥಾಪಿಸಿದರು. ಮೊದಲು ನೆಹರು ಸ್ಮಾರಕ ಮಹಾವಿದ್ಯಾಲಯ, 1986ರಲ್ಲಿ ಎಂಜಿನಿಯರಿಂಗ್, ನಂತರ ವೈದ್ಯಕೀಯ, ದಂತ, ಆಯುರ್ವೇದ, ನರ್ಸಿಂಗ್ ಮತ್ತು ಕಾನೂನು ಕಾಲೇಜುಗಳು ಬಂದವು.",
+      "tips": [
+        {
+          "en": "Each college has its own entrance, so search for the one you need.",
+          "kn": "ಪ್ರತಿ ಕಾಲೇಜಿಗೆ ಬೇರೆ ಪ್ರವೇಶವಿದೆ; ನಿಮಗೆ ಬೇಕಾದ ಕಾಲೇಜನ್ನು ಹುಡುಕಿ."
+        },
+        {
+          "en": "About 1.2 km west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.2 ಕಿ.ಮೀ, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Colleges",
+          "kn": "ಕಾಲೇಜುಗಳು"
+        }
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kurunji_Venkataramana_Gowda",
+      "locationUrl": "https://www.openstreetmap.org/way/159995261",
+      "fetchedAt": "2026-11-30",
+      "rank": 2,
+      "short": "KVG campus",
+      "short_local": "ಕೆವಿಜಿ ಕ್ಯಾಂಪಸ್",
+      "iconic": true,
+      "sound_idea": "Students chatting, then one bright campus bell",
+      "sound_reason": "Several colleges share this campus."
+    },
+    {
+      "id": "ksrtc-stand",
+      "name": "KSRTC Bus Stand",
+      "name_local": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಬಸ್ ನಿಲ್ದಾಣ",
       "category": "transit",
-      "icon": "T",
-      "lat": 28.5980,
-      "lon": 77.1950,
-      "description": "Primary rail and intercity transit hub."
+      "categories": [
+        "transit"
+      ],
+      "lat": 12.5571791,
+      "lon": 75.3934171,
+      "art": "ksrtc-stand",
+      "description": "Sullia's stand for state-run KSRTC buses. It's separate from the private bus stand, which is about 120 metres away, so check which operator runs your bus before you go. Both OpenStreetMap and Karnataka's official map show the stand here.",
+      "description_local": "ಸುಳ್ಯದ ಸರ್ಕಾರಿ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಬಸ್‌ಗಳ ನಿಲ್ದಾಣ. ಖಾಸಗಿ ಬಸ್ ನಿಲ್ದಾಣ ಪ್ರತ್ಯೇಕವಾಗಿದ್ದು ಸುಮಾರು 120 ಮೀಟರ್ ದೂರದಲ್ಲಿದೆ, ಆದ್ದರಿಂದ ನಿಮ್ಮ ಬಸ್ ಯಾವುದೆಂದು ಮೊದಲೇ ನೋಡಿ. OpenStreetMap ಮತ್ತು ಕರ್ನಾಟಕದ ಅಧಿಕೃತ ನಕ್ಷೆ ಎರಡೂ ನಿಲ್ದಾಣವನ್ನು ಇಲ್ಲೇ ತೋರಿಸುತ್ತವೆ.",
+      "tips": [
+        {
+          "en": "Ask at the counter for the next bus; no current official timetable was found that we can republish.",
+          "kn": "ಮುಂದಿನ ಬಸ್ ಬಗ್ಗೆ ಕೌಂಟರ್‌ನಲ್ಲಿ ಕೇಳಿ; ಮರುಪ್ರಕಟಿಸಬಹುದಾದ ಪ್ರಸ್ತುತ ಅಧಿಕೃತ ವೇಳಾಪಟ್ಟಿ ಸಿಗಲಿಲ್ಲ."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 17 (Balemakki Borugudde).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 17ರಲ್ಲಿದೆ (ಬಾಳೆಮಕ್ಕಿ ಬೋರುಗುಡ್ಡೆ).",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "KSRTC",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/1874349312",
+      "locationUrl": "https://www.openstreetmap.org/node/1874349312",
+      "fetchedAt": "2026-11-30",
+      "rank": 3,
+      "short": "KSRTC stand",
+      "short_local": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ",
+      "iconic": true,
+      "sound_idea": "Doors hissing open, then a deep two-note bus horn",
+      "sound_reason": "This is the stand for state-run buses.",
+      "website": "https://ksrtc.in/"
     },
     {
-      "id": "central-lake",
-      "name": "Central Lake Park",
-      "name_local": "झील उद्यान",
-      "category": "parks",
-      "icon": "P",
-      "lat": 28.6300,
-      "lon": 77.2280,
-      "description": "Urban green space and lakefront walking loop."
+      "id": "kanthamangala-bridge",
+      "name": "Kanthamangala Bridge",
+      "name_local": "ಕಾಂತಮಂಗಲ ಸೇತುವೆ",
+      "category": "nature",
+      "categories": [
+        "nature",
+        "heritage"
+      ],
+      "lat": 12.5600075,
+      "lon": 75.3825883,
+      "art": "kanthamangala-bridge",
+      "description": "Kanthamangala, in Ajjavara village, is on the Payaswini, with Beeramangala on the other bank. A local tradition links the two names to Kantha and Beera, twin warrior brothers. Kannada Wikipedia also mentions a fort here, and suggests “mangala” may have meant a place supplying its soldiers.",
+      "description_local": "ಕಾಂತಮಂಗಲ ಅಜ್ಜಾವರ ಗ್ರಾಮದಲ್ಲಿ, ಪಯಸ್ವಿನಿ ತೀರದಲ್ಲಿದೆ; ಎದುರು ದಡದಲ್ಲಿ ಬೀರಮಂಗಲ ಇದೆ. ಕಾಂತ ಮತ್ತು ಬೀರ ಎಂಬ ಅವಳಿ ವೀರ ಸಹೋದರರಿಂದ ಈ ಹೆಸರುಗಳು ಬಂದವು ಎಂಬ ಪ್ರತೀತಿ ಇದೆ. ಇಲ್ಲಿ ಕೋಟೆಯಿತ್ತು, ‘ಮಂಗಲ’ ಎಂದರೆ ಸೈನಿಕರಿಗೆ ಸೌಕರ್ಯಗಳಿದ್ದ ಸ್ಥಳವಿರಬಹುದು ಎಂದೂ ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ.",
+      "tips": [
+        {
+          "en": "Keep away from the riverbank when the water is high, especially in the monsoon.",
+          "kn": "ನೀರು ಹೆಚ್ಚಿರುವಾಗ, ವಿಶೇಷವಾಗಿ ಮಳೆಗಾಲದಲ್ಲಿ, ನದಿ ದಡದಿಂದ ದೂರವಿರಿ."
+        },
+        {
+          "en": "This point is within 25 m of a KGIS ward boundary, between Ward 6 (Beeramangila) and Ward 8 (Kurunjibhag).",
+          "kn": "ಈ ಸ್ಥಳ ಕೆಜಿಐಎಸ್ ಗಡಿಯಿಂದ 25 ಮೀಟರ್ ಒಳಗಿದ್ದು, ವಾರ್ಡ್ 6 (ಬೀರಮಂಗಿಲ) ಮತ್ತು ವಾರ್ಡ್ 8 (ಕುರುಂಜಿಬಾಗ್) ನಡುವೆ ಇದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.2 km west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.2 ಕಿ.ಮೀ, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "River",
+          "kn": "ನದಿ"
+        },
+        {
+          "en": "Place names",
+          "kn": "ಸ್ಥಳನಾಮ"
+        }
+      ],
+      "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%BE%E0%B2%82%E0%B2%A4%E0%B2%AE%E0%B2%82%E0%B2%97%E0%B2%B2",
+      "locationUrl": "https://www.openstreetmap.org/way/159995257",
+      "fetchedAt": "2026-11-30",
+      "rank": 4,
+      "short": "Kanthamangala",
+      "short_local": "ಕಾಂತಮಂಗಲ",
+      "iconic": true,
+      "sound_idea": "Wide river water under a hollow passing car",
+      "sound_reason": "The bridge carries a road over the Payaswini."
+    },
+    {
+      "id": "st-brigid",
+      "name": "St. Brigid of Ireland Church",
+      "name_local": "ಸಂತ ಬ್ರಿಜಿದ್ ಚರ್ಚ್",
+      "category": "heritage",
+      "categories": [
+        "heritage"
+      ],
+      "lat": 12.5647746,
+      "lon": 75.3874935,
+      "art": "st-brigid",
+      "description": "This parish was once part of Puttur's. The Diocese of Mangalore says it became separate in 1936, while CatholicTime says 1937. Fr A. M. Camisa, its first parish priest, had come to Sullia to work with the Koraga community. The parish opened a primary school in 1951.",
+      "description_local": "ಈ ಚರ್ಚ್ ಹಿಂದೆ ಪುತ್ತೂರಿನ ಚರ್ಚ್ ವ್ಯಾಪ್ತಿಗೆ ಸೇರಿತ್ತು. 1936ರಲ್ಲಿ ಪ್ರತ್ಯೇಕವಾಯಿತು ಎಂದು ಮಂಗಳೂರು ಧರ್ಮಪ್ರಾಂತ್ಯ, 1937 ಎಂದು ಕ್ಯಾಥೋಲಿಕ್ ಟೈಮ್ ಹೇಳುತ್ತವೆ. ಮೊದಲ ಧರ್ಮಗುರು ಫಾ. ಎ. ಎಂ. ಕಮಿಸ್ಸ ಕೊರಗ ಸಮುದಾಯದೊಂದಿಗೆ ಕೆಲಸ ಮಾಡಲು ಸುಳ್ಯಕ್ಕೆ ಬಂದಿದ್ದರು. 1951ರಲ್ಲಿ ಪ್ರಾಥಮಿಕ ಶಾಲೆ ಆರಂಭವಾಯಿತು.",
+      "tips": [
+        {
+          "en": "Check Mass times with the parish before you visit.",
+          "kn": "ಬಲಿಪೂಜೆಯ ಸಮಯವನ್ನು ಚರ್ಚ್‌ನಲ್ಲಿ ವಿಚಾರಿಸಿ."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 6 (Beeramangila).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 6ರಲ್ಲಿದೆ (ಬೀರಮಂಗಿಲ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.1 km north-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.1 ಕಿ.ಮೀ, ವಾಯವ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Church",
+          "kn": "ಚರ್ಚ್"
+        }
+      ],
+      "sourceUrl": "https://dioceseofmangalore.com/parishes/s/sullia/",
+      "locationUrl": "https://www.openstreetmap.org/node/12351718010",
+      "fetchedAt": "2026-11-30",
+      "rank": 5,
+      "short": "St. Brigid",
+      "short_local": "ಸಂತ ಬ್ರಿಜಿದ್",
+      "iconic": true,
+      "sound_idea": "One clear church bell, struck three times",
+      "sound_reason": "It is a Catholic parish church."
+    },
+    {
+      "id": "private-stand",
+      "name": "Private Bus Stand",
+      "name_local": "ಖಾಸಗಿ ಬಸ್ ನಿಲ್ದಾಣ",
+      "category": "transit",
+      "categories": [
+        "transit"
+      ],
+      "lat": 12.5575751,
+      "lon": 75.3924012,
+      "art": "private-stand",
+      "description": "The stand for private buses, separate from the KSRTC stand about 120 metres away. Wikipedia says private buses run to Thodikana and Aletty, and jeeps can be hired in Sullia. Routes and times may have changed, so ask here before you travel.",
+      "description_local": "ಖಾಸಗಿ ಬಸ್‌ಗಳ ನಿಲ್ದಾಣ; ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ಸುಮಾರು 120 ಮೀಟರ್ ದೂರದಲ್ಲಿ ಪ್ರತ್ಯೇಕವಾಗಿದೆ. ತೊಡಿಕಾನ ಮತ್ತು ಆಲೆಟ್ಟಿಗೆ ಖಾಸಗಿ ಬಸ್‌ಗಳಿವೆ, ಸುಳ್ಯದಲ್ಲಿ ಜೀಪ್ ಬಾಡಿಗೆಗೆ ಸಿಗುತ್ತದೆ ಎಂದು ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಮಾರ್ಗ ಮತ್ತು ಸಮಯ ಬದಲಾಗಿರಬಹುದು; ಇಲ್ಲಿ ಕೇಳಿ.",
+      "tips": [
+        {
+          "en": "Agree on the fare before hiring a jeep.",
+          "kn": "ಜೀಪ್ ಬಾಡಿಗೆಗೆ ಪಡೆಯುವ ಮೊದಲು ದರ ಒಪ್ಪಿಕೊಳ್ಳಿ."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 17 (Balemakki Borugudde).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 17ರಲ್ಲಿದೆ (ಬಾಳೆಮಕ್ಕಿ ಬೋರುಗುಡ್ಡೆ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 120 m west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 120 ಮೀಟರ್, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Private buses",
+          "kn": "ಖಾಸಗಿ ಬಸ್"
+        }
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thodikana",
+      "locationUrl": "https://www.openstreetmap.org/node/1988172137",
+      "fetchedAt": "2026-11-30",
+      "rank": 6,
+      "short": "Private stand",
+      "short_local": "ಖಾಸಗಿ ನಿಲ್ದಾಣ",
+      "iconic": false,
+      "sound_idea": "A conductor's whistle, then a quick air horn",
+      "sound_reason": "Private buses leave from here."
+    },
+    {
+      "id": "apmc",
+      "name": "APMC Market",
+      "name_local": "ಎಪಿಎಂಸಿ ಮಾರುಕಟ್ಟೆ",
+      "category": "work",
+      "categories": [
+        "work"
+      ],
+      "lat": 12.5538993,
+      "lon": 75.3884047,
+      "art": "apmc",
+      "description": "Sullia's regulated farm market. Agmarknet, the government's price service, lists it as Sulya APMC, separate from Puttur APMC. Areca nut is one of the taluk's main cash crops, along with coconut, cashew, cocoa and pepper. Compare the type of areca nut as well as the price.",
+      "description_local": "ಸುಳ್ಯದ ನಿಯಂತ್ರಿತ ಕೃಷಿ ಮಾರುಕಟ್ಟೆ. ಸರ್ಕಾರದ ಬೆಲೆ ಸೇವೆ ಅಗ್‌ಮಾರ್ಕ್‌ನೆಟ್ ಇದನ್ನು ‘ಸುಳ್ಯ ಎಪಿಎಂಸಿ’ ಎಂದು ಪುತ್ತೂರಿನಿಂದ ಪ್ರತ್ಯೇಕವಾಗಿ ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ. ಅಡಿಕೆ, ತೆಂಗು, ಗೋಡಂಬಿ, ಕೋಕೋ ಮತ್ತು ಕಾಳುಮೆಣಸು ತಾಲೂಕಿನ ವಾಣಿಜ್ಯ ಬೆಳೆಗಳು. ದರದ ಜೊತೆಗೆ ಅಡಿಕೆಯ ಬಗೆಯನ್ನೂ ಹೋಲಿಸಿ.",
+      "tips": [
+        {
+          "en": "Check the date on any price you compare. Prices online can be old.",
+          "kn": "ಹೋಲಿಸುವ ದರದ ದಿನಾಂಕ ನೋಡಿ; ಆನ್‌ಲೈನ್ ದರಗಳು ಹಳೆಯದಾಗಿರಬಹುದು."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 13 (Boodu).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 13ರಲ್ಲಿದೆ (ಬೂಡು).",
+          "from": "map data"
+        },
+        {
+          "en": "About 650 m south-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 650 ಮೀಟರ್, ನೈಋತ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Areca nut",
+          "kn": "ಅಡಿಕೆ"
+        },
+        {
+          "en": "Market",
+          "kn": "ಮಾರುಕಟ್ಟೆ"
+        }
+      ],
+      "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+      "locationUrl": "https://www.openstreetmap.org/node/1988172132",
+      "fetchedAt": "2026-11-30",
+      "rank": 7,
+      "short": "APMC",
+      "short_local": "ಎಪಿಎಂಸಿ",
+      "iconic": false,
+      "sound_idea": "Dry areca nuts pouring into a sack, then a scale clunk",
+      "sound_reason": "Areca nut is a major local crop and is traded at Sulya APMC."
+    },
+    {
+      "id": "kvg-hospital",
+      "name": "KVG Medical College Hospital",
+      "name_local": "ಕೆವಿಜಿ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು ಆಸ್ಪತ್ರೆ",
+      "category": "health",
+      "categories": [
+        "health"
+      ],
+      "lat": 12.5532396,
+      "lon": 75.3844461,
+      "art": "kvg-hospital",
+      "description": "A teaching hospital at Kurunjibhag, linked to the KVG medical college. Wikipedia says the college opened in 2002 and the hospital has more than 600 beds, serving the town and nearby rural areas. OpenStreetMap also shows a blood bank here. In an emergency, call 108.",
+      "description_local": "ಕುರುಂಜಿಬಾಗ್‌ನಲ್ಲಿರುವ ಕೆವಿಜಿ ವೈದ್ಯಕೀಯ ಕಾಲೇಜಿನ ಬೋಧನಾ ಆಸ್ಪತ್ರೆ. ಕಾಲೇಜು 2002ರಲ್ಲಿ ಆರಂಭವಾಯಿತು, ಆಸ್ಪತ್ರೆಯಲ್ಲಿ 600ಕ್ಕೂ ಹೆಚ್ಚು ಹಾಸಿಗೆಗಳಿವೆ ಎಂದು ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಇದು ಪಟ್ಟಣ ಮತ್ತು ಸುತ್ತಲಿನ ಹಳ್ಳಿಗಳಿಗೆ ಸೇವೆ ನೀಡುತ್ತದೆ. OpenStreetMap ಇಲ್ಲಿ ರಕ್ತನಿಧಿಯನ್ನೂ ತೋರಿಸುತ್ತದೆ. ತುರ್ತಿಗೆ 108 ಕರೆ ಮಾಡಿ.",
+      "tips": [
+        {
+          "en": "Call 108 for an ambulance. No hospital number is listed because sources disagree.",
+          "kn": "ಆಂಬ್ಯುಲೆನ್ಸ್‌ಗೆ 108 ಕರೆ ಮಾಡಿ. ಮೂಲಗಳು ಒಪ್ಪದ ಕಾರಣ ಆಸ್ಪತ್ರೆಯ ಸಂಖ್ಯೆ ನೀಡಿಲ್ಲ."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 10 (Kerpala).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 10ರಲ್ಲಿದೆ (ಕೇರ್ಪಳ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.1 km south-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.1 ಕಿ.ಮೀ, ನೈಋತ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Hospital",
+          "kn": "ಆಸ್ಪತ್ರೆ"
+        },
+        {
+          "en": "Blood bank",
+          "kn": "ರಕ್ತನಿಧಿ"
+        }
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/KVG_Medical_College_and_Hospital",
+      "locationUrl": "https://www.openstreetmap.org/node/1988172134",
+      "fetchedAt": "2026-11-30",
+      "rank": 8,
+      "short": "KVG Hospital",
+      "short_local": "ಕೆವಿಜಿ ಆಸ್ಪತ್ರೆ",
+      "iconic": false,
+      "sound_idea": "A steady heartbeat with a page turning between beats",
+      "sound_reason": "It is both a hospital and a teaching institution."
+    },
+    {
+      "id": "taluk-hospital",
+      "name": "Taluk Government Hospital",
+      "name_local": "ತಾಲೂಕು ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ",
+      "category": "health",
+      "categories": [
+        "health"
+      ],
+      "lat": 12.562293,
+      "lon": 75.389772,
+      "art": "taluk-hospital",
+      "description": "Sullia's government hospital, at Srirampete. OpenStreetMap and the state's immunisation map place it within about 20 metres of each other, and the state map also lists it as a polio vaccination booth. In an emergency, call 108.",
+      "description_local": "ಶ್ರೀರಾಮಪೇಟೆಯಲ್ಲಿರುವ ಸುಳ್ಯದ ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ. OpenStreetMap ಮತ್ತು ರಾಜ್ಯದ ಲಸಿಕಾ ನಕ್ಷೆ ಇದನ್ನು ಸುಮಾರು 20 ಮೀಟರ್ ಅಂತರದಲ್ಲಿ ತೋರಿಸುತ್ತವೆ; ರಾಜ್ಯದ ನಕ್ಷೆಯಲ್ಲಿ ಪೋಲಿಯೊ ಲಸಿಕಾ ಕೇಂದ್ರವೆಂದೂ ಗುರುತಿಸಲಾಗಿದೆ. ತುರ್ತಿಗೆ 108 ಕರೆ ಮಾಡಿ.",
+      "tips": [
+        {
+          "en": "Call 108 for an ambulance.",
+          "kn": "ಆಂಬ್ಯುಲೆನ್ಸ್‌ಗೆ 108 ಕರೆ ಮಾಡಿ."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 7 (Devasya Ambatiadka).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 7ರಲ್ಲಿದೆ (ದೇವಸ್ಯ ಅಂಬಟಿಅಡ್ಕ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 690 m north-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 690 ಮೀಟರ್, ವಾಯವ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Government hospital",
+          "kn": "ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ"
+        }
+      ],
+      "sourceUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "locationUrl": "https://www.openstreetmap.org/node/7202979523",
+      "fetchedAt": "2026-11-30",
+      "rank": 9,
+      "short": "Govt. Hospital",
+      "short_local": "ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ",
+      "iconic": false,
+      "sound_idea": "A calm heartbeat and soft footsteps in a corridor",
+      "sound_reason": "It is the taluk's government hospital."
+    },
+    {
+      "id": "jyothi-hospital",
+      "name": "Jyothi Hospital",
+      "name_local": "ಜ್ಯೋತಿ ಆಸ್ಪತ್ರೆ",
+      "category": "health",
+      "categories": [
+        "health"
+      ],
+      "lat": 12.5651411,
+      "lon": 75.3898746,
+      "art": "jyothi-hospital",
+      "description": "A hospital marked on OpenStreetMap. We couldn't confirm its departments, hours or phone number, so contact the hospital before you go. In an emergency, call 108.",
+      "description_local": "OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಆಸ್ಪತ್ರೆ. ವಿಭಾಗಗಳು, ಸಮಯ ಅಥವಾ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಹೋಗುವ ಮೊದಲು ಆಸ್ಪತ್ರೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ. ತುರ್ತಿಗೆ 108 ಕರೆ ಮಾಡಿ.",
+      "tips": [
+        {
+          "en": "Call 108 for an ambulance.",
+          "kn": "ಆಂಬ್ಯುಲೆನ್ಸ್‌ಗೆ 108 ಕರೆ ಮಾಡಿ."
+        },
+        {
+          "en": "This point is within 25 m of a KGIS ward boundary, between Ward 6 (Beeramangila) and Ward 20 (Jattipalla Kanathila).",
+          "kn": "ಈ ಸ್ಥಳ ಕೆಜಿಐಎಸ್ ಗಡಿಯಿಂದ 25 ಮೀಟರ್ ಒಳಗಿದ್ದು, ವಾರ್ಡ್ 6 (ಬೀರಮಂಗಿಲ) ಮತ್ತು ವಾರ್ಡ್ 20 (ಜಟ್ಟಿಪಳ್ಳ ಕಾನತ್ತಿಲ) ನಡುವೆ ಇದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.0 km north-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.0 ಕಿ.ಮೀ, ವಾಯವ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Hospital",
+          "kn": "ಆಸ್ಪತ್ರೆ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/1988172138",
+      "locationUrl": "https://www.openstreetmap.org/node/1988172138",
+      "fetchedAt": "2026-11-30",
+      "rank": 10,
+      "short": "Jyothi Hospital",
+      "short_local": "ಜ್ಯೋತಿ ಆಸ್ಪತ್ರೆ",
+      "iconic": false,
+      "sound_idea": "A heartbeat with a small wheeled trolley passing",
+      "sound_reason": "It is a hospital; the second sound makes it different from the others."
+    },
+    {
+      "id": "garden-city-hospital",
+      "name": "Garden City Hospital",
+      "name_local": "ಗಾರ್ಡನ್ ಸಿಟಿ ಆಸ್ಪತ್ರೆ",
+      "category": "health",
+      "categories": [
+        "health"
+      ],
+      "lat": 12.5545748,
+      "lon": 75.3863931,
+      "art": "garden-city-hospital",
+      "description": "A hospital marked on OpenStreetMap. We couldn't confirm its departments, hours or phone number, so contact the hospital before you go. In an emergency, call 108.",
+      "description_local": "OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಆಸ್ಪತ್ರೆ. ವಿಭಾಗಗಳು, ಸಮಯ ಅಥವಾ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಹೋಗುವ ಮೊದಲು ಆಸ್ಪತ್ರೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ. ತುರ್ತಿಗೆ 108 ಕರೆ ಮಾಡಿ.",
+      "tips": [
+        {
+          "en": "Call 108 for an ambulance.",
+          "kn": "ಆಂಬ್ಯುಲೆನ್ಸ್‌ಗೆ 108 ಕರೆ ಮಾಡಿ."
+        },
+        {
+          "en": "This point is within 25 m of a KGIS ward boundary, between Ward 8 (Kurunjibhag) and Ward 10 (Kerpala).",
+          "kn": "ಈ ಸ್ಥಳ ಕೆಜಿಐಎಸ್ ಗಡಿಯಿಂದ 25 ಮೀಟರ್ ಒಳಗಿದ್ದು, ವಾರ್ಡ್ 8 (ಕುರುಂಜಿಬಾಗ್) ಮತ್ತು ವಾರ್ಡ್ 10 (ಕೇರ್ಪಳ) ನಡುವೆ ಇದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 820 m west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 820 ಮೀಟರ್, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Hospital",
+          "kn": "ಆಸ್ಪತ್ರೆ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/1988172131",
+      "locationUrl": "https://www.openstreetmap.org/node/1988172131",
+      "fetchedAt": "2026-11-30",
+      "rank": 11,
+      "short": "Garden City Hospital",
+      "short_local": "ಗಾರ್ಡನ್ ಸಿಟಿ ಆಸ್ಪತ್ರೆ",
+      "iconic": false,
+      "sound_idea": "A heartbeat with two light bird chirps",
+      "sound_reason": "It is a hospital; the second sound makes it different from the others."
+    },
+    {
+      "id": "svm-hospital",
+      "name": "S.V.M. Hospital",
+      "name_local": "ಎಸ್.ವಿ.ಎಂ. ಆಸ್ಪತ್ರೆ",
+      "category": "health",
+      "categories": [
+        "health"
+      ],
+      "lat": 12.5601146,
+      "lon": 75.3908992,
+      "art": "svm-hospital",
+      "description": "A hospital marked on OpenStreetMap. We couldn't confirm its departments, hours or phone number, so contact the hospital before you go. In an emergency, call 108.",
+      "description_local": "OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಆಸ್ಪತ್ರೆ. ವಿಭಾಗಗಳು, ಸಮಯ ಅಥವಾ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಹೋಗುವ ಮೊದಲು ಆಸ್ಪತ್ರೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ. ತುರ್ತಿಗೆ 108 ಕರೆ ಮಾಡಿ.",
+      "tips": [
+        {
+          "en": "Call 108 for an ambulance.",
+          "kn": "ಆಂಬ್ಯುಲೆನ್ಸ್‌ಗೆ 108 ಕರೆ ಮಾಡಿ."
+        },
+        {
+          "en": "This point is within 25 m of a KGIS ward boundary, between Ward 7 (Devasya Ambatiadka) and Ward 17 (Balemakki Borugudde) and Ward 20 (Jattipalla Kanathila).",
+          "kn": "ಈ ಸ್ಥಳ ಕೆಜಿಐಎಸ್ ಗಡಿಯಿಂದ 25 ಮೀಟರ್ ಒಳಗಿದ್ದು, ವಾರ್ಡ್ 7 (ದೇವಸ್ಯ ಅಂಬಟಿಅಡ್ಕ) ಮತ್ತು ವಾರ್ಡ್ 17 (ಬಾಳೆಮಕ್ಕಿ ಬೋರುಗುಡ್ಡೆ) ಮತ್ತು ವಾರ್ಡ್ 20 (ಜಟ್ಟಿಪಳ್ಳ ಕಾನತ್ತಿಲ) ನಡುವೆ ಇದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 420 m north-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 420 ಮೀಟರ್, ವಾಯವ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Hospital",
+          "kn": "ಆಸ್ಪತ್ರೆ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/1988172136",
+      "locationUrl": "https://www.openstreetmap.org/node/1988172136",
+      "fetchedAt": "2026-11-30",
+      "rank": 12,
+      "short": "S.V.M. Hospital",
+      "short_local": "ಎಸ್.ವಿ.ಎಂ. ಆಸ್ಪತ್ರೆ",
+      "iconic": false,
+      "sound_idea": "A heartbeat and a short reception-desk bell",
+      "sound_reason": "It is a hospital; the second sound makes it different from the others."
+    },
+    {
+      "id": "police",
+      "name": "Sullia Police Station",
+      "name_local": "ಸುಳ್ಯ ಪೊಲೀಸ್ ಠಾಣೆ",
+      "category": "civic",
+      "categories": [
+        "civic"
+      ],
+      "lat": 12.5564245,
+      "lon": 75.3930698,
+      "art": "police",
+      "description": "The town's police station, close to the KSRTC bus stand. In an emergency, call 100. The landline on this card comes from the Dakshina Kannada district police's contact page. Use it to reach the station itself.",
+      "description_local": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಬಸ್ ನಿಲ್ದಾಣದ ಹತ್ತಿರವಿರುವ ಪಟ್ಟಣದ ಪೊಲೀಸ್ ಠಾಣೆ. ತುರ್ತಿಗೆ 100 ಕರೆ ಮಾಡಿ. ಈ ಕಾರ್ಡ್‌ನ ಸ್ಥಿರ ದೂರವಾಣಿ ಸಂಖ್ಯೆ ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ಪುಟದಿಂದ ಬಂದಿದೆ. ಠಾಣೆಯನ್ನೇ ಸಂಪರ್ಕಿಸಲು ಅದನ್ನು ಬಳಸಿ.",
+      "tips": [
+        {
+          "en": "Call 100 in an emergency.",
+          "kn": "ತುರ್ತಿಗೆ 100 ಕರೆ ಮಾಡಿ."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 17 (Balemakki Borugudde).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 17ರಲ್ಲಿದೆ (ಬಾಳೆಮಕ್ಕಿ ಬೋರುಗುಡ್ಡೆ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 90 m south-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 90 ಮೀಟರ್, ನೈಋತ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Police",
+          "kn": "ಪೊಲೀಸ್"
+        }
+      ],
+      "sourceUrl": "https://dkpolice.karnataka.gov.in/page/Dakshina+Kannada+District+Police+Unit+Details/Police+Stations+Contact+Details/en",
+      "locationUrl": "https://www.openstreetmap.org/node/1987115250",
+      "fetchedAt": "2026-11-30",
+      "rank": 13,
+      "short": "Police",
+      "short_local": "ಪೊಲೀಸ್",
+      "iconic": false,
+      "sound_idea": "One short, soft two-tone siren",
+      "sound_reason": "It is the police station; the siren is too soft and short to sound real.",
+      "phone": "08257-230337"
+    },
+    {
+      "id": "taluk-office",
+      "name": "Taluk Office",
+      "name_local": "ತಾಲೂಕು ಕಚೇರಿ",
+      "category": "civic",
+      "categories": [
+        "civic"
+      ],
+      "lat": 12.55453,
+      "lon": 75.38582,
+      "art": "taluk-office",
+      "description": "The main office for running Sullia taluk, marked on OpenStreetMap near the court. For many state certificates and services, try the Seva Sindhu website before you travel. We couldn't confirm the office's hours or phone number.",
+      "description_local": "ಸುಳ್ಯ ತಾಲೂಕು ಆಡಳಿತದ ಮುಖ್ಯ ಕಚೇರಿ; OpenStreetMap‌ನಲ್ಲಿ ನ್ಯಾಯಾಲಯದ ಹತ್ತಿರ ಗುರುತಿಸಲಾಗಿದೆ. ಹಲವು ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಸೇವೆಗಳಿಗೆ ಹೋಗುವ ಮೊದಲು ಸೇವಾ ಸಿಂಧು ಜಾಲತಾಣ ನೋಡಿ. ಕಚೇರಿಯ ಸಮಯ ಮತ್ತು ಫೋನ್ ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ.",
+      "tips": [
+        {
+          "en": "Check Seva Sindhu to see whether you can apply online.",
+          "kn": "ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಸಾಧ್ಯವೇ ಎಂದು ಸೇವಾ ಸಿಂಧುವಿನಲ್ಲಿ ನೋಡಿ."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 10 (Kerpala).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 10ರಲ್ಲಿದೆ (ಕೇರ್ಪಳ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 880 m west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 880 ಮೀಟರ್, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Taluk administration",
+          "kn": "ತಾಲೂಕು ಆಡಳಿತ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/#map=19/12.55453/75.38582",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.55453/75.38582",
+      "fetchedAt": "2026-11-30",
+      "rank": 14,
+      "short": "Taluk Office",
+      "short_local": "ತಾಲೂಕು ಕಚೇರಿ",
+      "iconic": false,
+      "sound_idea": "Papers shuffling, then a firm rubber stamp",
+      "sound_reason": "People come here for taluk paperwork."
+    },
+    {
+      "id": "fire-station",
+      "name": "Sullia Fire Station",
+      "name_local": "ಸುಳ್ಯ ಅಗ್ನಿಶಾಮಕ ಠಾಣೆ",
+      "category": "civic",
+      "categories": [
+        "civic"
+      ],
+      "lat": 12.57554,
+      "lon": 75.3851,
+      "art": "fire-station",
+      "description": "The town's fire and rescue station, marked on OpenStreetMap in the north. News Karnataka reported in November 2025 that its crew used ropes and harnesses to rescue a calf from a 15-foot well near Sonangeri. In an emergency, call 101.",
+      "description_local": "ಪಟ್ಟಣದ ಉತ್ತರ ಭಾಗದಲ್ಲಿ OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಅಗ್ನಿಶಾಮಕ ಮತ್ತು ರಕ್ಷಣಾ ಠಾಣೆ. ಸೋಣಂಗೇರಿ ಬಳಿಯ 15 ಅಡಿ ಆಳದ ಬಾವಿಗೆ ಬಿದ್ದ ಕರುವನ್ನು ಇಲ್ಲಿನ ಸಿಬ್ಬಂದಿ ಹಗ್ಗ ಮತ್ತು ಸುರಕ್ಷತಾ ಪಟ್ಟಿ ಬಳಸಿ ರಕ್ಷಿಸಿದರು ಎಂದು ನ್ಯೂಸ್ ಕರ್ನಾಟಕ 2025ರ ನವೆಂಬರ್‌ನಲ್ಲಿ ವರದಿ ಮಾಡಿದೆ. ತುರ್ತಿಗೆ 101 ಕರೆ ಮಾಡಿ.",
+      "tips": [
+        {
+          "en": "Call 101 for a fire or rescue emergency.",
+          "kn": "ಬೆಂಕಿ ಅಥವಾ ರಕ್ಷಣೆಯ ತುರ್ತಿಗೆ 101 ಕರೆ ಮಾಡಿ."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 4 (Shanthinagara).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 4ರಲ್ಲಿದೆ (ಶಾಂತಿನಗರ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 2.2 km north-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 2.2 ಕಿ.ಮೀ, ವಾಯವ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Fire & rescue",
+          "kn": "ಅಗ್ನಿಶಾಮಕ"
+        }
+      ],
+      "sourceUrl": "https://newskarnataka.com/karnataka/mangaluru/calf-rescued-from-15-foot-deep-well-near-sonangeri-bus-stop-in-sullia/08112025/",
+      "locationUrl": "https://www.openstreetmap.org/node/1987151036",
+      "rank": 15,
+      "short": "Fire station",
+      "short_local": "ಅಗ್ನಿಶಾಮಕ",
+      "sound_idea": "A hand-rung fire bell, then a burst of water",
+      "sound_reason": "Fire crews use hoses. The bell is an old-fashioned signal, not a real siren.",
+      "fetchedAt": "2026-11-30",
+      "iconic": false
+    },
+    {
+      "id": "town-hall",
+      "name": "Sullia Town Hall",
+      "name_local": "ಸುಳ್ಯ ಟೌನ್ ಹಾಲ್",
+      "category": "civic",
+      "categories": [
+        "civic"
+      ],
+      "lat": 12.5542,
+      "lon": 75.3868,
+      "art": "town-hall",
+      "description": "A public hall, marked on OpenStreetMap near the taluk office. Deccan Herald has reported calls to repair it, but we couldn't confirm its condition now or how to book it. Check with the organiser before attending an event.",
+      "description_local": "ತಾಲೂಕು ಕಚೇರಿ ಬಳಿ OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಸಾರ್ವಜನಿಕ ಸಭಾಂಗಣ. ದುರಸ್ತಿಗೆ ಒತ್ತಾಯವಿದೆ ಎಂದು ಡೆಕ್ಕನ್ ಹೆರಾಲ್ಡ್ ವರದಿ ಮಾಡಿತ್ತು; ಈಗಿನ ಸ್ಥಿತಿ ಮತ್ತು ಕಾಯ್ದಿರಿಸುವ ವಿಧಾನ ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ. ಕಾರ್ಯಕ್ರಮಕ್ಕೆ ಹೋಗುವ ಮೊದಲು ಸಂಘಟಕರನ್ನು ಕೇಳಿ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 10 (Kerpala).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 10ರಲ್ಲಿದೆ (ಕೇರ್ಪಳ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 790 m south-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 790 ಮೀಟರ್, ನೈಋತ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Public hall",
+          "kn": "ಸಭಾಂಗಣ"
+        }
+      ],
+      "sourceUrl": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fsullia-town-hall-crying-speedy-2133435",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.55420/75.38680",
+      "fetchedAt": "2026-11-30",
+      "rank": 16,
+      "short": "Town Hall",
+      "short_local": "ಟೌನ್ ಹಾಲ್",
+      "iconic": false,
+      "sound_idea": "A microphone tap and a little applause",
+      "sound_reason": "Public halls host meetings and events."
+    },
+    {
+      "id": "court",
+      "name": "Sullia Court",
+      "name_local": "ಸುಳ್ಯ ನ್ಯಾಯಾಲಯ",
+      "category": "civic",
+      "categories": [
+        "civic"
+      ],
+      "lat": 12.55384,
+      "lon": 75.38619,
+      "art": "court",
+      "description": "KGIS's public buildings map lists this as the Court of the Munsiff and Judicial Magistrate First Class (JMFC). The Bar Association has its own building about 280 metres away. Check your case papers for the courtroom and hearing time.",
+      "description_local": "KGISನ ಸಾರ್ವಜನಿಕ ಕಟ್ಟಡಗಳ ನಕ್ಷೆ ಇದನ್ನು ಮುನ್ಸಿಫ್ ಮತ್ತು ಪ್ರಥಮ ದರ್ಜೆ ನ್ಯಾಯಿಕ ದಂಡಾಧಿಕಾರಿ (ಜೆಎಂಎಫ್‌ಸಿ) ನ್ಯಾಯಾಲಯ ಎಂದು ತೋರಿಸುತ್ತದೆ. ವಕೀಲರ ಸಂಘದ ಕಟ್ಟಡ ಸುಮಾರು 280 ಮೀಟರ್ ದೂರದಲ್ಲಿದೆ. ವಿಚಾರಣೆಯ ಕೊಠಡಿ ಮತ್ತು ಸಮಯವನ್ನು ನಿಮ್ಮ ದಾಖಲೆಗಳಲ್ಲಿ ನೋಡಿ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 10 (Kerpala).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 10ರಲ್ಲಿದೆ (ಕೇರ್ಪಳ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 870 m south-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 870 ಮೀಟರ್, ನೈಋತ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Court",
+          "kn": "ನ್ಯಾಯಾಲಯ"
+        }
+      ],
+      "sourceUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "locationUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "fetchedAt": "2026-11-30",
+      "rank": 17,
+      "short": "Court",
+      "short_local": "ನ್ಯಾಯಾಲಯ",
+      "iconic": false,
+      "sound_idea": "A wooden desk knocked twice in a quiet room",
+      "sound_reason": "It is a court; two knocks suggest it being called to order."
+    },
+    {
+      "id": "bar-association",
+      "name": "Bar Association",
+      "name_local": "ವಕೀಲರ ಸಂಘ",
+      "category": "civic",
+      "categories": [
+        "civic"
+      ],
+      "lat": 12.55637,
+      "lon": 75.38608,
+      "art": "bar-association",
+      "description": "The Bar Association building, listed on KGIS's public buildings map. It's about 280 metres from the court, so make sure your directions lead to the right one. We couldn't confirm its hours or public services.",
+      "description_local": "KGISನ ಸಾರ್ವಜನಿಕ ಕಟ್ಟಡಗಳ ನಕ್ಷೆಯಲ್ಲಿರುವ ವಕೀಲರ ಸಂಘದ ಕಟ್ಟಡ. ಇದು ನ್ಯಾಯಾಲಯದಿಂದ ಸುಮಾರು 280 ಮೀಟರ್ ದೂರದಲ್ಲಿದೆ; ಸರಿಯಾದ ಕಟ್ಟಡಕ್ಕೆ ಹೋಗುತ್ತಿದ್ದೀರಾ ಎಂದು ನೋಡಿ. ಸಮಯ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಸೇವೆಗಳನ್ನು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 8 (Kurunjibhag).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 8ರಲ್ಲಿದೆ (ಕುರುಂಜಿಬಾಗ್).",
+          "from": "map data"
+        },
+        {
+          "en": "About 800 m west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 800 ಮೀಟರ್, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Lawyers",
+          "kn": "ವಕೀಲರು"
+        }
+      ],
+      "sourceUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "locationUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "fetchedAt": "2026-11-30",
+      "rank": 18,
+      "short": "Bar Association",
+      "short_local": "ವಕೀಲರ ಸಂಘ",
+      "iconic": false,
+      "sound_idea": "Thick law-book pages turning, then the book closing",
+      "sound_reason": "Lawyers use this building."
+    },
+    {
+      "id": "post-office",
+      "name": "Post Office",
+      "name_local": "ಅಂಚೆ ಕಚೇರಿ",
+      "category": "civic",
+      "categories": [
+        "civic"
+      ],
+      "lat": 12.562565,
+      "lon": 75.3900677,
+      "art": "post-office",
+      "description": "Sullia's post office is marked on OpenStreetMap, close to the government hospital. The town's PIN code is 574239. We couldn't confirm its counter hours, so check before you go to send something urgent.",
+      "description_local": "OpenStreetMap‌ನಲ್ಲಿ ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಯ ಹತ್ತಿರ ಗುರುತಿಸಲಾದ ಸುಳ್ಯ ಅಂಚೆ ಕಚೇರಿ. ಪಟ್ಟಣದ ಪಿನ್ ಕೋಡ್ 574239. ಕೌಂಟರ್ ಸಮಯ ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ತುರ್ತು ಅಂಚೆ ಕಳುಹಿಸಲು ಹೋಗುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 7 (Devasya Ambatiadka).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 7ರಲ್ಲಿದೆ (ದೇವಸ್ಯ ಅಂಬಟಿಅಡ್ಕ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 700 m north-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 700 ಮೀಟರ್, ವಾಯವ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Post",
+          "kn": "ಅಂಚೆ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/1988177216",
+      "locationUrl": "https://www.openstreetmap.org/node/1988177216",
+      "fetchedAt": "2026-11-30",
+      "rank": 19,
+      "short": "Post Office",
+      "short_local": "ಅಂಚೆ ಕಚೇರಿ",
+      "iconic": false,
+      "sound_idea": "A quick postmark thump and a letter dropping",
+      "sound_reason": "Letters are stamped and posted here."
+    },
+    {
+      "id": "bsnl",
+      "name": "BSNL Telephone Exchange",
+      "name_local": "ಬಿಎಸ್‌ಎನ್‌ಎಲ್ ದೂರವಾಣಿ ಕೇಂದ್ರ",
+      "category": "civic",
+      "categories": [
+        "civic"
+      ],
+      "lat": 12.55538,
+      "lon": 75.39098,
+      "art": "bsnl",
+      "description": "The BSNL telephone exchange, marked on OpenStreetMap. Sullia landline numbers use the area code 08257. We couldn't confirm whether there's a customer counter here, so check with BSNL before you visit.",
+      "description_local": "OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಬಿಎಸ್‌ಎನ್‌ಎಲ್ ದೂರವಾಣಿ ಕೇಂದ್ರ. ಸುಳ್ಯದ ಸ್ಥಿರ ದೂರವಾಣಿಯ ಪ್ರದೇಶ ಕೋಡ್ 08257. ಇಲ್ಲಿ ಗ್ರಾಹಕ ಕೌಂಟರ್ ಇದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಮೊದಲು ಬಿಎಸ್‌ಎನ್‌ಎಲ್‌ನಲ್ಲಿ ವಿಚಾರಿಸಿ.",
+      "tips": [
+        {
+          "en": "This point is within 25 m of a KGIS ward boundary, between Ward 7 (Devasya Ambatiadka) and Ward 12 (Keremoole).",
+          "kn": "ಈ ಸ್ಥಳ ಕೆಜಿಐಎಸ್ ಗಡಿಯಿಂದ 25 ಮೀಟರ್ ಒಳಗಿದ್ದು, ವಾರ್ಡ್ 7 (ದೇವಸ್ಯ ಅಂಬಟಿಅಡ್ಕ) ಮತ್ತು ವಾರ್ಡ್ 12 (ಕೆರೆಮೂಲೆ) ನಡುವೆ ಇದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 330 m south-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 330 ಮೀಟರ್, ನೈಋತ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Telephone",
+          "kn": "ದೂರವಾಣಿ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/#map=19/12.55538/75.39098",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.55538/75.39098",
+      "fetchedAt": "2026-11-30",
+      "rank": 20,
+      "short": "BSNL",
+      "short_local": "ಬಿಎಸ್‌ಎನ್‌ಎಲ್",
+      "iconic": false,
+      "sound_idea": "Four telephone keypad tones, then a ring",
+      "sound_reason": "It is a telephone exchange."
+    },
+    {
+      "id": "pwd",
+      "name": "PWD Sub-Division Office",
+      "name_local": "ಲೋಕೋಪಯೋಗಿ ಉಪವಿಭಾಗ ಕಚೇರಿ",
+      "category": "civic",
+      "categories": [
+        "civic"
+      ],
+      "lat": 12.55849,
+      "lon": 75.38486,
+      "art": "pwd",
+      "description": "KGIS's public buildings map lists this as the Public Works Department's new sub-division office. Other departments may look after some roads, so find out which one is responsible before you visit to report a problem.",
+      "description_local": "KGISನ ಸಾರ್ವಜನಿಕ ಕಟ್ಟಡಗಳ ನಕ್ಷೆಯಲ್ಲಿ ಲೋಕೋಪಯೋಗಿ ಇಲಾಖೆಯ ಹೊಸ ಉಪವಿಭಾಗ ಕಚೇರಿ ಎಂದು ತೋರಿಸಲಾಗಿದೆ. ಕೆಲವು ರಸ್ತೆಗಳನ್ನು ಬೇರೆ ಇಲಾಖೆಗಳು ನೋಡಿಕೊಳ್ಳಬಹುದು; ದೂರು ನೀಡಲು ಹೋಗುವ ಮೊದಲು ಯಾರ ಹೊಣೆ ಎಂದು ತಿಳಿದುಕೊಳ್ಳಿ.",
+      "tips": [
+        {
+          "en": "This point is within 25 m of a KGIS ward boundary, between Ward 6 (Beeramangila) and Ward 8 (Kurunjibhag).",
+          "kn": "ಈ ಸ್ಥಳ ಕೆಜಿಐಎಸ್ ಗಡಿಯಿಂದ 25 ಮೀಟರ್ ಒಳಗಿದ್ದು, ವಾರ್ಡ್ 6 (ಬೀರಮಂಗಿಲ) ಮತ್ತು ವಾರ್ಡ್ 8 (ಕುರುಂಜಿಬಾಗ್) ನಡುವೆ ಇದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 940 m west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 940 ಮೀಟರ್, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Public works",
+          "kn": "ಲೋಕೋಪಯೋಗಿ"
+        }
+      ],
+      "sourceUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "locationUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "fetchedAt": "2026-11-30",
+      "rank": 21,
+      "short": "PWD",
+      "short_local": "ಲೋಕೋಪಯೋಗಿ",
+      "iconic": false,
+      "sound_idea": "A road roller rumbling over gravel",
+      "sound_reason": "The department builds and repairs public works."
+    },
+    {
+      "id": "travellers-bungalow",
+      "name": "Travellers' Bungalow",
+      "name_local": "ಪ್ರವಾಸಿ ಬಂಗಲೆ",
+      "category": "civic",
+      "categories": [
+        "civic"
+      ],
+      "lat": 12.56759,
+      "lon": 75.38998,
+      "art": "travellers-bungalow",
+      "description": "KGIS's public buildings map lists this travellers' bungalow, together with a jeep shed, as a Public Works Department building. Don't assume you can stay here: we couldn't confirm whether it accepts bookings from the public.",
+      "description_local": "KGISನ ಸಾರ್ವಜನಿಕ ಕಟ್ಟಡಗಳ ನಕ್ಷೆ ಇದನ್ನು ಜೀಪ್ ಶೆಡ್ ಸಹಿತ ಲೋಕೋಪಯೋಗಿ ಇಲಾಖೆಯ ಪ್ರವಾಸಿ ಬಂಗಲೆ ಎಂದು ತೋರಿಸುತ್ತದೆ. ಸಾರ್ವಜನಿಕರಿಗೆ ಕೊಠಡಿ ಸಿಗುತ್ತದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಮೊದಲೇ ವಿಚಾರಿಸಿ.",
+      "tips": [
+        {
+          "en": "This point is within 25 m of a KGIS ward boundary, between Ward 6 (Beeramangila) and Ward 20 (Jattipalla Kanathila).",
+          "kn": "ಈ ಸ್ಥಳ ಕೆಜಿಐಎಸ್ ಗಡಿಯಿಂದ 25 ಮೀಟರ್ ಒಳಗಿದ್ದು, ವಾರ್ಡ್ 6 (ಬೀರಮಂಗಿಲ) ಮತ್ತು ವಾರ್ಡ್ 20 (ಜಟ್ಟಿಪಳ್ಳ ಕಾನತ್ತಿಲ) ನಡುವೆ ಇದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.2 km north of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.2 ಕಿ.ಮೀ, ಉತ್ತರ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Government bungalow",
+          "kn": "ಸರ್ಕಾರಿ ಬಂಗಲೆ"
+        }
+      ],
+      "sourceUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "locationUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "fetchedAt": "2026-11-30",
+      "rank": 22,
+      "short": "Bungalow",
+      "short_local": "ಬಂಗಲೆ",
+      "iconic": false,
+      "sound_idea": "A jeep door shutting, then a key turning",
+      "sound_reason": "The official listing includes a jeep shed."
+    },
+    {
+      "id": "ksrtc-depot",
+      "name": "KSRTC Bus Depot",
+      "name_local": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಡಿಪೋ",
+      "category": "transit",
+      "categories": [
+        "transit"
+      ],
+      "lat": 12.55085,
+      "lon": 75.40098,
+      "art": "ksrtc-depot",
+      "description": "The official map lists KSRTC's Sullia depot under its Puttur division. The depot is separate from the bus stand in town. To catch a bus, go to the KSRTC stand unless your ticket lists the depot as your boarding point.",
+      "description_local": "ಅಧಿಕೃತ ನಕ್ಷೆಯು ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿಯ ಸುಳ್ಯ ಡಿಪೋವನ್ನು ಪುತ್ತೂರು ವಿಭಾಗದಡಿ ತೋರಿಸುತ್ತದೆ. ಡಿಪೋ ಪಟ್ಟಣದ ಬಸ್ ನಿಲ್ದಾಣದಿಂದ ಬೇರೆ. ಟಿಕೆಟ್‌ನಲ್ಲಿ ಹತ್ತುವ ಸ್ಥಳ ಡಿಪೋ ಎಂದಿದ್ದರೆ ಮಾತ್ರ ಇಲ್ಲಿಗೆ ಬನ್ನಿ; ಇಲ್ಲದಿದ್ದರೆ ಬಸ್ ನಿಲ್ದಾಣಕ್ಕೆ ಹೋಗಿ.",
+      "tips": [
+        {
+          "en": "Check the boarding point on your ticket.",
+          "kn": "ಟಿಕೆಟ್‌ನಲ್ಲಿ ಹತ್ತುವ ಸ್ಥಳವನ್ನು ನೋಡಿ."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 16 (Gandhinagara Kayarthodi).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 16ರಲ್ಲಿದೆ (ಗಾಂಧಿನಗರ ಕಾಯರ್ತೋಡಿ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.1 km south-east of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.1 ಕಿ.ಮೀ, ಆಗ್ನೇಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Bus depot",
+          "kn": "ಬಸ್ ಡಿಪೋ"
+        }
+      ],
+      "sourceUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "locationUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "fetchedAt": "2026-11-30",
+      "rank": 23,
+      "short": "Depot",
+      "short_local": "ಡಿಪೋ",
+      "iconic": false,
+      "sound_idea": "A diesel engine starting, with a spanner clinking",
+      "sound_reason": "Buses are kept and serviced at a depot."
+    },
+    {
+      "id": "nmc",
+      "name": "Nehru Memorial College",
+      "name_local": "ನೆಹರು ಸ್ಮಾರಕ ಮಹಾವಿದ್ಯಾಲಯ",
+      "category": "education",
+      "categories": [
+        "education"
+      ],
+      "lat": 12.55392,
+      "lon": 75.38245,
+      "art": "nmc",
+      "description": "The first college opened by the Academy of Liberal Education, which was set up in 1976. Wikipedia lists courses in arts, science, commerce, business and social work, including postgraduate commerce and social work. Amara Suddi reported in November 2026 that a golden jubilee alumni gathering was planned for 27 December.",
+      "description_local": "1976ರಲ್ಲಿ ಸ್ಥಾಪನೆಯಾದ ಅಕಾಡೆಮಿ ಆಫ್ ಲಿಬರಲ್ ಎಜುಕೇಶನ್‌ನ ಮೊದಲ ಕಾಲೇಜು. ಕಲೆ, ವಿಜ್ಞಾನ, ವಾಣಿಜ್ಯ, ವ್ಯವಹಾರ ಮತ್ತು ಸಮಾಜಕಾರ್ಯ ಕೋರ್ಸ್‌ಗಳನ್ನು ವಿಕಿಪೀಡಿಯ ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ. ಡಿ. 27ರಂದು ಹಳೆವಿದ್ಯಾರ್ಥಿಗಳ ಸುವರ್ಣ ಸಮ್ಮಿಲನ ನಡೆಯಲಿದೆ ಎಂದು ಅಮರ ಸುದ್ದಿ 2026ರ ನವೆಂಬರ್‌ನಲ್ಲಿ ವರದಿ ಮಾಡಿತ್ತು.",
+      "tips": [
+        {
+          "en": "The alumni gathering is planned for 27 December. Check with the college before you go.",
+          "kn": "ಹಳೆವಿದ್ಯಾರ್ಥಿಗಳ ಸಮ್ಮಿಲನ ಡಿ. 27ರಂದು ನಡೆಯಲಿದೆ. ಹೋಗುವ ಮೊದಲು ಕಾಲೇಜಿನಲ್ಲಿ ವಿಚಾರಿಸಿ.",
+          "until": "2026-12-27"
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 10 (Kerpala).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 10ರಲ್ಲಿದೆ (ಕೇರ್ಪಳ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.2 km west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.2 ಕಿ.ಮೀ, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Degree college",
+          "kn": "ಪದವಿ ಕಾಲೇಜು"
+        }
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nehru_Memorial_College,_Sullia",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.55392/75.38245",
+      "fetchedAt": "2026-11-30",
+      "rank": 24,
+      "short": "NMC",
+      "short_local": "ಎನ್‌ಎಂಸಿ",
+      "iconic": false,
+      "sound_idea": "A handbell, then chalk writing on a board",
+      "sound_reason": "It is a degree college."
+    },
+    {
+      "id": "kvg-engineering",
+      "name": "KVG College of Engineering",
+      "name_local": "ಕೆವಿಜಿ ಎಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜು",
+      "category": "education",
+      "categories": [
+        "education"
+      ],
+      "lat": 12.55402,
+      "lon": 75.38437,
+      "art": "kvg-engineering",
+      "description": "An engineering college at Kurunjibhag, founded in 1986 by Kurunji Venkataramana Gowda. It's part of the Academy of Liberal Education and offers undergraduate and postgraduate courses. Wikipedia also says students can take part in projects, technical events and hackathons.",
+      "description_local": "ಕುರುಂಜಿಬಾಗ್‌ನ ಎಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜು; ಕುರುಂಜಿ ವೆಂಕಟ್ರಮಣ ಗೌಡರು 1986ರಲ್ಲಿ ಸ್ಥಾಪಿಸಿದರು. ಅಕಾಡೆಮಿ ಆಫ್ ಲಿಬರಲ್ ಎಜುಕೇಶನ್‌ಗೆ ಸೇರಿದ ಇಲ್ಲಿ ಪದವಿ ಮತ್ತು ಸ್ನಾತಕೋತ್ತರ ಕೋರ್ಸ್‌ಗಳಿವೆ. ವಿದ್ಯಾರ್ಥಿಗಳು ಪ್ರಾಜೆಕ್ಟ್, ತಾಂತ್ರಿಕ ಕಾರ್ಯಕ್ರಮ ಮತ್ತು ಹ್ಯಾಕಥಾನ್‌ಗಳಲ್ಲಿ ಭಾಗವಹಿಸಬಹುದು ಎಂದು ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 10 (Kerpala).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 10ರಲ್ಲಿದೆ (ಕೇರ್ಪಳ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.0 km west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.0 ಕಿ.ಮೀ, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Engineering",
+          "kn": "ಎಂಜಿನಿಯರಿಂಗ್"
+        }
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/KVG_College_of_Engineering",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.55402/75.38437",
+      "fetchedAt": "2026-11-30",
+      "rank": 25,
+      "short": "Engineering",
+      "short_local": "ಎಂಜಿನಿಯರಿಂಗ್",
+      "iconic": false,
+      "sound_idea": "A small motor whirring up, then three electronic beeps",
+      "sound_reason": "It is an engineering college with practical projects."
+    },
+    {
+      "id": "kvg-dental",
+      "name": "KVG Dental College",
+      "name_local": "ಕೆವಿಜಿ ದಂತ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು",
+      "category": "education",
+      "categories": [
+        "education"
+      ],
+      "lat": 12.55402,
+      "lon": 75.38351,
+      "art": "kvg-dental",
+      "description": "A dental college on the KVG campus. OpenStreetMap calls the building “KCG”, which looks like a typing mistake: Wikipedia lists dental education among the academy's courses. Check clinic hours with the college before you visit.",
+      "description_local": "ಕೆವಿಜಿ ಕ್ಯಾಂಪಸ್‌ನ ದಂತ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು. OpenStreetMap‌ನಲ್ಲಿ ‘KCG’ ಎಂದಿರುವುದು ಅಕ್ಷರದ ತಪ್ಪಿನಂತೆ ಕಾಣುತ್ತದೆ; ಅಕಾಡೆಮಿಯ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ದಂತ ವೈದ್ಯಕೀಯ ಶಿಕ್ಷಣವನ್ನು ವಿಕಿಪೀಡಿಯ ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ. ಚಿಕಿತ್ಸಾಲಯದ ಸಮಯವನ್ನು ಮೊದಲು ವಿಚಾರಿಸಿ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 10 (Kerpala).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 10ರಲ್ಲಿದೆ (ಕೇರ್ಪಳ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.1 km west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.1 ಕಿ.ಮೀ, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Education",
+          "kn": "ಶಿಕ್ಷಣ"
+        }
+      ],
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kurunji_Venkataramana_Gowda",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.55402/75.38351",
+      "fetchedAt": "2026-11-30",
+      "rank": 26,
+      "short": "Dental College",
+      "short_local": "ದಂತ ಕಾಲೇಜು",
+      "iconic": false,
+      "sound_idea": "A light toothbrush rhythm and one clean ping",
+      "sound_reason": "It is a dental college; this is gentler than a drill."
+    },
+    {
+      "id": "kvg-polytechnic",
+      "name": "KVG Polytechnic",
+      "name_local": "ಕೆವಿಜಿ ಪಾಲಿಟೆಕ್ನಿಕ್",
+      "category": "education",
+      "categories": [
+        "education"
+      ],
+      "lat": 12.55446,
+      "lon": 75.38067,
+      "art": "kvg-polytechnic",
+      "description": "A polytechnic on the western side of the KVG campus. Lakshminarayana Kajegadde, who later headed the state's Arebhashe academy, earned an electrical engineering diploma at a KVG diploma college. Ask the college which courses it offers now.",
+      "description_local": "ಕೆವಿಜಿ ಕ್ಯಾಂಪಸ್‌ನ ಪಶ್ಚಿಮ ಭಾಗದಲ್ಲಿರುವ ಪಾಲಿಟೆಕ್ನಿಕ್. ಮುಂದೆ ಅರೆಭಾಷೆ ಅಕಾಡೆಮಿಯ ಅಧ್ಯಕ್ಷರಾದ ಲಕ್ಷ್ಮೀನಾರಾಯಣ ಕಜೆಗದ್ದೆ ಕೆವಿಜಿ ಡಿಪ್ಲೊಮಾ ಕಾಲೇಜಿನಲ್ಲಿ ಎಲೆಕ್ಟ್ರಿಕಲ್ ಎಂಜಿನಿಯರಿಂಗ್ ಓದಿದ್ದರು. ಈಗಿನ ಕೋರ್ಸ್‌ಗಳನ್ನು ಕಾಲೇಜಿನಲ್ಲಿ ಕೇಳಿ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 11 (Kerpala Bhasmadka).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 11ರಲ್ಲಿದೆ (ಕೇರ್ಪಳ ಭಸ್ಮಡ್ಕ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.4 km west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.4 ಕಿ.ಮೀ, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Education",
+          "kn": "ಶಿಕ್ಷಣ"
+        }
+      ],
+      "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B2%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%8D%E0%B2%AE%E0%B3%80%E0%B2%A8%E0%B2%BE%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B2%A3_%E0%B2%95%E0%B2%9C%E0%B3%86%E0%B2%97%E0%B2%A6%E0%B3%8D%E0%B2%A6%E0%B3%86",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.55446/75.38067",
+      "fetchedAt": "2026-11-30",
+      "rank": 27,
+      "short": "Polytechnic",
+      "short_local": "ಪಾಲಿಟೆಕ್ನಿಕ್",
+      "iconic": false,
+      "sound_idea": "A file scraping metal in a workshop",
+      "sound_reason": "Polytechnics teach practical technical skills."
+    },
+    {
+      "id": "gfgc",
+      "name": "Government First Grade College",
+      "name_local": "ಸರ್ಕಾರಿ ಪ್ರಥಮ ದರ್ಜೆ ಕಾಲೇಜು",
+      "category": "education",
+      "categories": [
+        "education"
+      ],
+      "lat": 12.5680548,
+      "lon": 75.4023636,
+      "art": "gfgc",
+      "description": "Sullia's government degree college, marked on OpenStreetMap in the north-east of the town. Kannada Wikipedia lists it among the taluk's colleges, along with another government degree college at Peruvaje, near Bellare, so check which one you need.",
+      "description_local": "ಪಟ್ಟಣದ ಈಶಾನ್ಯದಲ್ಲಿ OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಸುಳ್ಯದ ಸರ್ಕಾರಿ ಪದವಿ ಕಾಲೇಜು. ಬೆಳ್ಳಾರೆ ಬಳಿಯ ಪೆರುವಾಜೆಯಲ್ಲಿ ಇನ್ನೊಂದು ಸರ್ಕಾರಿ ಪದವಿ ಕಾಲೇಜಿದೆ ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ; ನಿಮಗೆ ಬೇಕಾದದ್ದು ಯಾವುದೆಂದು ನೋಡಿ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 18 (Jattipalla Kodiyalbail).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 18ರಲ್ಲಿದೆ (ಜಟ್ಟಿಪಳ್ಳ ಕೊಡಿಯಾಲಬೈಲು).",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.5 km north-east of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.5 ಕಿ.ಮೀ, ಈಶಾನ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Education",
+          "kn": "ಶಿಕ್ಷಣ"
+        }
+      ],
+      "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+      "locationUrl": "https://www.openstreetmap.org/node/12415665084",
+      "fetchedAt": "2026-11-30",
+      "rank": 28,
+      "short": "Govt. College",
+      "short_local": "ಸರ್ಕಾರಿ ಕಾಲೇಜು",
+      "iconic": false,
+      "sound_idea": "A long electric class bell and chairs scraping",
+      "sound_reason": "It is a government degree college."
+    },
+    {
+      "id": "st-joseph",
+      "name": "St Joseph English Medium School",
+      "name_local": "ಸಂತ ಜೋಸೆಫ್ ಆಂಗ್ಲ ಮಾಧ್ಯಮ ಶಾಲೆ",
+      "category": "education",
+      "categories": [
+        "education"
+      ],
+      "lat": 12.564995,
+      "lon": 75.3880098,
+      "art": "st-joseph",
+      "description": "An English-medium school on the grounds of St. Brigid's Church, founded in 2000. Kannada Wikipedia says it teaches from pre-primary to Class 10 (SSLC) and is run by the Catholic Board of Education. St. Brigid's Kannada-medium primary school is on the same grounds.",
+      "description_local": "ಸಂತ ಬ್ರಿಜಿದ್ ಚರ್ಚ್ ಆವರಣದಲ್ಲಿ 2000ದಲ್ಲಿ ಸ್ಥಾಪನೆಯಾದ ಆಂಗ್ಲ ಮಾಧ್ಯಮ ಶಾಲೆ. ಪೂರ್ವ ಪ್ರಾಥಮಿಕದಿಂದ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿವರೆಗೆ ಕಲಿಸುತ್ತದೆ ಮತ್ತು ಕ್ಯಾಥೋಲಿಕ್ ಶಿಕ್ಷಣ ಮಂಡಳಿ ಇದನ್ನು ನಡೆಸುತ್ತದೆ ಎಂದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೇಳುತ್ತದೆ. ಇದೇ ಆವರಣದಲ್ಲಿ ಕನ್ನಡ ಮಾಧ್ಯಮ ಪ್ರಾಥಮಿಕ ಶಾಲೆಯೂ ಇದೆ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 6 (Beeramangila).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 6ರಲ್ಲಿದೆ (ಬೀರಮಂಗಿಲ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.0 km north-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.0 ಕಿ.ಮೀ, ವಾಯವ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Education",
+          "kn": "ಶಿಕ್ಷಣ"
+        }
+      ],
+      "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B2%82%E0%B2%A4_%E0%B2%9C%E0%B3%8B%E0%B2%B8%E0%B3%86%E0%B2%AB%E0%B3%8D_%E0%B2%86%E0%B2%82%E0%B2%97%E0%B3%8D%E0%B2%B2_%E0%B2%AE%E0%B2%BE%E0%B2%A7%E0%B3%8D%E0%B2%AF%E0%B2%AE_%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B3%8C%E0%B2%A2%E0%B2%B6%E0%B2%BE%E0%B2%B2%E0%B3%86,_%E0%B2%B8%E0%B3%81%E0%B2%B3%E0%B3%8D%E0%B2%AF",
+      "locationUrl": "https://www.openstreetmap.org/node/12351718009",
+      "fetchedAt": "2026-11-30",
+      "rank": 29,
+      "short": "St Joseph",
+      "short_local": "ಸಂತ ಜೋಸೆಫ್",
+      "iconic": false,
+      "sound_idea": "A quick brass school bell and a skipping rope",
+      "sound_reason": "It is a school for younger and older children."
+    },
+    {
+      "id": "rotary-primary",
+      "name": "Rotary Primary School",
+      "name_local": "ರೋಟರಿ ಪ್ರಾಥಮಿಕ ಶಾಲೆ",
+      "category": "education",
+      "categories": [
+        "education"
+      ],
+      "lat": 12.5553846,
+      "lon": 75.3913162,
+      "art": "rotary-primary",
+      "description": "A school marked on OpenStreetMap. Other details couldn't be confirmed, so contact the school about admissions, hours or visits.",
+      "description_local": "OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಶಾಲೆ. ಇತರ ವಿವರಗಳನ್ನು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಪ್ರವೇಶ, ಸಮಯ ಅಥವಾ ಭೇಟಿಗಾಗಿ ಶಾಲೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 12 (Keremoole).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 12ರಲ್ಲಿದೆ (ಕೆರೆಮೂಲೆ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 300 m south-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 300 ಮೀಟರ್, ನೈಋತ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Education",
+          "kn": "ಶಿಕ್ಷಣ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/1987927184",
+      "locationUrl": "https://www.openstreetmap.org/node/1987927184",
+      "fetchedAt": "2026-11-30",
+      "rank": 30,
+      "short": "Rotary Primary School",
+      "short_local": "ರೋಟರಿ ಪ್ರಾಥಮಿಕ ಶಾಲೆ",
+      "iconic": false,
+      "sound_idea": "Crayons scribbling and a toy xylophone note",
+      "sound_reason": "It is a school; the second sound makes it different from the others."
+    },
+    {
+      "id": "rotary-high",
+      "name": "Rotary High School",
+      "name_local": "ರೋಟರಿ ಪ್ರೌಢಶಾಲೆ",
+      "category": "education",
+      "categories": [
+        "education"
+      ],
+      "lat": 12.5373525,
+      "lon": 75.3906149,
+      "art": "rotary-high",
+      "description": "A school marked on OpenStreetMap. Other details couldn't be confirmed, so contact the school about admissions, hours or visits.",
+      "description_local": "OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಶಾಲೆ. ಇತರ ವಿವರಗಳನ್ನು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಪ್ರವೇಶ, ಸಮಯ ಅಥವಾ ಭೇಟಿಗಾಗಿ ಶಾಲೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+      "tips": [
+        {
+          "en": "KGIS boundaries place this point in Aletty village, outside the town's wards.",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ಪಟ್ಟಣದ ವಾರ್ಡ್‌ಗಳ ಹೊರಗೆ, ಆಲೆಟ್ಟಿ ಗ್ರಾಮದಲ್ಲಿದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 2.2 km south of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 2.2 ಕಿ.ಮೀ, ದಕ್ಷಿಣ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Education",
+          "kn": "ಶಿಕ್ಷಣ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/1988160222",
+      "locationUrl": "https://www.openstreetmap.org/node/1988160222",
+      "fetchedAt": "2026-11-30",
+      "rank": 31,
+      "short": "Rotary High School",
+      "short_local": "ರೋಟರಿ ಪ್ರೌಢಶಾಲೆ",
+      "iconic": false,
+      "sound_idea": "A low school gong and a notebook shutting",
+      "sound_reason": "It is a school; the second sound makes it different from the others."
+    },
+    {
+      "id": "gandhinagar-school",
+      "name": "Gandhinagar High School",
+      "name_local": "ಗಾಂಧಿನಗರ ಪ್ರೌಢಶಾಲೆ",
+      "category": "education",
+      "categories": [
+        "education"
+      ],
+      "lat": 12.5552077,
+      "lon": 75.3973997,
+      "art": "gandhinagar-school",
+      "description": "A school marked on OpenStreetMap. Other details couldn't be confirmed, so contact the school about admissions, hours or visits.",
+      "description_local": "OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಶಾಲೆ. ಇತರ ವಿವರಗಳನ್ನು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಪ್ರವೇಶ, ಸಮಯ ಅಥವಾ ಭೇಟಿಗಾಗಿ ಶಾಲೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 16 (Gandhinagara Kayarthodi).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 16ರಲ್ಲಿದೆ (ಗಾಂಧಿನಗರ ಕಾಯರ್ತೋಡಿ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 480 m south-east of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 480 ಮೀಟರ್, ಆಗ್ನೇಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Education",
+          "kn": "ಶಿಕ್ಷಣ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/1987115262",
+      "locationUrl": "https://www.openstreetmap.org/node/1987115262",
+      "fetchedAt": "2026-11-30",
+      "rank": 32,
+      "short": "Gandhinagar High School",
+      "short_local": "ಗಾಂಧಿನಗರ ಪ್ರೌಢಶಾಲೆ",
+      "iconic": false,
+      "sound_idea": "An iron rail struck as a bell, then running feet",
+      "sound_reason": "It is a school; the second sound makes it different from the others."
+    },
+    {
+      "id": "vivekananda-school",
+      "name": "Vivekananda School, Vinobanagar",
+      "name_local": "ವಿವೇಕಾನಂದ ಶಾಲೆ, ವಿನೋಬನಗರ",
+      "category": "education",
+      "categories": [
+        "education"
+      ],
+      "lat": 12.58935,
+      "lon": 75.35979,
+      "art": "vivekananda-school",
+      "description": "A school marked on OpenStreetMap. Other details couldn't be confirmed, so contact the school about admissions, hours or visits.",
+      "description_local": "OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಶಾಲೆ. ಇತರ ವಿವರಗಳನ್ನು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಪ್ರವೇಶ, ಸಮಯ ಅಥವಾ ಭೇಟಿಗಾಗಿ ಶಾಲೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+      "tips": [
+        {
+          "en": "KGIS boundaries place this point in Jalsoor village, outside the town's wards.",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ಪಟ್ಟಣದ ವಾರ್ಡ್‌ಗಳ ಹೊರಗೆ, ಜಾಲ್ಸೂರು ಗ್ರಾಮದಲ್ಲಿದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 5.1 km north-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 5.1 ಕಿ.ಮೀ, ವಾಯವ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Education",
+          "kn": "ಶಿಕ್ಷಣ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/#map=19/12.58935/75.35979",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.58935/75.35979",
+      "fetchedAt": "2026-11-30",
+      "rank": 33,
+      "short": "Vivekananda School, Vinobanagar",
+      "short_local": "ವಿವೇಕಾನಂದ ಶಾಲೆ, ವಿನೋಬನಗರ",
+      "iconic": false,
+      "sound_idea": "A wall clock ticking, then an electric bell",
+      "sound_reason": "It is a school; the second sound makes it different from the others."
+    },
+    {
+      "id": "durga-prasad",
+      "name": "Shri Durga Prasad Restaurant",
+      "name_local": "ಶ್ರೀ ದುರ್ಗಾ ಪ್ರಸಾದ್ ಹೋಟೆಲ್",
+      "category": "food",
+      "categories": [
+        "food"
+      ],
+      "lat": 12.5551438,
+      "lon": 75.3877226,
+      "art": "durga-prasad",
+      "description": "A vegetarian restaurant marked on OpenStreetMap, close to Chennakeshava Temple. A similarly named Shree Durga restaurant appears in online listings, but we couldn't confirm it's the same one, so we haven't used its ratings or menu.",
+      "description_local": "ಚೆನ್ನಕೇಶವ ದೇವಸ್ಥಾನದ ಹತ್ತಿರ OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಸಸ್ಯಾಹಾರಿ ಹೋಟೆಲ್. ಇದೇ ರೀತಿಯ ‘ಶ್ರೀ ದುರ್ಗಾ’ ಹೆಸರು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿದೆ, ಆದರೆ ಎರಡೂ ಒಂದೇ ಎಂದು ಖಚಿತವಿಲ್ಲ. ಆದ್ದರಿಂದ ಅದರ ರೇಟಿಂಗ್ ಅಥವಾ ಮೆನು ಬಳಸಿಲ್ಲ.",
+      "tips": [
+        {
+          "en": "Check today's hours before making a special trip.",
+          "kn": "ವಿಶೇಷವಾಗಿ ಹೋಗುವ ಮೊದಲು ಇಂದಿನ ಸಮಯ ಪರಿಶೀಲಿಸಿ."
+        },
+        {
+          "en": "This point is within 25 m of a KGIS ward boundary, between Ward 7 (Devasya Ambatiadka) and Ward 8 (Kurunjibhag) and Ward 13 (Boodu).",
+          "kn": "ಈ ಸ್ಥಳ ಕೆಜಿಐಎಸ್ ಗಡಿಯಿಂದ 25 ಮೀಟರ್ ಒಳಗಿದ್ದು, ವಾರ್ಡ್ 7 (ದೇವಸ್ಯ ಅಂಬಟಿಅಡ್ಕ) ಮತ್ತು ವಾರ್ಡ್ 8 (ಕುರುಂಜಿಬಾಗ್) ಮತ್ತು ವಾರ್ಡ್ 13 (ಬೂಡು) ನಡುವೆ ಇದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 660 m west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 660 ಮೀಟರ್, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Vegetarian",
+          "kn": "ಸಸ್ಯಾಹಾರಿ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/node/8188039608",
+      "locationUrl": "https://www.openstreetmap.org/node/8188039608",
+      "fetchedAt": "2026-11-30",
+      "rank": 34,
+      "short": "Durga Prasad",
+      "short_local": "ದುರ್ಗಾ ಪ್ರಸಾದ್",
+      "iconic": false,
+      "sound_idea": "Dosa batter sizzling, then a steel spatula",
+      "sound_reason": "A vegetarian restaurant; a sizzling dosa is a typical sound, not a claim about its menu."
+    },
+    {
+      "id": "all-season",
+      "name": "All Season Restaurant",
+      "name_local": "ಆಲ್ ಸೀಸನ್ ರೆಸ್ಟೋರೆಂಟ್",
+      "category": "food",
+      "categories": [
+        "food"
+      ],
+      "lat": 12.5553218,
+      "lon": 75.384954,
+      "art": "all-season",
+      "description": "A non-vegetarian restaurant between the town centre and the KVG campus. Justdial lists Indian, Chinese and seafood dishes. Its reviewers praise the rice meals, but some mention slow service and expensive chicken dishes.",
+      "description_local": "ಪಟ್ಟಣದ ಮಧ್ಯ ಮತ್ತು ಕೆವಿಜಿ ಕ್ಯಾಂಪಸ್ ನಡುವಿನ ಮಾಂಸಾಹಾರಿ ಹೋಟೆಲ್. ಜಸ್ಟ್‌ಡಯಲ್ ಭಾರತೀಯ, ಚೈನೀಸ್ ಮತ್ತು ಸಮುದ್ರಾಹಾರವನ್ನು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ. ವಿಮರ್ಶಕರು ಅನ್ನದ ಊಟವನ್ನು ಮೆಚ್ಚುತ್ತಾರೆ; ಕೆಲವರು ಸೇವೆ ನಿಧಾನ, ಚಿಕನ್ ಖಾದ್ಯಗಳು ದುಬಾರಿ ಎನ್ನುತ್ತಾರೆ.",
+      "tips": [
+        {
+          "en": "Check today's hours before making a special trip.",
+          "kn": "ವಿಶೇಷವಾಗಿ ಹೋಗುವ ಮೊದಲು ಇಂದಿನ ಸಮಯ ಪರಿಶೀಲಿಸಿ."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 8 (Kurunjibhag).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 8ರಲ್ಲಿದೆ (ಕುರುಂಜಿಬಾಗ್).",
+          "from": "map data"
+        },
+        {
+          "en": "About 940 m west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 940 ಮೀಟರ್, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Indian, Chinese and seafood",
+          "kn": "ಭಾರತೀಯ, ಚೈನೀಸ್, ಸಮುದ್ರಾಹಾರ"
+        }
+      ],
+      "sourceUrl": "https://www.justdial.com/Mangalore/All-Season-Sullia/0824PX824-X824-170926185338-R3F3_BZDET",
+      "locationUrl": "https://www.openstreetmap.org/node/1987925769",
+      "fetchedAt": "2026-11-30",
+      "rank": 35,
+      "short": "All Season",
+      "short_local": "ಆಲ್ ಸೀಸನ್",
+      "iconic": false,
+      "sound_idea": "A fast wok toss over a flame",
+      "sound_reason": "Chinese dishes are among those listed."
+    },
+    {
+      "id": "rasapaka",
+      "name": "Rasapaka",
+      "name_local": "ರಸಪಾಕ",
+      "category": "food",
+      "categories": [
+        "food"
+      ],
+      "lat": 12.5339732,
+      "lon": 75.4060796,
+      "art": "rasapaka",
+      "description": "A restaurant south-east of the town, towards Aramburu. Restaurant Guru lists two Sullia restaurants with similar names, Hotel Rasapaka and Shree Krishna Rasapaaka Grand. Check the name and location before you go. We couldn't match either listing's ratings to this one.",
+      "description_local": "ಪಟ್ಟಣದ ಆಗ್ನೇಯದಲ್ಲಿ, ಅರಂಬೂರಿನ ಕಡೆ ಇರುವ ಹೋಟೆಲ್. ರೆಸ್ಟೋರೆಂಟ್ ಗುರು ಸುಳ್ಯದಲ್ಲಿ ‘ಹೋಟೆಲ್ ರಸಪಾಕ’ ಮತ್ತು ‘ಶ್ರೀ ಕೃಷ್ಣ ರಸಪಾಕ ಗ್ರ್ಯಾಂಡ್’ ಎಂಬ ಎರಡು ಹೆಸರು ತೋರಿಸುತ್ತದೆ. ಹೋಗುವ ಮೊದಲು ಹೆಸರು ಮತ್ತು ಸ್ಥಳ ನೋಡಿ; ಈ ಹೋಟೆಲ್‌ನ ರೇಟಿಂಗ್ ಯಾವುದೆಂದು ಖಚಿತವಿಲ್ಲ.",
+      "tips": [
+        {
+          "en": "Check today's hours before making a special trip.",
+          "kn": "ವಿಶೇಷವಾಗಿ ಹೋಗುವ ಮೊದಲು ಇಂದಿನ ಸಮಯ ಪರಿಶೀಲಿಸಿ."
+        },
+        {
+          "en": "KGIS boundaries place this point in Aletty village, outside the town's wards.",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ಪಟ್ಟಣದ ವಾರ್ಡ್‌ಗಳ ಹೊರಗೆ, ಆಲೆಟ್ಟಿ ಗ್ರಾಮದಲ್ಲಿದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 2.9 km south-east of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 2.9 ಕಿ.ಮೀ, ಆಗ್ನೇಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Restaurant",
+          "kn": "ಹೋಟೆಲ್"
+        }
+      ],
+      "sourceUrl": "https://restaurant-guru.in/Sullia",
+      "locationUrl": "https://www.openstreetmap.org/way/1546912079",
+      "fetchedAt": "2026-11-30",
+      "rank": 36,
+      "short": "Rasapaka",
+      "short_local": "ರಸಪಾಕ",
+      "iconic": false,
+      "sound_idea": "Coffee poured between a steel tumbler and davara",
+      "sound_reason": "It is a restaurant; pouring filter coffee is typical of the region."
+    },
+    {
+      "id": "santrupthi",
+      "name": "Santrupthi Restaurant",
+      "name_local": "ಸಂತೃಪ್ತಿ ರೆಸ್ಟೋರೆಂಟ್",
+      "category": "food",
+      "categories": [
+        "food"
+      ],
+      "lat": 12.5701458,
+      "lon": 75.3889789,
+      "art": "santrupthi",
+      "description": "A vegetarian restaurant in the north of the town, which Restaurant Guru lists as Santrupthi Multi Cuisine Veg Restaurant. When checked in November 2026, its listing showed 4.8 out of 5 from 5,469 votes. Wikivoyage also recommends its vegetarian food.",
+      "description_local": "ಪಟ್ಟಣದ ಉತ್ತರ ಭಾಗದ ಸಸ್ಯಾಹಾರಿ ರೆಸ್ಟೋರೆಂಟ್. ರೆಸ್ಟೋರೆಂಟ್ ಗುರುನಲ್ಲಿ ಇದರ ಹೆಸರು ‘ಸಂತೃಪ್ತಿ ಮಲ್ಟಿ ಕ್ಯುಸಿನ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್’. 2026ರ ನವೆಂಬರ್‌ನಲ್ಲಿ ನೋಡಿದಾಗ 5,469 ಮತಗಳಿಂದ 5ಕ್ಕೆ 4.8 ರೇಟಿಂಗ್ ಇತ್ತು. ವಿಕಿವಾಯೇಜ್ ಕೂಡ ಇಲ್ಲಿನ ಸಸ್ಯಾಹಾರವನ್ನು ಶಿಫಾರಸು ಮಾಡುತ್ತದೆ.",
+      "tips": [
+        {
+          "en": "Restaurant Guru listed a 10 pm closing time when checked. Confirm it before a late visit.",
+          "kn": "ನೋಡಿದಾಗ ರೆಸ್ಟೋರೆಂಟ್ ಗುರುನಲ್ಲಿ ಮುಚ್ಚುವ ಸಮಯ ರಾತ್ರಿ 10 ಎಂದಿತ್ತು. ತಡವಾಗಿ ಹೋಗುವ ಮೊದಲು ಖಚಿತಪಡಿಸಿ."
+        },
+        {
+          "en": "This point is within 25 m of a KGIS ward boundary, between Ward 4 (Shanthinagara) and Ward 5 (Bettampady Halegate).",
+          "kn": "ಈ ಸ್ಥಳ ಕೆಜಿಐಎಸ್ ಗಡಿಯಿಂದ 25 ಮೀಟರ್ ಒಳಗಿದ್ದು, ವಾರ್ಡ್ 4 (ಶಾಂತಿನಗರ) ಮತ್ತು ವಾರ್ಡ್ 5 (ಬೆಟ್ಟಂಪಾಡಿ ಹಳೆಗೇಟು) ನಡುವೆ ಇದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.5 km north of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.5 ಕಿ.ಮೀ, ಉತ್ತರ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Vegetarian",
+          "kn": "ಸಸ್ಯಾಹಾರಿ"
+        }
+      ],
+      "sourceUrl": "https://restaurant-guru.in/Sullia",
+      "locationUrl": "https://en.wikivoyage.org/wiki/Sullia",
+      "rank": 37,
+      "short": "Santrupthi",
+      "short_local": "ಸಂತೃಪ್ತಿ",
+      "sound_idea": "Puris puffing in hot oil, then a plate set down",
+      "sound_reason": "A vegetarian restaurant; puris are just an example, not a claim about its menu.",
+      "fetchedAt": "2026-11-30",
+      "iconic": false
+    },
+    {
+      "id": "samudra",
+      "name": "Samudra Restaurant",
+      "name_local": "ಸಮುದ್ರ ರೆಸ್ಟೋರೆಂಟ್",
+      "category": "food",
+      "categories": [
+        "food"
+      ],
+      "lat": 12.5571791,
+      "lon": 75.3934171,
+      "art": "samudra",
+      "description": "Wikivoyage says this restaurant is inside the KSRTC bus stand and has good vegetarian options. Restaurant Guru lists a Samudra Veg Hotel in Sullia, but gives no address. The marker shows the bus stand, because we couldn't confirm the restaurant's exact spot inside it.",
+      "description_local": "ಈ ಹೋಟೆಲ್ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದ ಒಳಗಿದ್ದು, ಉತ್ತಮ ಸಸ್ಯಾಹಾರ ಸಿಗುತ್ತದೆ ಎಂದು ವಿಕಿವಾಯೇಜ್ ಹೇಳುತ್ತದೆ. ರೆಸ್ಟೋರೆಂಟ್ ಗುರು ಸುಳ್ಯದಲ್ಲಿ ‘ಸಮುದ್ರ ವೆಜ್ ಹೋಟೆಲ್’ ತೋರಿಸುತ್ತದೆ, ಆದರೆ ವಿಳಾಸ ಕೊಟ್ಟಿಲ್ಲ. ಒಳಗೆ ಹೋಟೆಲ್ ಎಲ್ಲಿದೆ ಎಂಬುದು ಖಚಿತವಾಗದ ಕಾರಣ ಗುರುತು ನಿಲ್ದಾಣವನ್ನು ತೋರಿಸುತ್ತದೆ.",
+      "tips": [
+        {
+          "en": "At the KSRTC stand, ask for Samudra. It may have changed since the guide was written.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಲ್ಲಿ ‘ಸಮುದ್ರ’ ಎಲ್ಲಿದೆ ಎಂದು ಕೇಳಿ. ಮಾರ್ಗದರ್ಶಿ ಬರೆದ ನಂತರ ಬದಲಾವಣೆ ಆಗಿರಬಹುದು."
+        },
+        {
+          "en": "KGIS ward boundaries place this point in Ward 17 (Balemakki Borugudde).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 17ರಲ್ಲಿದೆ (ಬಾಳೆಮಕ್ಕಿ ಬೋರುಗುಡ್ಡೆ).",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Vegetarian options",
+          "kn": "ಸಸ್ಯಾಹಾರ ಲಭ್ಯ"
+        }
+      ],
+      "sourceUrl": "https://en.wikivoyage.org/wiki/Sullia",
+      "locationUrl": "https://www.openstreetmap.org/node/1874349312",
+      "rank": 38,
+      "short": "Samudra",
+      "short_local": "ಸಮುದ್ರ",
+      "sound_idea": "Rice ladled onto a steel plate, then a tap on the rim",
+      "sound_reason": "A restaurant with vegetarian options; the meal is just an example, not a claim about its menu.",
+      "fetchedAt": "2026-11-30",
+      "iconic": false
+    },
+    {
+      "id": "southern-residency",
+      "name": "Southern Residency",
+      "name_local": "ಸದರ್ನ್ ರೆಸಿಡೆನ್ಸಿ",
+      "category": "work",
+      "categories": [
+        "work"
+      ],
+      "lat": 12.5594164,
+      "lon": 75.3870461,
+      "art": "southern-residency",
+      "description": "A hotel marked on OpenStreetMap close to the junior college grounds. It's also in Tripadvisor's list of places to stay in Sullia. We couldn't confirm room rates, facilities or reviews, so check with the hotel before booking.",
+      "description_local": "ಜೂನಿಯರ್ ಕಾಲೇಜು ಮೈದಾನದ ಹತ್ತಿರ OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ವಸತಿಗೃಹ. ಟ್ರಿಪ್‌ಅಡ್ವೈಸರ್‌ನ ಸುಳ್ಯದ ವಸತಿ ಪಟ್ಟಿಯಲ್ಲೂ ಇದೆ. ಕೊಠಡಿ ದರ, ಸೌಲಭ್ಯ ಅಥವಾ ವಿಮರ್ಶೆಗಳನ್ನು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಕಾಯ್ದಿರಿಸುವ ಮೊದಲು ವಿಚಾರಿಸಿ.",
+      "tips": [
+        {
+          "en": "This point is within 25 m of a KGIS ward boundary, between Ward 6 (Beeramangila) and Ward 7 (Devasya Ambatiadka) and Ward 8 (Kurunjibhag).",
+          "kn": "ಈ ಸ್ಥಳ ಕೆಜಿಐಎಸ್ ಗಡಿಯಿಂದ 25 ಮೀಟರ್ ಒಳಗಿದ್ದು, ವಾರ್ಡ್ 6 (ಬೀರಮಂಗಿಲ) ಮತ್ತು ವಾರ್ಡ್ 7 (ದೇವಸ್ಯ ಅಂಬಟಿಅಡ್ಕ) ಮತ್ತು ವಾರ್ಡ್ 8 (ಕುರುಂಜಿಬಾಗ್) ನಡುವೆ ಇದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 740 m west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 740 ಮೀಟರ್, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Hotel",
+          "kn": "ವಸತಿಗೃಹ"
+        }
+      ],
+      "sourceUrl": "https://www.tripadvisor.com/Tourism-g4765183-Sullia_Dakshina_Kannada_District_Karnataka-Vacations.html",
+      "locationUrl": "https://www.openstreetmap.org/node/1987925676",
+      "fetchedAt": "2026-11-30",
+      "rank": 39,
+      "short": "Southern Residency",
+      "short_local": "ಸದರ್ನ್ ರೆಸಿಡೆನ್ಸಿ",
+      "iconic": false,
+      "sound_idea": "A suitcase rolling, then a brass desk bell",
+      "sound_reason": "It is a hotel where guests check in."
+    },
+    {
+      "id": "junior-college-ground",
+      "name": "Junior College Grounds",
+      "name_local": "ಜೂನಿಯರ್ ಕಾಲೇಜು ಮೈದಾನ",
+      "category": "nature",
+      "categories": [
+        "nature"
+      ],
+      "lat": 12.56047,
+      "lon": 75.3866,
+      "art": "junior-college-ground",
+      "description": "An open sports ground beside Junior College Road, marked on OpenStreetMap. It's near the tennis ground and the road to Kanthamangala Bridge. Check whether the college or an event is using it before you plan to play.",
+      "description_local": "ಜೂನಿಯರ್ ಕಾಲೇಜು ರಸ್ತೆಯ ಪಕ್ಕ OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಮೈದಾನ. ಟೆನ್ನಿಸ್ ಅಂಗಣ ಮತ್ತು ಕಾಂತಮಂಗಲ ಸೇತುವೆಯ ರಸ್ತೆಯ ಹತ್ತಿರವಿದೆ. ಆಟವಾಡಲು ಹೋಗುವ ಮೊದಲು ಕಾಲೇಜು ಅಥವಾ ಕಾರ್ಯಕ್ರಮಕ್ಕೆ ಬಳಕೆಯಲ್ಲಿದೆಯೇ ಎಂದು ನೋಡಿ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 6 (Beeramangila).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 6ರಲ್ಲಿದೆ (ಬೀರಮಂಗಿಲ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 830 m north-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 830 ಮೀಟರ್, ವಾಯವ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Sports ground",
+          "kn": "ಮೈದಾನ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/#map=19/12.56047/75.3866",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.56047/75.3866",
+      "fetchedAt": "2026-11-30",
+      "rank": 40,
+      "short": "College ground",
+      "short_local": "ಕಾಲೇಜು ಮೈದಾನ",
+      "iconic": false,
+      "sound_idea": "A cricket bat hit and a short cheer",
+      "sound_reason": "It is an open sports ground; cricket is just an example."
+    },
+    {
+      "id": "tennis-ground",
+      "name": "Tennis Ground",
+      "name_local": "ಟೆನ್ನಿಸ್ ಅಂಗಣ",
+      "category": "nature",
+      "categories": [
+        "nature"
+      ],
+      "lat": 12.55907,
+      "lon": 75.38711,
+      "art": "tennis-ground",
+      "description": "A tennis ground marked on OpenStreetMap, close to Southern Residency and the junior college grounds. We couldn't confirm who runs it or whether you can book a court, so ask locally before taking equipment.",
+      "description_local": "ಸದರ್ನ್ ರೆಸಿಡೆನ್ಸಿ ಮತ್ತು ಜೂನಿಯರ್ ಕಾಲೇಜು ಮೈದಾನದ ಹತ್ತಿರ OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಟೆನ್ನಿಸ್ ಅಂಗಣ. ಯಾರು ನಡೆಸುತ್ತಾರೆ, ಕಾಯ್ದಿರಿಸಬಹುದೇ ಎಂದು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಸ್ಥಳೀಯವಾಗಿ ಕೇಳಿ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 7 (Devasya Ambatiadka).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 7ರಲ್ಲಿದೆ (ದೇವಸ್ಯ ಅಂಬಟಿಅಡ್ಕ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 720 m west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 720 ಮೀಟರ್, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Tennis",
+          "kn": "ಟೆನ್ನಿಸ್"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/#map=19/12.55907/75.38711",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.55907/75.38711",
+      "fetchedAt": "2026-11-30",
+      "rank": 41,
+      "short": "Tennis Ground",
+      "short_local": "ಟೆನ್ನಿಸ್ ಅಂಗಣ",
+      "iconic": false,
+      "sound_idea": "Two tennis hits and one bounce",
+      "sound_reason": "It is a tennis ground."
+    },
+    {
+      "id": "kvg-ground",
+      "name": "KVG Playground",
+      "name_local": "ಕೆವಿಜಿ ಆಟದ ಮೈದಾನ",
+      "category": "nature",
+      "categories": [
+        "nature"
+      ],
+      "lat": 12.55464,
+      "lon": 75.38204,
+      "art": "kvg-ground",
+      "description": "A sports ground on the KVG campus, marked on OpenStreetMap near Nehru Memorial College. We couldn't confirm whether the public can use it, so ask the campus before you plan a game.",
+      "description_local": "ಕೆವಿಜಿ ಕ್ಯಾಂಪಸ್‌ನಲ್ಲಿ, ನೆಹರು ಸ್ಮಾರಕ ಮಹಾವಿದ್ಯಾಲಯದ ಹತ್ತಿರ OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಆಟದ ಮೈದಾನ. ಸಾರ್ವಜನಿಕರು ಬಳಸಬಹುದೇ ಎಂದು ಖಚಿತಪಡಿಸಲಾಗಲಿಲ್ಲ; ಆಟ ಯೋಜಿಸುವ ಮೊದಲು ಕ್ಯಾಂಪಸ್‌ನಲ್ಲಿ ಕೇಳಿ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 11 (Kerpala Bhasmadka).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 11ರಲ್ಲಿದೆ (ಕೇರ್ಪಳ ಭಸ್ಮಡ್ಕ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 1.3 km west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 1.3 ಕಿ.ಮೀ, ಪಶ್ಚಿಮ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Sports ground",
+          "kn": "ಮೈದಾನ"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/#map=19/12.55464/75.38204",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.55464/75.38204",
+      "fetchedAt": "2026-11-30",
+      "rank": 42,
+      "short": "KVG ground",
+      "short_local": "ಕೆವಿಜಿ ಮೈದಾನ",
+      "iconic": false,
+      "sound_idea": "A referee's whistle and a volleyball hit",
+      "sound_reason": "It is a campus sports ground; volleyball is just an example."
+    },
+    {
+      "id": "paichar",
+      "name": "Paichar",
+      "name_local": "ಪೈಚಾರ್",
+      "category": "nature",
+      "categories": [
+        "nature"
+      ],
+      "lat": 12.58265,
+      "lon": 75.38381,
+      "art": "paichar",
+      "description": "Paichar is in the north of the map. Kannada Wikipedia includes it on the Payaswini's route between Sullia and Jalsoor, and KGIS shows a KSRTC bus stop nearby. Check with the driver that the bus stops here.",
+      "description_local": "ಪೈಚಾರ್ ನಕ್ಷೆಯ ಉತ್ತರದಲ್ಲಿದೆ. ಸುಳ್ಯ ಮತ್ತು ಜಾಲ್ಸೂರು ನಡುವೆ ಪಯಸ್ವಿನಿ ಹಾದುಹೋಗುವ ಊರುಗಳಲ್ಲಿ ಇದನ್ನು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಹೆಸರಿಸುತ್ತದೆ; KGIS ಹತ್ತಿರದಲ್ಲಿ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಬಸ್ ನಿಲ್ದಾಣವನ್ನು ತೋರಿಸುತ್ತದೆ. ಬಸ್ ಇಲ್ಲಿ ನಿಲ್ಲುತ್ತದೆಯೇ ಎಂದು ಚಾಲಕರನ್ನು ಕೇಳಿ.",
+      "tips": [
+        {
+          "en": "KGIS boundaries place this point in Jalsoor village, outside the town's wards.",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ಪಟ್ಟಣದ ವಾರ್ಡ್‌ಗಳ ಹೊರಗೆ, ಜಾಲ್ಸೂರು ಗ್ರಾಮದಲ್ಲಿದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 3.0 km north of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 3.0 ಕಿ.ಮೀ, ಉತ್ತರ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Payaswini",
+          "kn": "ಪಯಸ್ವಿನಿ"
+        }
+      ],
+      "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B2%AF%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BF%E0%B2%A8%E0%B2%BF",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.58265/75.38381",
+      "fetchedAt": "2026-11-30",
+      "rank": 43,
+      "short": "Paichar",
+      "short_local": "ಪೈಚಾರ್",
+      "iconic": false,
+      "sound_idea": "A small stream and a kingfisher's two-note call",
+      "sound_reason": "The Payaswini flows past Paichar; the bird is typical of rivers, not a claim about this spot."
+    },
+    {
+      "id": "aletty-gp",
+      "name": "Aletty Gram Panchayat",
+      "name_local": "ಆಲೆಟ್ಟಿ ಗ್ರಾಮ ಪಂಚಾಯತ್",
+      "category": "civic",
+      "categories": [
+        "civic"
+      ],
+      "lat": 12.52897,
+      "lon": 75.38742,
+      "art": "aletty-gp",
+      "description": "KGIS marks a gram panchayat office here, in Aletty village, south of the town. Aramburu is in the same village. Check the office's hours and which documents you need before you go.",
+      "description_local": "ಪಟ್ಟಣದ ದಕ್ಷಿಣಕ್ಕಿರುವ ಆಲೆಟ್ಟಿ ಗ್ರಾಮದಲ್ಲಿ KGIS ಗ್ರಾಮ ಪಂಚಾಯತ್ ಕಚೇರಿಯನ್ನು ಗುರುತಿಸಿದೆ. ಅರಂಬೂರು ಕೂಡ ಇದೇ ಗ್ರಾಮದಲ್ಲಿದೆ. ಹೋಗುವ ಮೊದಲು ಕಚೇರಿಯ ಸಮಯ ಮತ್ತು ಬೇಕಾದ ದಾಖಲೆಗಳನ್ನು ವಿಚಾರಿಸಿ.",
+      "tips": [
+        {
+          "en": "KGIS boundaries place this point in Aletty village, outside the town's wards.",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ಪಟ್ಟಣದ ವಾರ್ಡ್‌ಗಳ ಹೊರಗೆ, ಆಲೆಟ್ಟಿ ಗ್ರಾಮದಲ್ಲಿದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 3.2 km south of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 3.2 ಕಿ.ಮೀ, ದಕ್ಷಿಣ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Gram panchayat",
+          "kn": "ಗ್ರಾಮ ಪಂಚಾಯತ್"
+        }
+      ],
+      "sourceUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "locationUrl": "https://kgis.ksrsac.in/kgismaps2/rest/services",
+      "fetchedAt": "2026-11-30",
+      "rank": 44,
+      "short": "Aletty GP",
+      "short_local": "ಆಲೆಟ್ಟಿ ಪಂಚಾಯತ್",
+      "iconic": false,
+      "sound_idea": "A ceiling fan, then a pen signing paper",
+      "sound_reason": "People visit a gram panchayat for village paperwork."
+    },
+    {
+      "id": "sbi",
+      "name": "State Bank of India",
+      "name_local": "ಭಾರತೀಯ ಸ್ಟೇಟ್ ಬ್ಯಾಂಕ್",
+      "category": "work",
+      "categories": [
+        "work"
+      ],
+      "lat": 12.55612,
+      "lon": 75.39213,
+      "art": "sbi",
+      "description": "A bank branch marked on OpenStreetMap. Before you visit, check its address, hours and services in the bank's official branch finder. The map doesn't say whether there's an ATM here.",
+      "description_local": "OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಬ್ಯಾಂಕ್ ಶಾಖೆ. ಹೋಗುವ ಮೊದಲು ವಿಳಾಸ, ಸಮಯ ಮತ್ತು ಸೇವೆಗಳನ್ನು ಬ್ಯಾಂಕಿನ ಅಧಿಕೃತ ಪಟ್ಟಿಯಲ್ಲಿ ನೋಡಿ. ಇಲ್ಲಿ ಎಟಿಎಂ ಇದೆಯೇ ಎಂದು ನಕ್ಷೆ ಹೇಳುವುದಿಲ್ಲ.",
+      "tips": [
+        {
+          "en": "KGIS ward boundaries place this point in Ward 7 (Devasya Ambatiadka).",
+          "kn": "ಕೆಜಿಐಎಸ್ ಗಡಿಗಳ ಪ್ರಕಾರ ಈ ಸ್ಥಳ ವಾರ್ಡ್ 7ರಲ್ಲಿದೆ (ದೇವಸ್ಯ ಅಂಬಟಿಅಡ್ಕ).",
+          "from": "map data"
+        },
+        {
+          "en": "About 180 m south-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 180 ಮೀಟರ್, ನೈಋತ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Bank",
+          "kn": "ಬ್ಯಾಂಕ್"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/#map=19/12.55612/75.39213",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.55612/75.39213",
+      "fetchedAt": "2026-11-30",
+      "rank": 45,
+      "short": "State Bank of India",
+      "short_local": "ಭಾರತೀಯ ಸ್ಟೇಟ್ ಬ್ಯಾಂಕ್",
+      "iconic": false,
+      "sound_idea": "Banknotes counted by machine, then a chime",
+      "sound_reason": "It is a bank; the second sound makes it different from the other one."
+    },
+    {
+      "id": "karnataka-bank",
+      "name": "Karnataka Bank",
+      "name_local": "ಕರ್ನಾಟಕ ಬ್ಯಾಂಕ್",
+      "category": "work",
+      "categories": [
+        "work"
+      ],
+      "lat": 12.56018,
+      "lon": 75.39057,
+      "art": "karnataka-bank",
+      "description": "A bank branch marked on OpenStreetMap. Before you visit, check its address, hours and services in the bank's official branch finder. The map doesn't say whether there's an ATM here.",
+      "description_local": "OpenStreetMap‌ನಲ್ಲಿ ಗುರುತಿಸಲಾದ ಬ್ಯಾಂಕ್ ಶಾಖೆ. ಹೋಗುವ ಮೊದಲು ವಿಳಾಸ, ಸಮಯ ಮತ್ತು ಸೇವೆಗಳನ್ನು ಬ್ಯಾಂಕಿನ ಅಧಿಕೃತ ಪಟ್ಟಿಯಲ್ಲಿ ನೋಡಿ. ಇಲ್ಲಿ ಎಟಿಎಂ ಇದೆಯೇ ಎಂದು ನಕ್ಷೆ ಹೇಳುವುದಿಲ್ಲ.",
+      "tips": [
+        {
+          "en": "This point is within 25 m of a KGIS ward boundary, between Ward 7 (Devasya Ambatiadka) and Ward 20 (Jattipalla Kanathila).",
+          "kn": "ಈ ಸ್ಥಳ ಕೆಜಿಐಎಸ್ ಗಡಿಯಿಂದ 25 ಮೀಟರ್ ಒಳಗಿದ್ದು, ವಾರ್ಡ್ 7 (ದೇವಸ್ಯ ಅಂಬಟಿಅಡ್ಕ) ಮತ್ತು ವಾರ್ಡ್ 20 (ಜಟ್ಟಿಪಳ್ಳ ಕಾನತ್ತಿಲ) ನಡುವೆ ಇದೆ.",
+          "from": "map data"
+        },
+        {
+          "en": "About 450 m north-west of the KSRTC stand in a straight line. The route by road is longer.",
+          "kn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ನಿಲ್ದಾಣದಿಂದ ನೇರ ಅಳತೆಯಲ್ಲಿ ಸುಮಾರು 450 ಮೀಟರ್, ವಾಯವ್ಯ ದಿಕ್ಕಿನಲ್ಲಿದೆ. ರಸ್ತೆಯ ದೂರ ಇನ್ನೂ ಹೆಚ್ಚು.",
+          "from": "map data"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Bank",
+          "kn": "ಬ್ಯಾಂಕ್"
+        }
+      ],
+      "sourceUrl": "https://www.openstreetmap.org/#map=19/12.56018/75.39057",
+      "locationUrl": "https://www.openstreetmap.org/#map=19/12.56018/75.39057",
+      "fetchedAt": "2026-11-30",
+      "rank": 46,
+      "short": "Karnataka Bank",
+      "short_local": "ಕರ್ನಾಟಕ ಬ್ಯಾಂಕ್",
+      "iconic": false,
+      "sound_idea": "Coins dropping, then a locker latch",
+      "sound_reason": "It is a bank; the second sound makes it different from the other one."
     }
-  ]
+  ],
+  "desktopView": {
+    "lat": 12.5475,
+    "lon": 75.3962,
+    "zoom": 0.72
+  }
 }

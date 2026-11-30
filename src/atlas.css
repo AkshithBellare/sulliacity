@@ -1,18 +1,20 @@
+/* Template styles sit in a layer so src/city.css always wins, whatever order the files load in. */
+@layer template {
 /* City Portal — Thematic Civic Data Atlas */
 
 :root {
-  --bg: #eef2ea;
+  --bg: #ebf2f0;
   --surface: #ffffff;
-  --surface-2: #f5f7f3;
-  --ink: #15201a;
-  --ink-2: #48564e;
-  --muted: #66736b;
+  --surface-2: #fbf8f3;
+  --ink: #2a1a10;
+  --ink-2: #5b4a3e;
+  --muted: #6e5b4d;
   --line: #d6dfd4;
-  --accent: #1b5e3f;
-  --accent-soft: #e3f0e8;
+  --accent: #a8480f;
+  --accent-soft: #fcebdd;
   --accent-ink: #ffffff;
-  --zone-a-fill: #e3f0e4;
-  --zone-a-stroke: #5f8c6c;
+  --zone-a-fill: #dcefed;
+  --zone-a-stroke: #4e8c89;
   --zone-b-fill: #f3ecd9;
   --zone-b-stroke: #a5894f;
   --zone-c-fill: #fde9c9;
@@ -20,9 +22,9 @@
   --ward-fill: #fdf1d9;
   --ward-stroke: #a6691b;
   --gp-stroke: #466f56;
-  --hover-fill: #cde7d5;
-  --selected-fill: #1b5e3f;
-  --selected-stroke: #0e3824;
+  --hover-fill: #bfe2de;
+  --selected-fill: #a8480f;
+  --selected-stroke: #06403f;
   --forest-fill: rgba(34, 120, 66, 0.28);
   --forest-stroke: rgba(24, 92, 49, 0.45);
   --flood-6: rgba(56, 152, 214, 0.24);
@@ -37,23 +39,23 @@
   --shadow-float: 0 10px 28px rgba(17, 30, 22, 0.13);
   --font-display: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
-  --font-local: 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  --font-local: 'Noto Sans Kannada', 'Inter', system-ui, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #0f1612;
-    --surface: #18221c;
-    --surface-2: #202c25;
-    --ink: #ecf2ee;
-    --ink-2: #b5c3ba;
-    --muted: #8a9990;
-    --line: #2d3b32;
-    --accent: #6fc79a;
-    --accent-soft: #1d3528;
-    --accent-ink: #0f1612;
-    --zone-a-fill: #1a2d22;
-    --zone-a-stroke: #4a7859;
+    --bg: #14100c;
+    --surface: #211a14;
+    --surface-2: #2b221a;
+    --ink: #f3ebe2;
+    --ink-2: #cdbdae;
+    --muted: #ae9c8c;
+    --line: #41342a;
+    --accent: #f29a5c;
+    --accent-soft: #40260f;
+    --accent-ink: #14100c;
+    --zone-a-fill: #143032;
+    --zone-a-stroke: #3f7c7a;
     --zone-b-fill: #27251a;
     --zone-b-stroke: #8f7b44;
     --zone-c-fill: #352918;
@@ -61,9 +63,9 @@
     --ward-fill: #2f2518;
     --ward-stroke: #d09439;
     --gp-stroke: #58916d;
-    --hover-fill: #284735;
-    --selected-fill: #2d7a54;
-    --selected-stroke: #8de0b5;
+    --hover-fill: #1d4a49;
+    --selected-fill: #1f7f7b;
+    --selected-stroke: #8ae4dd;
     --forest-fill: rgba(54, 168, 98, 0.22);
     --forest-stroke: rgba(84, 196, 126, 0.35);
     --flood-6: rgba(56, 162, 232, 0.22);
@@ -74,24 +76,24 @@
     --road-mdr: #53655b;
     --rail: #94a3b8;
     --health-color: #fb7185;
-    --glass: rgba(24, 34, 28, 0.92);
+    --glass: rgba(33, 26, 20, 0.92);
     --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.44);
   }
 }
 
 :root[data-theme='dark'] {
-  --bg: #0f1612;
-  --surface: #18221c;
-  --surface-2: #202c25;
-  --ink: #ecf2ee;
-  --ink-2: #b5c3ba;
-  --muted: #8a9990;
-  --line: #2d3b32;
-  --accent: #6fc79a;
-  --accent-soft: #1d3528;
-  --accent-ink: #0f1612;
-  --zone-a-fill: #1a2d22;
-  --zone-a-stroke: #4a7859;
+  --bg: #14100c;
+  --surface: #211a14;
+  --surface-2: #2b221a;
+  --ink: #f3ebe2;
+  --ink-2: #cdbdae;
+  --muted: #ae9c8c;
+  --line: #41342a;
+  --accent: #f29a5c;
+  --accent-soft: #40260f;
+  --accent-ink: #14100c;
+  --zone-a-fill: #143032;
+  --zone-a-stroke: #3f7c7a;
   --zone-b-fill: #27251a;
   --zone-b-stroke: #8f7b44;
   --zone-c-fill: #352918;
@@ -99,9 +101,9 @@
   --ward-fill: #2f2518;
   --ward-stroke: #d09439;
   --gp-stroke: #58916d;
-  --hover-fill: #284735;
-  --selected-fill: #2d7a54;
-  --selected-stroke: #8de0b5;
+  --hover-fill: #1d4a49;
+  --selected-fill: #1f7f7b;
+  --selected-stroke: #8ae4dd;
   --forest-fill: rgba(54, 168, 98, 0.22);
   --forest-stroke: rgba(84, 196, 126, 0.35);
   --flood-6: rgba(56, 162, 232, 0.22);
@@ -112,7 +114,7 @@
   --road-mdr: #53655b;
   --rail: #94a3b8;
   --health-color: #fb7185;
-  --glass: rgba(24, 34, 28, 0.92);
+  --glass: rgba(33, 26, 20, 0.92);
   --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.44);
 }
 
@@ -704,14 +706,14 @@ body {
 }
 
 .user-pin-pulse {
-  fill: rgba(27, 94, 63, 0.25);
+  fill: rgba(11, 107, 105, 0.25);
   animation: pulseRing 1.8s ease-out infinite;
   transform-box: fill-box;
   transform-origin: center;
 }
 
 .user-pin-dot {
-  fill: #1b5e3f;
+  fill: #a8480f;
   stroke: #ffffff;
   stroke-width: 2;
   vector-effect: non-scaling-stroke;
@@ -1498,4 +1500,6 @@ body {
     padding: 10px 14px 14px;
     overscroll-behavior: contain;
   }
+}
+
 }

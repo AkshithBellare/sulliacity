@@ -1,3 +1,5 @@
+/* Template styles sit in a layer so src/city.css always wins, whatever order the files load in. */
+@layer template {
 /* ==========================================================================
    City Portal Starter Template — Design System & Responsive Layout
    Customize the CSS custom properties below for your city's visual identity.
@@ -5,20 +7,20 @@
    ========================================================================== */
 
 :root {
-  --bg: #f2f4ef;
+  --bg: #f8f4ee;
   --surface: #ffffff;
-  --surface-2: #f7f8f5;
-  --ink: #15201a;
-  --ink-2: #4a5750;
-  --muted: #66736b;
-  --line: #dde3db;
-  --line-soft: #ecefea;
+  --surface-2: #fbf8f3;
+  --ink: #2a1a10;
+  --ink-2: #5b4a3e;
+  --muted: #6e5b4d;
+  --line: #e6dacb;
+  --line-soft: #f1e8dc;
 
-  --accent: #1b5e3f;
-  --accent-hover: #13462e;
+  --accent: #a8480f;
+  --accent-hover: #823609;
   --accent-ink: #ffffff;
-  --accent-soft: #e4f0e8;
-  --accent-line: #c6decf;
+  --accent-soft: #fcebdd;
+  --accent-line: #efcaa9;
 
   --power: #8a4508;
   --power-bar: #e08a2e;
@@ -46,17 +48,17 @@
   --gold-soft: #fcf4df;
   --gold-line: #edd6a0;
 
-  --trivia-bg: #1b5e3f;
+  --trivia-bg: #1f6b5c;
   --trivia-ink: #ffffff;
-  --trivia-muted: #bfe0cc;
-  --trivia-line: #5e9a7b;
+  --trivia-muted: #c9ebe1;
+  --trivia-line: #5ea293;
 
   --mark: #fde6c4;
   --scrim: rgba(10, 16, 12, 0.45);
 
   --font-display: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-local: 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  --font-local: 'Noto Sans Kannada', 'Inter', system-ui, sans-serif;
 
   --header-h: 60px;
   --nav-h: 56px;
@@ -66,12 +68,12 @@
   --shadow-xs: 0 1px 2px rgba(21, 32, 26, 0.04);
   --shadow-sm: 0 4px 14px rgba(21, 32, 26, 0.07);
   --shadow-md: 0 12px 32px rgba(21, 32, 26, 0.14);
-  --card-glow-border: rgba(27, 94, 63, 0.36);
-  --card-glow-ring: rgba(27, 94, 63, 0.13);
-  --card-glow-halo: rgba(27, 94, 63, 0.1);
+  --card-glow-border: rgba(168, 72, 15, 0.36);
+  --card-glow-ring: rgba(168, 72, 15, 0.13);
+  --card-glow-halo: rgba(168, 72, 15, 0.1);
   --glass-header: rgba(255, 255, 255, 0.86);
-  --glass-nav: rgba(242, 244, 239, 0.86);
-  --hero-bg: linear-gradient(135deg, #ffffff 0%, #f8faf5 55%, #f5efe0 100%);
+  --glass-nav: rgba(248, 244, 238, 0.86);
+  --hero-bg: linear-gradient(135deg, #ffffff 0%, #fdf5ea 60%, #e8f3ec 100%);
 
   color-scheme: light;
 }
@@ -87,20 +89,20 @@ html:not([lang='en']) body {
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #0f1512;
-    --surface: #18201b;
-    --surface-2: #1f2822;
-    --ink: #e8eee9;
-    --ink-2: #b4c0b8;
-    --muted: #8e9b93;
-    --line: #2c3830;
-    --line-soft: #243029;
+    --bg: #14100c;
+    --surface: #211a14;
+    --surface-2: #2b221a;
+    --ink: #f3ebe2;
+    --ink-2: #cdbdae;
+    --muted: #ae9c8c;
+    --line: #41342a;
+    --line-soft: #33291f;
 
-    --accent: #6fc79a;
-    --accent-hover: #8ad6ad;
-    --accent-ink: #0f1512;
-    --accent-soft: #1d3327;
-    --accent-line: #2e5440;
+    --accent: #f29a5c;
+    --accent-hover: #ffb985;
+    --accent-ink: #211206;
+    --accent-soft: #40260f;
+    --accent-line: #6b4122;
 
     --power: #f0b26b;
     --power-bar: #e08a2e;
@@ -128,10 +130,10 @@ html:not([lang='en']) body {
     --gold-soft: #2e2614;
     --gold-line: #4f4120;
 
-    --trivia-bg: #1d3327;
-    --trivia-ink: #e8eee9;
-    --trivia-muted: #9fcdb2;
-    --trivia-line: #3e6b53;
+    --trivia-bg: #14443a;
+    --trivia-ink: #eef7f3;
+    --trivia-muted: #a3d8ca;
+    --trivia-line: #37806f;
 
     --mark: #5a4220;
     --scrim: rgba(0, 0, 0, 0.6);
@@ -139,32 +141,32 @@ html:not([lang='en']) body {
     --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
     --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.34);
     --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.5);
-    --card-glow-border: rgba(111, 199, 154, 0.45);
-    --card-glow-ring: rgba(111, 199, 154, 0.16);
-    --card-glow-halo: rgba(111, 199, 154, 0.14);
-    --glass-header: rgba(24, 32, 27, 0.84);
-    --glass-nav: rgba(15, 21, 18, 0.84);
-    --hero-bg: linear-gradient(135deg, #18201b 0%, #16221b 60%, #1d261d 100%);
+    --card-glow-border: rgba(242, 154, 92, 0.45);
+    --card-glow-ring: rgba(242, 154, 92, 0.16);
+    --card-glow-halo: rgba(242, 154, 92, 0.14);
+    --glass-header: rgba(33, 26, 20, 0.86);
+    --glass-nav: rgba(20, 16, 12, 0.86);
+    --hero-bg: linear-gradient(135deg, #211a14 0%, #1d2421 60%, #3a2618 100%);
 
     color-scheme: dark;
   }
 }
 
 :root[data-theme='dark'] {
-  --bg: #0f1512;
-  --surface: #18201b;
-  --surface-2: #1f2822;
-  --ink: #e8eee9;
-  --ink-2: #b4c0b8;
-  --muted: #8e9b93;
-  --line: #2c3830;
-  --line-soft: #243029;
+  --bg: #14100c;
+  --surface: #211a14;
+  --surface-2: #2b221a;
+  --ink: #f3ebe2;
+  --ink-2: #cdbdae;
+  --muted: #ae9c8c;
+  --line: #41342a;
+  --line-soft: #33291f;
 
-  --accent: #6fc79a;
-  --accent-hover: #8ad6ad;
-  --accent-ink: #0f1512;
-  --accent-soft: #1d3327;
-  --accent-line: #2e5440;
+  --accent: #f29a5c;
+  --accent-hover: #ffb985;
+  --accent-ink: #211206;
+  --accent-soft: #40260f;
+  --accent-line: #6b4122;
 
   --power: #f0b26b;
   --power-bar: #e08a2e;
@@ -192,10 +194,10 @@ html:not([lang='en']) body {
   --gold-soft: #2e2614;
   --gold-line: #4f4120;
 
-  --trivia-bg: #1d3327;
-  --trivia-ink: #e8eee9;
-  --trivia-muted: #9fcdb2;
-  --trivia-line: #3e6b53;
+  --trivia-bg: #14443a;
+  --trivia-ink: #eef7f3;
+  --trivia-muted: #a3d8ca;
+  --trivia-line: #37806f;
 
   --mark: #5a4220;
   --scrim: rgba(0, 0, 0, 0.6);
@@ -203,12 +205,12 @@ html:not([lang='en']) body {
   --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
   --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.34);
   --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.5);
-  --card-glow-border: rgba(111, 199, 154, 0.45);
-  --card-glow-ring: rgba(111, 199, 154, 0.16);
-  --card-glow-halo: rgba(111, 199, 154, 0.14);
-  --glass-header: rgba(24, 32, 27, 0.84);
-  --glass-nav: rgba(15, 21, 18, 0.84);
-  --hero-bg: linear-gradient(135deg, #18201b 0%, #16221b 60%, #1d261d 100%);
+  --card-glow-border: rgba(242, 154, 92, 0.45);
+  --card-glow-ring: rgba(242, 154, 92, 0.16);
+  --card-glow-halo: rgba(242, 154, 92, 0.14);
+  --glass-header: rgba(33, 26, 20, 0.86);
+  --glass-nav: rgba(20, 16, 12, 0.86);
+  --hero-bg: linear-gradient(135deg, #211a14 0%, #1d2421 60%, #3a2618 100%);
 
   color-scheme: dark;
 }
@@ -2810,7 +2812,7 @@ mark {
   border-radius: 12px;
   background: var(--accent);
   color: var(--accent-ink);
-  box-shadow: 0 4px 12px rgba(27, 94, 63, 0.22);
+  box-shadow: 0 4px 12px rgba(11, 107, 105, 0.22);
 }
 
 .explore-map-badge svg {
@@ -3866,7 +3868,7 @@ mark {
 .card--trivia {
   position: relative;
   overflow: hidden;
-  background: radial-gradient(circle at 92% 12%, rgba(111, 199, 154, 0.22), transparent 52%), var(--trivia-bg);
+  background: radial-gradient(circle at 92% 12%, rgba(95, 201, 194, 0.22), transparent 52%), var(--trivia-bg);
   box-shadow: var(--shadow-sm);
 }
 
@@ -3958,7 +3960,7 @@ mark {
   padding: 24px;
   overflow: hidden;
   background:
-    radial-gradient(64% 48% at 50% 42%, rgba(27, 94, 63, 0.11) 0%, transparent 72%),
+    radial-gradient(64% 48% at 50% 42%, rgba(11, 107, 105, 0.11) 0%, transparent 72%),
     radial-gradient(48% 36% at 50% 62%, rgba(229, 162, 72, 0.13) 0%, transparent 70%),
     var(--bg);
   color: var(--ink);
@@ -3972,7 +3974,7 @@ mark {
   width: min(520px, 88vw);
   height: min(520px, 88vw);
   border-radius: 50%;
-  border: 1px solid rgba(27, 94, 63, 0.1);
+  border: 1px solid rgba(11, 107, 105, 0.1);
   box-shadow: 0 0 0 28px rgba(229, 162, 72, 0.035);
   pointer-events: none;
   animation: splash-halo 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
@@ -3986,7 +3988,7 @@ mark {
       #0c120e;
   }
   :root:not([data-theme='light']) .splash::before {
-    border-color: rgba(111, 199, 154, 0.12);
+    border-color: rgba(95, 201, 194, 0.12);
     box-shadow: 0 0 0 28px rgba(245, 193, 108, 0.03);
   }
 }
@@ -3999,7 +4001,7 @@ mark {
 }
 
 :root[data-theme='dark'] .splash::before {
-  border-color: rgba(111, 199, 154, 0.12);
+  border-color: rgba(95, 201, 194, 0.12);
   box-shadow: 0 0 0 28px rgba(245, 193, 108, 0.03);
 }
 
@@ -4028,7 +4030,7 @@ mark {
   place-items: center;
   border: 1px solid rgba(250, 212, 139, 0.24);
   box-shadow:
-    0 0 0 8px rgba(27, 94, 63, 0.08),
+    0 0 0 8px rgba(11, 107, 105, 0.08),
     0 22px 44px -16px rgba(15, 42, 29, 0.5);
   animation: splash-pop 0.55s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
 }
@@ -4206,7 +4208,7 @@ mark {
 .map-link-pill:hover {
   transform: translateY(-1px);
   border-color: var(--accent);
-  box-shadow: 0 5px 14px rgba(27, 94, 63, 0.18);
+  box-shadow: 0 5px 14px rgba(11, 107, 105, 0.18);
 }
 
 .map-link-pill:active {
@@ -4326,7 +4328,7 @@ mark {
 }
 
 :root[data-theme='dark'] .map-swatch-pin {
-  border-color: #18201b;
+  border-color: #211a14;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -4359,7 +4361,7 @@ mark {
   }
 
   :root:not([data-theme='light']) .map-swatch-pin {
-    border-color: #18201b;
+    border-color: #211a14;
   }
 }
 
@@ -4388,7 +4390,7 @@ mark {
     padding: 0 15px 0 7px;
     gap: 9px;
     border-color: rgba(255, 255, 255, 0.3);
-    background: #1b5e3f;
+    background: #0b6b69;
     color: #ffffff;
     font-size: 0.9rem;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
@@ -4547,4 +4549,6 @@ mark {
   border-top: 1px solid var(--line);
   font-size: 0.78rem;
   color: var(--muted);
+}
+
 }

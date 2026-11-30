@@ -36,12 +36,12 @@ function eventNotes(e, { pageUrl, startsLabel }) {
   return [startTime ? `${startsLabel}: ${startTime} IST` : '', e.url, pageUrl].filter(Boolean).join('\n');
 }
 
-export function eventPageUrl(id, siteUrl, lang = 'en', localLang = 'hi') {
-  const prefix = lang === localLang ? `/${localLang}` : '/';
-  return `${siteUrl}${prefix}?event=${encodeURIComponent(id)}#events`;
+/** The site has one URL for both languages, so every event links to the home page. */
+export function eventPageUrl(id, siteUrl) {
+  return `${siteUrl}/?event=${encodeURIComponent(id)}#events`;
 }
 
-export function icsPath(id, lang = 'en', localLang = 'hi') {
+export function icsPath(id, lang = 'en', localLang = 'kn') {
   const prefix = lang === localLang ? `${localLang}/` : '';
   return `/calendar/${prefix}${encodeURIComponent(id)}.ics`;
 }
@@ -85,12 +85,12 @@ function foldLine(line) {
 
 export function buildIcs(
   e,
-  { pageUrl, startsLabel = 'Starts', updatedAt, siteName = 'City Portal', domain = 'cityportal.example' }
+  { pageUrl, startsLabel = 'Starts', updatedAt, siteName = 'City Portal', domain = 'sulliacity.vercel.app' }
 ) {
   const timing = eventTiming(e);
   const updated = new Date(updatedAt || '');
   const stamp = utcStamp(Number.isNaN(updated.getTime()) ? new Date() : updated);
-  const safeDomain = String(domain || 'cityportal.example').replace(/[^a-z0-9.-]/gi, '');
+  const safeDomain = String(domain || 'sulliacity.vercel.app').replace(/[^a-z0-9.-]/gi, '');
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',

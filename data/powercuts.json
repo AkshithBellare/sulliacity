@@ -1,0 +1,331 @@
+{
+  "generated_at": "2026-11-30T05:59:46+00:00",
+  "sources": [
+    "https://mescom.karnataka.gov.in/uploads/media_to_upload1795420974.pdf",
+    "https://mescom.karnataka.gov.in/uploads/media_to_upload1793689631.pdf"
+  ],
+  "outages": [
+    {
+      "id": "410940566a79",
+      "area": "Elimale",
+      "villages": [
+        "Elimale"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "ELIMALE",
+      "date": "2026-11-05",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "197ce5817851",
+      "area": "Guthigaru town,elimale, devachalla, markanja, Nellur kemraje area.",
+      "villages": [
+        "Devachalla",
+        "Elimale",
+        "Guthigaru",
+        "Markanja",
+        "Nellur Kemraje"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "Guthigaru",
+      "date": "2026-11-05",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "7b8032364b5c",
+      "area": "Madappady",
+      "villages": [
+        "Madappady"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "MADAPPADY",
+      "date": "2026-11-05",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "06efa99946b4",
+      "area": "Markanja",
+      "villages": [
+        "Markanja"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "MARKANJA",
+      "date": "2026-11-05",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "ea6bfac1a64e",
+      "area": "Devarahalli, Nadugallu, Kujumbaru, Kallaje, Anjeri, Halemajalu, Kandrapady, Madappady",
+      "villages": [
+        "Madappady"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "Nadugallu",
+      "date": "2026-11-05",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "93543d602b4b",
+      "area": "Gadikallu, Balugodu, Harihara Pallathadka, Inekidu, Kollamogra, Kalmakaru, Katta",
+      "villages": [
+        "Balugodu",
+        "Harihara Pallathadka",
+        "Kalmakaru",
+        "Kollamogru"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "harihara",
+      "date": "2026-11-05",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "699f23f24164",
+      "area": "Panja, Balpa,Ninthikallu,Kuthukunja, area.",
+      "villages": [
+        "Kuthkunja"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "kuthukunja",
+      "date": "2026-11-05",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "fa4032298086",
+      "area": "Amchinadka, Pernaje, kanakamajalu, sunnamoole, Jalsoor",
+      "villages": [
+        "Jalsoor",
+        "Kanakamajalu"
+      ],
+      "subdivision": "Puttur Rsd",
+      "feeder": "Kanakamajalu",
+      "date": "2026-11-07",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Tree Trimming"
+    },
+    {
+      "id": "284fc8331ef3",
+      "area": "Elimale",
+      "villages": [
+        "Elimale"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "ELIMALE",
+      "date": "2026-11-19",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "8ced8d544618",
+      "area": "Guthigaru town,elimale, devachalla, markanja, Nellur kemraje area.",
+      "villages": [
+        "Devachalla",
+        "Elimale",
+        "Guthigaru",
+        "Markanja",
+        "Nellur Kemraje"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "Guthigaru",
+      "date": "2026-11-19",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "94f30310e255",
+      "area": "Madappady",
+      "villages": [
+        "Madappady"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "MADAPPADY",
+      "date": "2026-11-19",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "86c68f2cf823",
+      "area": "Markanja",
+      "villages": [
+        "Markanja"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "MARKANJA",
+      "date": "2026-11-19",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "1e00bc3201b0",
+      "area": "Devarahalli, Nadugallu, Kujumbaru, Kallaje, Anjeri, Halemajalu, Kandrapady, Madappady",
+      "villages": [
+        "Madappady"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "Nadugallu",
+      "date": "2026-11-19",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "d64843bc5558",
+      "area": "Gadikallu, Balugodu, Harihara Pallathadka, Inekidu, Kollamogra, Kalmakaru, Katta",
+      "villages": [
+        "Balugodu",
+        "Harihara Pallathadka",
+        "Kalmakaru",
+        "Kollamogru"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "harihara",
+      "date": "2026-11-19",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "58a525fc62da",
+      "area": "Panja, Balpa,Ninthikallu,Kuthukunja, area.",
+      "villages": [
+        "Kuthkunja"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "kuthukunja",
+      "date": "2026-11-19",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintanance and Tree Trimming"
+    },
+    {
+      "id": "4ca6a4673626",
+      "area": "Elimale",
+      "villages": [
+        "Elimale"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "ELIMALE",
+      "date": "2026-11-26",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintenance and Tree Trimming"
+    },
+    {
+      "id": "ba70926e5e46",
+      "area": "Guthigaru Town,Elimale, Devachalla, Markanja, Nellur Kemraje Area.",
+      "villages": [
+        "Devachalla",
+        "Elimale",
+        "Guthigaru",
+        "Markanja",
+        "Nellur Kemraje"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "Guthigaru",
+      "date": "2026-11-26",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintenance and Tree Trimming"
+    },
+    {
+      "id": "d2910db49b39",
+      "area": "Madappady",
+      "villages": [
+        "Madappady"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "MADAPPADY",
+      "date": "2026-11-26",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintenance and Tree Trimming"
+    },
+    {
+      "id": "3a0afb17d6c9",
+      "area": "Markanja",
+      "villages": [
+        "Markanja"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "MARKANJA",
+      "date": "2026-11-26",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintenance and Tree Trimming"
+    },
+    {
+      "id": "42e58f1830dc",
+      "area": "Devarahalli, Nadugallu, Kujumbaru, Kallaje, Anjeri, Halemajalu, Kandrapady, Madappady",
+      "villages": [
+        "Madappady"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "Nadugallu",
+      "date": "2026-11-26",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintenance and Tree Trimming"
+    },
+    {
+      "id": "357627ddb8d3",
+      "area": "Kodimbala, Pulikukku, Majjaru, Kuthukunja, Ivathokulu, Kenya, Balpa, Balya, Yedamangala.",
+      "villages": [
+        "Aivathoklu",
+        "Kuthkunja"
+      ],
+      "subdivision": "Kadaba",
+      "feeder": "Panja",
+      "date": "2026-11-26",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintenance and Tree Trimming"
+    },
+    {
+      "id": "e8d4134061ed",
+      "area": "Gadikallu, Balugodu, Harihara Pallathadka, Inekidu, Kollamogra, Kalmakaru, Katta",
+      "villages": [
+        "Balugodu",
+        "Harihara Pallathadka",
+        "Kalmakaru",
+        "Kollamogru"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "harihara",
+      "date": "2026-11-26",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintenance and Tree Trimming"
+    },
+    {
+      "id": "28de7c42c02c",
+      "area": "Panja, Balpa,Ninthikallu,Kuthukunja, Area.",
+      "villages": [
+        "Kuthkunja"
+      ],
+      "subdivision": "Subrahmanya",
+      "feeder": "kuthukunja",
+      "date": "2026-11-26",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "reason": "Maintenance and Tree Trimming"
+    }
+  ]
+}
