@@ -9,9 +9,9 @@ on:
     - cron: "17 1 * * *" # 6:47 am IST
     - cron: "17 13 * * *" # 6:47 pm IST
   push:
-    paths: ["data/events.json", "data/people.json", "data/facts.json", "data/map_places.json", "data/emergency.json", "scripts/validate_*.py"]
+    branches: [main]
   pull_request:
-    paths: ["data/events.json", "data/people.json", "data/facts.json", "data/map_places.json", "data/emergency.json", "scripts/validate_*.py"]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -37,12 +37,14 @@ jobs:
 
   refresh:
     # Runs the fetchers here in Actions and commits changed data/*.json back to main.
-    # Each data commit triggers the GitHub Pages rebuild, which publishes the new data.
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: write
+    outputs:
+      # Whether any data file changed, so deploy-pages can skip idle runs.
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -64,6 +66,7 @@ jobs:
           python3 scripts/check_content.py --verbose
           echo "::endgroup::"
       - name: Commit changed data
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -75,6 +78,7 @@ jobs:
             fi
             git commit -m "chore(data): scheduled refresh of live data"
             if git push origin HEAD:main; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             # Another run pushed first. The data files are machine-generated,
@@ -91,3 +95,36 @@ jobs:
             sleep 3
           done
           exit 1
+
+  deploy-pages:
+    # GitHub Pages publishes the legacy gh-pages branch, which nothing updated
+    # automatically until now. Build dist-pages and force-push it there, which
+    # triggers the "pages build and deployment" workflow.
+    name: Build & deploy to GitHub Pages
+    if: always() && !cancelled() && ((github.event_name == 'push' && github.ref == 'refs/heads/main') || needs.refresh.result == 'success' && needs.refresh.outputs.changed == 'true')
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: deploy-pages
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      # Builds dist/ and the share pages into dist-pages/ with the /sulliacity/ base path.
+      - run: npm run build:pages
+      - name: Push dist-pages to the gh-pages branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cd dist-pages
+          git init --quiet --branch gh-pages
+          git add -A
+          git commit --quiet -m "deploy: publish the site from ${GITHUB_SHA::7}"
+          git push --force --quiet "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:gh-pages
