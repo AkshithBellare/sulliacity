@@ -32,26 +32,41 @@ jobs:
       - run: python3 scripts/validate_content.py
 
   refresh:
-    # Calls api/refresh.py on Vercel. It runs the fetchers in Mumbai and commits changed data files.
-    # Each commit makes Vercel rebuild and publish the static site.
+    # Runs the fetchers here in Actions and commits changed data/*.json back to main.
+    # Each data commit triggers the GitHub Pages rebuild, which publishes the new data.
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
-      - name: Call the refresh endpoint
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Only fetch_powercuts.py needs a package (pdfplumber); the rest use the standard library.
+      - run: pip install -r requirements.txt
+      - name: Fetch live data
         env:
-          VERCEL_REFRESH_URL: ${{ secrets.VERCEL_REFRESH_URL }}
-          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          # Optional; the events fetcher skips Suddi enrichment when it is unset.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          if [ -z "$VERCEL_REFRESH_URL" ] || [ -z "$CRON_SECRET" ]; then
-            echo "::warning::Data was not refreshed: add the VERCEL_REFRESH_URL and CRON_SECRET secrets (see README.md)."
-            exit 0
+          for f in weather rates news events mandi powercuts; do
+            echo "::group::Fetch $f"
+            python3 scripts/fetch_$f.py --verbose
+            echo "::endgroup::"
+          done
+          echo "::group::Content review"
+          python3 scripts/check_content.py --verbose
+          echo "::endgroup::"
+      - name: Commit changed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/*.json
+          if git diff --cached --quiet; then
+            echo "No data changed; nothing to commit."
+          else
+            git commit -m "chore(data): scheduled refresh of live data"
+            git push
           fi
-          code=$(curl -sS --max-time 75 -o result.json -w '%{http_code}' -X POST "$VERCEL_REFRESH_URL" \
-            -H "Authorization: Bearer $CRON_SECRET" -H "Accept: application/json") || { echo "::error::The refresh endpoint didn't respond."; exit 1; }
-          if [ "$code" != "200" ]; then echo "::error::The refresh endpoint returned HTTP $code."; exit 1; fi
-          jq . result.json
-          jq -r '.warnings[]? | "::warning::\(.)"' result.json
-          jq -r '.timed_out[]? | "::error::Timed out: \(.)"' result.json
-          jq -r '.errors | to_entries[]? | "::error::\(.key): \(.value)"' result.json
-          jq -e '.ok == true' result.json > /dev/null

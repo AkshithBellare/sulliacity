@@ -13,14 +13,33 @@ npm run dev
 
 ## Turn on the twice-daily refresh
 
-**Updates are not active** until all of these steps are done:
+**Updates are not active** until this repository is pushed to GitHub (the refresh job
+pushes its data commits back to `main`, which triggers the GitHub Pages rebuild).
 
-1. Push this repository and deploy it to Vercel with Git deployments on.
-2. In Vercel, set `GITHUB_REPO`, `GITHUB_BRANCH`, `GITHUB_TOKEN` (this repository only, Contents: read and write) and `CRON_SECRET`. Redeploy.
-3. In GitHub Actions secrets, add `VERCEL_REFRESH_URL` (`https://sulliacity.vercel.app/api/refresh`) and the same `CRON_SECRET`.
-4. Run **Update Sullia City data** from the Actions tab. Check its warnings, and check that the published site shows the new data.
+1. Push this repository to GitHub. The site publishes from GitHub Pages.
+2. Optional: in GitHub Actions secrets, add `GEMINI_API_KEY` (free tier; see below) so
+   the events fetcher can enrich Suddi's posts. Without it, news and Amara Suddi events
+   still work.
+3. Run **Update Sullia City data** once from the Actions tab. Check its warnings, and
+   check that the published site shows the new data.
 
-It's set to run at 6:47 am and 6:47 pm IST. Each data commit starts a new Vercel build. See `BUILD_REPORT.md` for the optional mandi key, sources and known gaps.
+It's set to run at 6:47 am and 6:47 pm IST. The refresh job runs the fetchers directly
+in Actions — only `pdfplumber` is installed, everything else is the standard library —
+and each data commit starts a new GitHub Pages build. `api/refresh.py` and
+`scripts/cloud_refresh.py` are an unused Vercel-based alternative and can be removed.
+
+## Where news and events come from
+
+- **News** combines Google News (English) with the RSS feed of **Suddi Sullia**
+  (`https://sullia.suddinews.com/feed`), the Sullia edition of Suddi Bidugade (ಸುದ್ದಿ ಬಿಡುಗಡೆ),
+  the same publisher Puttur City reads. Only the headline, publisher, time and link are saved.
+- **Events** come from Amara Suddi's WordPress feed and from Suddi Sullia's public posts. Suddi's
+  recent posts are sent in one batched free-tier Gemini Flash call that extracts the event date,
+  venue and category; the call is skipped when `GEMINI_API_KEY` is unset, so the news pull and the
+  Amara Suddi events keep working without a key. Only event fields and the article link are saved.
+- Both publishers' pages sit behind Cloudflare; the fetchers use a normal browser-style user agent.
+  Their robots.txt allows search and reference use (`ai-train=no`). Ask both publishers for
+  permission before launch, as noted in `data/source_registry.json`.
 
 ## Rebuild the map, atlas or artwork
 
