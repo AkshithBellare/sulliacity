@@ -19,8 +19,8 @@
   mask-image: linear-gradient(to bottom, transparent 0, #000 26%);
 }
 @media (min-width: 720px) {
-  .page-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); min-height: 260px; }
-  .page-hero .hero-art { height: 260px; }
+  /* Same hero layout as Puttur (text 1.5fr, art 1fr, base height); only the image treatment differs,
+     because Sullia's art is a full opaque scene rather than a transparent watercolor. */
   .page-hero .hero-art img,
   :root[data-theme='dark'] .page-hero .hero-art img,
   :root:not([data-theme='light']) .page-hero .hero-art img {
@@ -54,8 +54,6 @@ small { color: var(--muted); font-size: 13px; line-height: 1.45; }
 .mc-close { width: 44px; padding: 0; font-size: 22px; flex: 0 0 auto; }
 .mc-links-row { display: flex; flex-wrap: wrap; gap: 2px 18px; }
 .mc-links-row a { font-weight: 600; font-size: 14px; }
-.today-strip { grid-template-columns: repeat(var(--tile-cols, 2), minmax(0, 1fr)) !important; }
-.today-strip .tile { grid-column: auto; }
 .card-head:has(> .share-btn) { flex-wrap: nowrap; }
 .mc-tides { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .mc-tides li { display: grid; grid-template-columns: 1fr auto; padding: 9px 12px; border: 1px solid var(--weather-line); border-radius: 12px; background: var(--weather-soft); }
@@ -89,11 +87,10 @@ small { color: var(--muted); font-size: 13px; line-height: 1.45; }
   .section-nav a, .footer-nav a, .theme-toggle, .sos-trigger, .search-trigger, .lang-switch button, .icon-btn, .to-top,
   .pill-btn, .back-pill, .ctrl-btn, .filter-chip, .tour-btn, .mode-tab, .overlay-chip, .theme-pill { min-height: 44px; min-width: 44px; }
   .brand { min-height: 44px; }
-  .share-btn, .call-btn, .pager-btn, .segmented button, .btn, .explore-map-chip, .contact-group summary, .sheet-near button, .sheet-btn { min-height: 44px; }
+  .share-btn, .call-btn, .btn, .explore-map-chip, .contact-group summary, .sheet-near button, .sheet-btn { min-height: 44px; }
   .share-btn, .call-btn { min-width: 44px; }
-  .mc-links-row a, .event-cal a, .event-map-link { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
+  .mc-links-row a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
   .explore-map-chip { display: inline-flex; align-items: center; }
-  .mc-src { display: inline-flex; align-items: center; min-height: 44px; }
   .footer-nav a { display: inline-flex; align-items: center; }
 }
 @media (max-width: 959px) { .search-input, .atlas-search { font-size: 16px !important; } }

@@ -320,20 +320,30 @@ function renderTodayStrip() {
   balanceTiles();
 }
 
-/** Pick a column count that doesn't leave one tile alone on the last row. */
+// Same balancing as Puttur: fit columns at a 170px minimum, and let a text tile span two slots
+// rather than leave one tile alone on the last row.
+const TILE_MIN_WIDTH = 170;
+const TILE_GAP = 14;
 function balanceTiles() {
   const el = $('today');
   const count = el.children.length;
   if (!count) return;
-  const fit = Math.max(2, Math.floor((el.clientWidth + 14) / 184));
-  const layout = (n) => {
-    const cols = Math.min(fit, Math.ceil(n / Math.ceil(n / fit)));
-    return { cols, uneven: n % cols !== 0 };
+  const fit = Math.max(1, Math.floor((el.clientWidth + TILE_GAP) / (TILE_MIN_WIDTH + TILE_GAP)));
+  const textTile = el.querySelector('.tile--person, .tile--event');
+  const layout = (units) => {
+    const rows = Math.ceil(units / fit);
+    const cols = Math.ceil(units / rows);
+    return { cols, lonely: rows > 1 && units % cols === 1 };
   };
-  const wide = layout(count).uneven && !layout(count + 1).uneven;
-  el.style.setProperty('--tile-cols', String(layout(wide ? count + 1 : count).cols));
-  const event = el.querySelector('.tile--event');
-  if (event) event.style.gridColumn = wide ? 'span 2' : '';
+  let wide = false;
+  let { cols } = layout(count);
+  if (layout(count).lonely && textTile && fit > 2 && !layout(count + 1).lonely) {
+    wide = true;
+    ({ cols } = layout(count + 1));
+  }
+  el.style.setProperty('--tile-cols', String(cols));
+  el.querySelectorAll('.tile--span2').forEach((t) => t.classList.remove('tile--span2'));
+  if (wide) textTile.classList.add('tile--span2');
 }
 
 /* ---------- Sections: top links, Explore grid and footer ---------- */
