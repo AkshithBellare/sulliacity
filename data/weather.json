@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:30:34+05:30",
+  "generated_at": "2026-12-05T12:44:36+05:30",
   "location": {
     "name": "Sullia City",
     "region": "Dakshina Kannada, Karnataka",
@@ -8,10 +8,10 @@
   },
   "source": "Open-Meteo Forecast & Air Quality API",
   "current": {
-    "temp_c": 34.4,
-    "apparent_temp_c": 35.1,
-    "humidity_pct": 28,
-    "wind_kmh": 10.4,
+    "temp_c": 34.3,
+    "apparent_temp_c": 35.9,
+    "humidity_pct": 30,
+    "wind_kmh": 8.1,
     "rain_mm": 0.0,
     "weather_code": 3,
     "label": "Overcast"
@@ -26,8 +26,8 @@
   "daily": [
     {
       "date": "2026-12-05",
-      "temp_min_c": 21.7,
-      "temp_max_c": 34.8,
+      "temp_min_c": 21.9,
+      "temp_max_c": 35.0,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
       "weather_code": 3,
@@ -35,8 +35,8 @@
     },
     {
       "date": "2026-12-06",
-      "temp_min_c": 20.5,
-      "temp_max_c": 34.4,
+      "temp_min_c": 20.9,
+      "temp_max_c": 34.0,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
       "weather_code": 3,
@@ -45,7 +45,7 @@
     {
       "date": "2026-12-07",
       "temp_min_c": 19.0,
-      "temp_max_c": 35.4,
+      "temp_max_c": 35.7,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
       "weather_code": 3,
@@ -54,7 +54,7 @@
     {
       "date": "2026-12-08",
       "temp_min_c": 18.0,
-      "temp_max_c": 36.0,
+      "temp_max_c": 35.4,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
       "weather_code": 3,
@@ -63,7 +63,7 @@
     {
       "date": "2026-12-09",
       "temp_min_c": 17.7,
-      "temp_max_c": 36.5,
+      "temp_max_c": 36.8,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
       "weather_code": 3,
