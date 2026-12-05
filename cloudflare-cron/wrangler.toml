@@ -1,0 +1,12 @@
+name = "sulliacity-cron"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[triggers]
+# Uses 1 of Cloudflare Free tier's 5 cron triggers (UTC):
+# - "47 1,13 * * *" -> 6:47 AM & 6:47 PM IST: dispatches update-data.yml, which
+#   runs all fetchers (weather, rates, news, events, mandi, powercuts) and
+#   commits changed data/*.json, triggering the GitHub Pages rebuild.
+crons = [
+  "47 1,13 * * *",
+]

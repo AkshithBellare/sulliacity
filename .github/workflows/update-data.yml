@@ -1,8 +1,11 @@
 name: Update Sullia City data
 
 on:
+  # Scheduled refreshes are driven by the Cloudflare Worker in cloudflare-cron/
+  # (dispatches this workflow via workflow_dispatch on exact IST times to avoid
+  # GitHub Actions' multi-hour on.schedule queue delays). The on.schedule entry
+  # is a fallback in case the Worker is down.
   schedule:
-    # Twice a day, a few minutes past the hour to avoid GitHub's busiest times.
     - cron: "17 1 * * *" # 6:47 am IST
     - cron: "17 13 * * *" # 6:47 pm IST
   push:
@@ -15,7 +18,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: update-data-${{ github.event_name }}
+  # One shared group so a Worker dispatch and a fallback schedule run never overlap.
+  group: update-data
   cancel-in-progress: false
 
 jobs:
@@ -68,5 +72,12 @@ jobs:
             echo "No data changed; nothing to commit."
           else
             git commit -m "chore(data): scheduled refresh of live data"
-            git push
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              sleep 3
+            done
+            exit 1
           fi

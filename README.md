@@ -25,8 +25,13 @@ pushes its data commits back to `main`, which triggers the GitHub Pages rebuild)
 
 It's set to run at 6:47 am and 6:47 pm IST. The refresh job runs the fetchers directly
 in Actions — only `pdfplumber` is installed, everything else is the standard library —
-and each data commit starts a new GitHub Pages build. `api/refresh.py` and
-`scripts/cloud_refresh.py` are an unused Vercel-based alternative and can be removed.
+and each data commit starts a new GitHub Pages build.
+
+For exact IST timing (GitHub's own `on.schedule` can run hours late), deploy the
+Cloudflare Worker in `cloudflare-cron/` — same pattern as Puttur City. Setup takes
+about three minutes: see `docs/cloudflare-cron-setup.md`.
+`api/refresh.py` and `scripts/cloud_refresh.py` are an unused Vercel-based alternative
+and can be removed.
 
 ## Where news and events come from
 
