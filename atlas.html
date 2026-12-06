@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taluk Atlas — Sullia City</title>
+    <meta name="description" content="Compare Sullia taluk's villages and the town's 20 wards by height, steep land, tree cover and built-up land." />
+    <link rel="canonical" href="https://akshithbellare.github.io/sulliacity/atlas.html" />
+    <meta property="og:title" content="Taluk Atlas — Sullia City" />
+    <meta property="og:description" content="Compare Sullia taluk's villages and the town's 20 wards by height, steep land, tree cover and built-up land." />
+    <meta property="og:url" content="https://akshithbellare.github.io/sulliacity/atlas.html" />
+    <meta property="og:image" content="https://akshithbellare.github.io/sulliacity/og/home.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/sulliacity/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700;800&display=swap"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('sullia-city:theme');
+          if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/sulliacity/assets/atlas-CQaDx89R.js"></script>
+    <link rel="modulepreload" crossorigin href="/sulliacity/assets/i18n-B3uDtprY.js">
+    <link rel="stylesheet" crossorigin href="/sulliacity/assets/i18n-Dn8wHdWS.css">
+    <link rel="stylesheet" crossorigin href="/sulliacity/assets/atlas-DVaBmdce.css">
+  </head>
+  <body>
+    <header id="atlas-topbar" class="atlas-topbar">
+      <div class="topbar-row">
+        <a class="back-pill" href="/sulliacity/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" /></svg>
+          <span id="back-label" class="back-label-text">Sullia City</span>
+          <span id="atlas-badge" class="topbar-badge">Taluk Atlas</span>
+        </a>
+
+        <div id="search-wrap" class="topbar-search-wrap">
+          <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+          <input
+            id="atlas-search"
+            class="atlas-search"
+            type="search"
+            placeholder="Find a village or ward"
+            autocomplete="off"
+            aria-label="Search administrative units or map overlays"
+          />
+          <button type="button" id="search-close" class="search-close-btn" aria-label="Close search">×</button>
+          <div id="search-results" class="search-results" hidden></div>
+        </div>
+
+        <div class="topbar-actions">
+          <button type="button" id="search-toggle" class="pill-btn mobile-only-btn" aria-label="Search atlas" title="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+          </button>
+          <button type="button" id="lang-toggle" class="pill-btn" aria-label="Switch language">ಕನ್ನಡ</button>
+          <button
+            type="button"
+            id="theme-toggle"
+            class="pill-btn"
+            aria-label="Toggle theme"
+            title="Toggle Day / Dark mode"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="toolbar-row">
+        <div id="mode-tabs" class="mode-tabs" role="tablist" aria-label="Administrative boundary level"></div>
+        <div id="overlay-chips" class="overlay-chips" role="group" aria-label="Map overlays"></div>
+      </div>
+
+      <div id="theme-strip" class="theme-strip" role="radiogroup" aria-label="Choropleth data lens" hidden></div>
+    </header>
+
+    <main id="atlas-viewport" class="atlas-viewport" aria-label="Taluk atlas map">
+      <div id="atlas-stage" class="atlas-stage">
+        <svg id="atlas-svg" class="atlas-svg" role="img" aria-label="Map of Sullia taluk villages and town wards"></svg>
+      </div>
+    </main>
+
+    <div id="hover-tooltip" class="hover-tooltip" hidden></div>
+
+    <div id="snapshot-pill" class="snapshot-pill" role="note"></div>
+
+    <div id="atlas-legend" class="atlas-legend" aria-label="Map legend"></div>
+
+    <div id="atlas-controls" class="atlas-controls" aria-label="Map controls">
+      <button type="button" id="layers-btn" class="ctrl-btn ctrl-btn--layers mobile-only-btn" aria-label="Toggle map layers" title="Map layers">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3 2 8l10 5 10-5-10-5Z" />
+          <path d="m2 13 10 5 10-5" />
+          <path d="m2 17 10 5 10-5" />
+        </svg>
+        <span id="layers-count" class="layers-badge">0</span>
+      </button>
+      <button type="button" id="locate-me" class="ctrl-btn" aria-label="Find my area" title="Which area am I in? (GPS)">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" fill="currentColor" stroke="none" />
+          <circle cx="12" cy="12" r="7" />
+          <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+        </svg>
+      </button>
+      <button type="button" id="zoom-in" class="ctrl-btn" aria-label="Zoom in">+</button>
+      <button type="button" id="zoom-out" class="ctrl-btn" aria-label="Zoom out">−</button>
+      <button type="button" id="zoom-reset" class="ctrl-btn" aria-label="Reset view" title="Fit entire atlas">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+          <path d="M3 3v5h5" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="atlas-toast" class="atlas-toast" role="status" aria-live="polite" hidden></div>
+
+    <aside id="layers-sheet" class="layers-sheet" aria-label="Map layers drawer"></aside>
+    <aside id="detail-sheet" class="detail-sheet" aria-live="polite"></aside>
+
+  </body>
+</html>

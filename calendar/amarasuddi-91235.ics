@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-91235@events.sulliacity.vercel.app
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:ನೆಹರೂ ಮೆಮೋರಿಯಲ್ ಕಾಲೇಜಿನ 
+ ಸುವರ್ಣ ಮಹೋತ್ಸವಕ್ಕೆ ಸಿದ್ಧತೆ
+  | ರೂ.40 ಲಕ್ಷ ವೆಚ್ಚದಲ್ಲಿ ಮೈದಾನ
+ ಕ್ಕೆ ಬೆಳಕಿನ ವ್ಯವಸ್ಥೆ \; ಡಿ.27ರ
+ ಂದು ಹಳೆವಿದ್ಯಾರ್ಥಿಗಳ ಸುವರ್ಣ
+  ಸಮ್ಮಿಲನ
+DESCRIPTION:https://amarasuddi.com/2026/11/21/preparations-for-the-golden-j
+ ubilee-of-nehru-memorial-college/\nhttps://akshithbellare.github.io/sullia
+ city/?event=amarasuddi-91235#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-91235#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

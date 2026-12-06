@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-91659@events.sulliacity.vercel.app
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:ವಿಶ್ವ ಏಡ್ಸ್ ದಿನಾಚರಣೆ ಪ್ರ
+ ಯುಕ್ತ ಡಿ. 1ರಂದು ಸುಳ್ಯದಲ್ಲಿ ಬ
+ ೃಹತ್ ರಕ್ತದಾನ ಶಿಬಿರ
+LOCATION:Sullia
+DESCRIPTION:https://amarasuddi.com/2026/11/27/massive-blood-donation-camp-i
+ n-sullia-on-december-1st-to-mark-world-aids-day/\nhttps://akshithbellare.g
+ ithub.io/sulliacity/?event=amarasuddi-91659#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-91659#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

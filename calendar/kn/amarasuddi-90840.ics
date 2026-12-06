@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-90840@events.sulliacity.vercel.app
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:ಕನಕಮಜಲು : ಶ್ರೀ ಅಯ್ಯಪ್ಪ ಸ್
+ ವಾಮಿ ದೀಪೋತ್ಸವ ಸಮಿತಿ ರಚನೆ | ಡ
+ ಿ.11ರಂದು ನಡೆಯಲಿರುವ ಅಯ್ಯಪ್ಪ ದ
+ ೀಪೋತ್ಸವ
+LOCATION:ಕನಕಮಜಲು
+DESCRIPTION:https://amarasuddi.com/2026/11/17/ayyappa-deepotsava/\nhttps://
+ akshithbellare.github.io/sulliacity/?event=amarasuddi-90840#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-90840#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
