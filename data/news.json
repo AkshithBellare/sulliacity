@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:17:29+05:30",
+  "generated_at": "2026-12-08T07:17:29+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -8,14 +8,6 @@
     }
   ],
   "items": [
-    {
-      "id": "121af88cc137",
-      "lang": "en",
-      "title": "Sullia: Wild elephant menace continues; banana, arecanut crops damaged",
-      "source": "Daijiworld",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TUVZuVzhkMjdwd1Z0NWtJTW1JbndFSFZMc3lVaGdvUG5IMXBxdlh1dnN3R0VzV0VhMnB3ZG1nUWNJWEV2MmZPM1pmTXZPNU9LVjJTVFdxeXl6c08wb0VCYXRfS0ludGRSdEE?oc=5",
-      "published_at": "2026-11-29T09:44:17+05:30"
-    },
     {
       "id": "c9ce2146f372",
       "lang": "en",
