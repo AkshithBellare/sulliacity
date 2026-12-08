@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:27:21+05:30",
+  "generated_at": "2026-12-08T17:22:04+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -14,6 +14,14 @@
       "title": "Sullia: Police arrest two for attempting to steal cattle for meat sale",
       "source": "Daijiworld",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVRmw5X2VVcjloa3RoLUh6ejdSTWxjN3FLemlXMzJlRjhrTU12WWdxbFlJdXN4UHNnYnAwWEM2cTV1dW1HMlo5c1JvaXVkQ0tYejNLTTNuNEctUmFSd0ZQQnZJZVhqWmhoOFE?oc=5",
+      "published_at": "2026-11-18T13:30:00+05:30"
+    },
+    {
+      "id": "e8ae2fe4d3a6",
+      "lang": "en",
+      "title": "Sulya: Two arrested for attempted cattle theft; two calves rescued",
+      "source": "Mangalore Today",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGFfb0ZtdUdadm1Fa0sxZ2p5bEJvb3lxeFBHak5uZ2pvN0pHaDlBcWE1UWhNZ3puTTFFUHZBM3hUTkdKZGRaMXNxbkU5Mmw0Q2JCRUFvLWFuVkdPT2JhYnlHb1ZveUZzV2tURjFpcVBuOXJXQ1Q5WUZtVkNuZVU2bzRFZm9GdGZ0aE0ya1Y0LWt0NW93YzNaZHlicUM3Q0F6R015RXBQYjY?oc=5",
       "published_at": "2026-11-18T13:30:00+05:30"
     }
   ]
