@@ -1,25 +1,6 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "events": [
-    {
-      "id": "amarasuddi-91659",
-      "title": "ವಿಶ್ವ ಏಡ್ಸ್ ದಿನಾಚರಣೆ ಪ್ರಯುಕ್ತ ಡಿ. 1ರಂದು ಸುಳ್ಯದಲ್ಲಿ ಬೃಹತ್ ರಕ್ತದಾನ ಶಿಬಿರ",
-      "title_local": "ವಿಶ್ವ ಏಡ್ಸ್ ದಿನಾಚರಣೆ ಪ್ರಯುಕ್ತ ಡಿ. 1ರಂದು ಸುಳ್ಯದಲ್ಲಿ ಬೃಹತ್ ರಕ್ತದಾನ ಶಿಬಿರ",
-      "title_lang": "kn",
-      "date": "2026-12-01",
-      "end_date": "",
-      "start_time": "",
-      "venue": "Sullia",
-      "venue_local": "ಸುಳ್ಯ",
-      "category": "health",
-      "url": "https://amarasuddi.com/2026/11/27/massive-blood-donation-camp-in-sullia-on-december-1st-to-mark-world-aids-day/",
-      "source_url": "https://amarasuddi.com/2026/11/27/massive-blood-donation-camp-in-sullia-on-december-1st-to-mark-world-aids-day/",
-      "sourceUrl": "https://amarasuddi.com/2026/11/27/massive-blood-donation-camp-in-sullia-on-december-1st-to-mark-world-aids-day/",
-      "source": "Amara Suddi",
-      "fetchedAt": "2026-11-30",
-      "verified": true,
-      "auto": true
-    },
     {
       "id": "amarasuddi-91878",
       "title": "ಗುತ್ತಿಗಾರಿನ ಬ್ಲೆಸ್ಡ್ ಕುರಿಯಾಕೋಸ್ ಶಾಲೆಗೆ ಬೆಳ್ಳಿ ಹಬ್ಬದ ಸಂಭ್ರಮ; ಡಿ.4, 5ರಂದು ‘ಬ್ಲೆಸ್ಸೋರಿಯಾ’ ಆಚರಣೆ",
@@ -54,7 +35,7 @@
       "source_url": "https://amarasuddi.com/2026/11/17/ayyappa-deepotsava/",
       "sourceUrl": "https://amarasuddi.com/2026/11/17/ayyappa-deepotsava/",
       "source": "Amara Suddi",
-      "fetchedAt": "2026-12-08",
+      "fetchedAt": "2026-12-09",
       "verified": true,
       "auto": true
     },
@@ -73,7 +54,7 @@
       "source_url": "https://amarasuddi.com/2026/11/27/peraje-kalcharpe/",
       "sourceUrl": "https://amarasuddi.com/2026/11/27/peraje-kalcharpe/",
       "source": "Amara Suddi",
-      "fetchedAt": "2026-12-08",
+      "fetchedAt": "2026-12-09",
       "verified": true,
       "auto": true
     },
@@ -109,7 +90,7 @@
       "source_url": "https://amarasuddi.com/2026/12/07/sullia-habba-5/",
       "sourceUrl": "https://amarasuddi.com/2026/12/07/sullia-habba-5/",
       "source": "Amara Suddi",
-      "fetchedAt": "2026-12-08",
+      "fetchedAt": "2026-12-09",
       "verified": true,
       "auto": true
     },
@@ -128,7 +109,7 @@
       "source_url": "https://amarasuddi.com/2026/11/21/preparations-for-the-golden-jubilee-of-nehru-memorial-college/",
       "sourceUrl": "https://amarasuddi.com/2026/11/21/preparations-for-the-golden-jubilee-of-nehru-memorial-college/",
       "source": "Amara Suddi",
-      "fetchedAt": "2026-12-08",
+      "fetchedAt": "2026-12-09",
       "verified": true,
       "auto": true
     }
