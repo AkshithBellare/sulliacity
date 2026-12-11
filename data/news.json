@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:17:30+05:30",
+  "generated_at": "2026-12-11T12:04:46+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -8,6 +8,14 @@
     }
   ],
   "items": [
+    {
+      "id": "c00cb5c06fba",
+      "lang": "en",
+      "title": "Sullia: Man found guilty of assaulting KSRTC bus conductor",
+      "source": "Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SQWEwSERPYnlUNUVGd1Zvc25DMXZMb1hnYUtvNnlCdWFFZ0tWRUdtTmx3X1YtXzI5NWN3M01ad1R5WkdoM1pZZXZWZ0ZVUHprX0hreXQwb1NpMUJxWnpPMjd4WG1xZy03RkE?oc=5",
+      "published_at": "2026-12-11T11:21:22+05:30"
+    },
     {
       "id": "121af88cc137",
       "lang": "en",
