@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:04:44+05:30",
+  "generated_at": "2026-12-11T19:17:26+05:30",
   "location": {
     "name": "Sullia City",
     "region": "Dakshina Kannada, Karnataka",
@@ -8,25 +8,25 @@
   },
   "source": "Open-Meteo Forecast & Air Quality API",
   "current": {
-    "temp_c": 31.6,
-    "apparent_temp_c": 33.9,
-    "humidity_pct": 35,
-    "wind_kmh": 3.6,
+    "temp_c": 26.8,
+    "apparent_temp_c": 26.9,
+    "humidity_pct": 38,
+    "wind_kmh": 2.3,
     "rain_mm": 0.0,
-    "weather_code": 3,
-    "label": "Overcast"
+    "weather_code": 2,
+    "label": "Partly cloudy"
   },
   "aqi": {
-    "value": 91,
+    "value": 113,
     "scale": "US AQI",
-    "category": "Moderate",
-    "pm2_5": 26.4,
-    "pm10": 30.3
+    "category": "Sensitive",
+    "pm2_5": 31.5,
+    "pm10": 35.5
   },
   "daily": [
     {
       "date": "2026-12-11",
-      "temp_min_c": 18.0,
+      "temp_min_c": 18.3,
       "temp_max_c": 35.4,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
@@ -35,16 +35,7 @@
     },
     {
       "date": "2026-12-12",
-      "temp_min_c": 17.0,
-      "temp_max_c": 35.2,
-      "rain_mm": 0.0,
-      "rain_prob_pct": 0,
-      "weather_code": 3,
-      "label": "Overcast"
-    },
-    {
-      "date": "2026-12-13",
-      "temp_min_c": 18.5,
+      "temp_min_c": 17.6,
       "temp_max_c": 34.4,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
@@ -52,22 +43,31 @@
       "label": "Overcast"
     },
     {
-      "date": "2026-12-14",
-      "temp_min_c": 18.9,
-      "temp_max_c": 33.1,
+      "date": "2026-12-13",
+      "temp_min_c": 17.9,
+      "temp_max_c": 33.3,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
-      "weather_code": 45,
-      "label": "Fog"
+      "weather_code": 3,
+      "label": "Overcast"
+    },
+    {
+      "date": "2026-12-14",
+      "temp_min_c": 19.5,
+      "temp_max_c": 33.3,
+      "rain_mm": 0.0,
+      "rain_prob_pct": 0,
+      "weather_code": 3,
+      "label": "Overcast"
     },
     {
       "date": "2026-12-15",
-      "temp_min_c": 20.4,
-      "temp_max_c": 33.9,
+      "temp_min_c": 20.1,
+      "temp_max_c": 33.5,
       "rain_mm": 0.0,
-      "rain_prob_pct": 0,
-      "weather_code": 45,
-      "label": "Fog"
+      "rain_prob_pct": 2,
+      "weather_code": 1,
+      "label": "Mainly clear"
     }
   ]
 }
