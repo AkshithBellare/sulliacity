@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92329@events.sulliacity.vercel.app
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:ಡಿ.11ರಂದು ರಾಜ್ಯಾದ್ಯಂತ ‘ಪಬ
+ ್ಬಾರ್’ ಚಿತ್ರ ಬಿಡುಗಡೆ \; ಸುಳ್
+ ಯದ ಭಾರತ್ ಸಿನೇಮಾಸ್‌ನಲ್ಲಿ ಸಂ
+ ಜೆ 6.30ಕ್ಕೆ ಮೊದಲ ಪ್ರದರ್ಶನ \; ಮಯೂ
+ ರ್ ಅಂಬೆಕಲ್ಲು ಸಂಗೀತ ನಿರ್ದೇಶ
+ ನದ ಬಹುನಿರೀಕ್ಷಿತ ಸಿನಿಮಾ
+DESCRIPTION:https://amarasuddi.com/2026/12/09/pabbar-film-released-across-t
+ he-state-on-d-11/\nhttps://akshithbellare.github.io/sulliacity/?event=amar
+ asuddi-92329#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92329#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92425@events.sulliacity.vercel.app
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261221
+SUMMARY:ಡಿ.16-20 : ಜಾಲ್ಸೂರಿನಲ್ಲಿ ಶ್ರೀ
+  ಗುರುರಾಘವೇಂದ್ರ ಸ್ವಾಮಿ ಭಜನಾ 
+ ಮಂದಿರದ ಸುವರ್ಣ ಮಹೋತ್ಸವ – ಪತ್
+ ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಕಾರ್ಯಕ್ರಮ
+ ದ ವಿವರ ನೀಡಿದ ಸಮಿತಿ ಪದಾಧಿಕಾರ
+ ಿಗಳು
+LOCATION:Jalsoor
+DESCRIPTION:https://amarasuddi.com/2026/12/11/jalsoor-14/\nhttps://akshithb
+ ellare.github.io/sulliacity/?event=amarasuddi-92425#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92425#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

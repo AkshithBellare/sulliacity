@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:champa-shashti-2026@events.sulliacity.vercel.app
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Champa Shashti Maharathotsava\, Kukke Subrahmanya
+LOCATION:Kukke Subrahmanya\, Kadaba taluk
+DESCRIPTION:https://amarasuddi.com/2026/11/25/annual-champashashti-mahotsav
+ a-at-kukke-sri-subrahmanya-kshetra-from-december-5th-to-21st/\nhttps://aks
+ hithbellare.github.io/sulliacity/?event=champa-shashti-2026#events
+URL:https://akshithbellare.github.io/sulliacity/?event=champa-shashti-2026#
+ events
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

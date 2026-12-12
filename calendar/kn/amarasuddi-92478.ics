@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92478@events.sulliacity.vercel.app
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:ಗುತ್ತಿಗಾರು ಪಿಎಂಶ್ರೀ ಕೆಪ
+ ಿಎಸ್ ಶಾಲೆಯಲ್ಲಿ ಕ್ರೀಡೋತ್ಸವಕ
+ ್ಕೆ ಚಾಲನೆ – ಡಿ.19ರಂದು ಪ್ರತಿಭಾ 
+ ಪುರಸ್ಕಾರ
+DESCRIPTION:https://amarasuddi.com/2026/12/12/guttigaru-pmshree-kps/\nhttps
+ ://akshithbellare.github.io/sulliacity/?event=amarasuddi-92478#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92478#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

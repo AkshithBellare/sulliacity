@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-91878@events.sulliacity.vercel.app
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261206
+SUMMARY:ಗುತ್ತಿಗಾರಿನ ಬ್ಲೆಸ್ಡ್ ಕು
+ ರಿಯಾಕೋಸ್ ಶಾಲೆಗೆ ಬೆಳ್ಳಿ ಹಬ್
+ ಬದ ಸಂಭ್ರಮ\; ಡಿ.4\, 5ರಂದು ‘ಬ್ಲೆಸ್
+ ಸೋರಿಯಾ’ ಆಚರಣೆ
+DESCRIPTION:https://amarasuddi.com/2026/12/01/blessed-kuriakose/\nhttps://a
+ kshithbellare.github.io/sulliacity/?event=amarasuddi-91878#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-91878#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92194@events.sulliacity.vercel.app
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261226
+SUMMARY:ಡಿ. 20 ಮತ್ತು 25 ರಂದು ಕೆವಿಜಿ ಸ
+ ುಳ್ಯ ಹಬ್ಬ – ಗೌರವಾಧ್ಯಕ್ಷ ಡಾ. 
+ ಕೆ.ವಿ.ಚಿದಾನಂದರಿಂದ ಆಮಂತ್ರಣ ಪ
+ ತ್ರಿಕೆ ಬಿಡುಗಡೆ
+DESCRIPTION:https://amarasuddi.com/2026/12/07/sullia-habba-5/\nhttps://aksh
+ ithbellare.github.io/sulliacity/?event=amarasuddi-92194#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92194#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

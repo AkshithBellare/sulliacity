@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-91654@events.sulliacity.vercel.app
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ಡಿ.12 : ಕಲ್ಚರ್ಪೆ ವನದುರ್ಗಾ ರ
+ ಕೇಶ್ವರಿ ಸಾನಿಧ್ಯದಲ್ಲಿ 9ನೇ ವರ
+ ್ಷದ ಪ್ರತಿಷ್ಠಾ ವಾರ್ಷಿಕೋತ್ಸವ
+DESCRIPTION:https://amarasuddi.com/2026/11/27/peraje-kalcharpe/\nhttps://ak
+ shithbellare.github.io/sulliacity/?event=amarasuddi-91654#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-91654#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

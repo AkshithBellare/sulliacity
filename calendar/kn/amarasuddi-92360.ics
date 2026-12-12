@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92360@events.sulliacity.vercel.app
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ಡಿ.13ರಂದು ಬೆಳ್ಳಾರೆಯ ಗೌರಿಪ
+ ುರಂನಲ್ಲಿ ಬೃಹತ್ ಉಚಿತ ವೈದ್ಯಕ
+ ೀಯ ಹಾಗೂ ಕ್ಯಾನ್ಸರ್ ತಪಾಸಣಾ ಶಿ
+ ಬಿರ
+DESCRIPTION:https://amarasuddi.com/2026/12/10/massive-free-medical-and-canc
+ er-check-up-camp-at-gouripuram-bellare-on-december-13th/\nhttps://akshithb
+ ellare.github.io/sulliacity/?event=amarasuddi-92360#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92360#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

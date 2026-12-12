@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92407@events.sulliacity.vercel.app
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:ಸುಳ್ಯದಲ್ಲಿ ಡಿ.11ರಂದು ಗೌಡ ಸ
+ ಂಘದ ನೂತನ ಕಚೇರಿ ಉದ್ಘಾಟನೆ
+LOCATION:Sullia
+DESCRIPTION:https://amarasuddi.com/2026/12/11/gowda-sanga-4/\nhttps://akshi
+ thbellare.github.io/sulliacity/?event=amarasuddi-92407#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92407#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
