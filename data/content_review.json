@@ -1,7 +1,14 @@
 {
   "note": "Possible updates to review by hand. Published text is never changed automatically.",
-  "checked_at": "2026-12-12T19:17:43+05:30",
+  "checked_at": "2026-12-12T21:06:37+05:30",
   "needs_review": [
+    {
+      "article": "en:Chandragiri River",
+      "compare": "https://en.wikipedia.org/w/index.php?diff=1391129363&oldid=1386191571",
+      "used_by": [
+        "facts:river-water"
+      ]
+    },
     {
       "article": "en:Girish Bharadwaj",
       "compare": "https://en.wikipedia.org/w/index.php?diff=1389020932&oldid=1387687512",
@@ -72,7 +79,7 @@
     },
     "en:Chandragiri River": {
       "reviewed": 1386191571,
-      "latest": 1386191571,
+      "latest": 1391129363,
       "used_by": [
         "facts:river-water"
       ]
