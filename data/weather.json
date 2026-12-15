@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:17:24+05:30",
+  "generated_at": "2026-12-15T16:16:25+05:30",
   "location": {
     "name": "Sullia City",
     "region": "Dakshina Kannada, Karnataka",
@@ -8,52 +8,52 @@
   },
   "source": "Open-Meteo Forecast & Air Quality API",
   "current": {
-    "temp_c": 21.8,
-    "apparent_temp_c": 25.1,
-    "humidity_pct": 90,
-    "wind_kmh": 3.7,
+    "temp_c": 33.6,
+    "apparent_temp_c": 36.0,
+    "humidity_pct": 44,
+    "wind_kmh": 9.6,
     "rain_mm": 0.0,
-    "weather_code": 3,
-    "label": "Overcast"
+    "weather_code": 2,
+    "label": "Partly cloudy"
   },
   "aqi": {
-    "value": 139,
+    "value": 151,
     "scale": "US AQI",
-    "category": "Sensitive",
-    "pm2_5": 61.7,
-    "pm10": 62.4
+    "category": "Unhealthy",
+    "pm2_5": 44.9,
+    "pm10": 48.7
   },
   "daily": [
     {
       "date": "2026-12-15",
-      "temp_min_c": 21.1,
-      "temp_max_c": 34.4,
+      "temp_min_c": 21.6,
+      "temp_max_c": 35.1,
       "rain_mm": 0.0,
-      "rain_prob_pct": 2,
+      "rain_prob_pct": 0,
       "weather_code": 3,
       "label": "Overcast"
     },
     {
       "date": "2026-12-16",
-      "temp_min_c": 20.9,
+      "temp_min_c": 20.7,
       "temp_max_c": 34.2,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
-      "weather_code": 2,
-      "label": "Partly cloudy"
+      "weather_code": 0,
+      "label": "Clear sky"
     },
     {
       "date": "2026-12-17",
-      "temp_min_c": 20.7,
-      "temp_max_c": 35.7,
+      "temp_min_c": 20.4,
+      "temp_max_c": 35.6,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
-      "weather_code": 2,
-      "label": "Partly cloudy"
+      "weather_code": 1,
+      "label": "Mainly clear"
     },
     {
       "date": "2026-12-18",
-      "temp_min_c": 19.7,
+      "temp_min_c": 20.3,
       "temp_max_c": 35.4,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
@@ -62,8 +62,8 @@
     },
     {
       "date": "2026-12-19",
-      "temp_min_c": 19.2,
-      "temp_max_c": 35.2,
+      "temp_min_c": 19.7,
+      "temp_max_c": 35.4,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
       "weather_code": 3,
