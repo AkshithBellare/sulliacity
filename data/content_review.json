@@ -1,6 +1,6 @@
 {
   "note": "Possible updates to review by hand. Published text is never changed automatically.",
-  "checked_at": "2026-12-16T19:17:46+05:30",
+  "checked_at": "2026-12-17T03:12:16+05:30",
   "needs_review": [
     {
       "article": "en:Arebhashe dialect",
@@ -27,7 +27,7 @@
     },
     {
       "article": "en:KVG College of Engineering",
-      "compare": "https://en.wikipedia.org/w/index.php?diff=1389061350&oldid=1384689944",
+      "compare": "https://en.wikipedia.org/w/index.php?diff=1391902429&oldid=1384689944",
       "used_by": [
         "map_places:kvg-engineering"
       ]
@@ -133,7 +133,7 @@
     },
     "en:KVG College of Engineering": {
       "reviewed": 1384689944,
-      "latest": 1389061350,
+      "latest": 1391902429,
       "used_by": [
         "map_places:kvg-engineering"
       ]
