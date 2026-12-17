@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:17:33+05:30",
+  "generated_at": "2026-12-17T12:48:03+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -8,6 +8,14 @@
     }
   ],
   "items": [
+    {
+      "id": "b5298f0aad08",
+      "lang": "en",
+      "title": "Sullia: Man sentenced to six months' imprisonment for assaulting KSRTC conductor",
+      "source": "Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14UVpmR2pyNzJ5X20wWjdlbWVscW8xU3hvX21yNHdpX0RoS1FPQ1FoeWtheW9KaDROVExXUkgxWWZFMVN0UE92V3ByejFubGQwbHVHUUJtSjUwa1lYZXByM0V1M1IwMkNXTER3ellLYkt1YlJJRUQ4?oc=5",
+      "published_at": "2026-12-17T11:49:31+05:30"
+    },
     {
       "id": "2da5b7440507",
       "lang": "en",

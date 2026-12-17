@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:17:30+05:30",
+  "generated_at": "2026-12-17T12:48:02+05:30",
   "location": {
     "name": "Sullia City",
     "region": "Dakshina Kannada, Karnataka",
@@ -8,26 +8,26 @@
   },
   "source": "Open-Meteo Forecast & Air Quality API",
   "current": {
-    "temp_c": 21.8,
-    "apparent_temp_c": 25.6,
-    "humidity_pct": 96,
-    "wind_kmh": 4.2,
+    "temp_c": 34.0,
+    "apparent_temp_c": 37.7,
+    "humidity_pct": 37,
+    "wind_kmh": 3.4,
     "rain_mm": 0.0,
-    "weather_code": 0,
-    "label": "Clear sky"
+    "weather_code": 3,
+    "label": "Overcast"
   },
   "aqi": {
-    "value": 135,
+    "value": 125,
     "scale": "US AQI",
     "category": "Sensitive",
-    "pm2_5": 48.1,
-    "pm10": 49.0
+    "pm2_5": 25.1,
+    "pm10": 28.2
   },
   "daily": [
     {
       "date": "2026-12-17",
-      "temp_min_c": 21.1,
-      "temp_max_c": 34.9,
+      "temp_min_c": 21.4,
+      "temp_max_c": 35.0,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
       "weather_code": 3,
@@ -35,7 +35,7 @@
     },
     {
       "date": "2026-12-18",
-      "temp_min_c": 20.5,
+      "temp_min_c": 20.1,
       "temp_max_c": 34.4,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
@@ -44,17 +44,17 @@
     },
     {
       "date": "2026-12-19",
-      "temp_min_c": 20.4,
-      "temp_max_c": 34.6,
+      "temp_min_c": 19.8,
+      "temp_max_c": 34.4,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
-      "weather_code": 45,
-      "label": "Fog"
+      "weather_code": 3,
+      "label": "Overcast"
     },
     {
       "date": "2026-12-20",
-      "temp_min_c": 19.9,
-      "temp_max_c": 32.7,
+      "temp_min_c": 18.8,
+      "temp_max_c": 33.5,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
       "weather_code": 3,
@@ -62,10 +62,10 @@
     },
     {
       "date": "2026-12-21",
-      "temp_min_c": 19.1,
-      "temp_max_c": 33.5,
+      "temp_min_c": 19.5,
+      "temp_max_c": 34.2,
       "rain_mm": 0.0,
-      "rain_prob_pct": 2,
+      "rain_prob_pct": 6,
       "weather_code": 3,
       "label": "Overcast"
     }
