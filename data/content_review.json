@@ -1,6 +1,6 @@
 {
   "note": "Possible updates to review by hand. Published text is never changed automatically.",
-  "checked_at": "2026-12-19T11:41:30+05:30",
+  "checked_at": "2026-12-19T19:18:00+05:30",
   "needs_review": [
     {
       "article": "en:Arebhashe dialect",
@@ -34,7 +34,7 @@
     },
     {
       "article": "en:Kurunji Venkataramana Gowda",
-      "compare": "https://en.wikipedia.org/w/index.php?diff=1391877222&oldid=1376467468",
+      "compare": "https://en.wikipedia.org/w/index.php?diff=1392371746&oldid=1376467468",
       "used_by": [
         "facts:nmc-1976",
         "map_places:kvg-campus",
@@ -154,7 +154,7 @@
     },
     "en:Kurunji Venkataramana Gowda": {
       "reviewed": 1376467468,
-      "latest": 1391877222,
+      "latest": 1392371746,
       "used_by": [
         "facts:nmc-1976",
         "map_places:kvg-campus",
