@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92668@events.sulliacity.vercel.app
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:ಡಿ.23ರಂದು ಬೆಳ್ಳಾರೆಯಲ್ಲಿ ರ
+ ೈತ ದಿನಾಚರಣೆ – ಆಮಂತ್ರಣ ಪತ್ರ ಬ
+ ಿಡುಗಡೆ
+LOCATION:ಬೆಳ್ಳಾರೆ
+DESCRIPTION:https://amarasuddi.com/2026/12/15/farmers-day/\nhttps://akshith
+ bellare.github.io/sulliacity/?event=amarasuddi-92668#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92668#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

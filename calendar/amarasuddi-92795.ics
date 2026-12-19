@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92795@events.sulliacity.vercel.app
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:ಡಿ.19ರಂದು ದೇವಚಳ್ಳದಲ್ಲಿ ಪ್
+ ರಜಾಸೇವೆ ಅಭಿಯಾನ ಸಭೆ
+LOCATION:Devachalla
+DESCRIPTION:https://amarasuddi.com/2026/12/17/public-service-campaign-meeti
+ ng-in-devachalla-on-december-19th/\nhttps://akshithbellare.github.io/sulli
+ acity/?event=amarasuddi-92795#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92795#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

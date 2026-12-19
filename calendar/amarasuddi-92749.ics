@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92749@events.sulliacity.vercel.app
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:ಡಿ.17ರಂದು ಸುಳ್ಯದ ಭಾರತ್ ಸಿನ
+ ಿಮಾಸ್‌ನಲ್ಲಿ ‘ಪಬ್ಬಾರ್’ ಚಿತ್
+ ರ ಪ್ರದರ್ಶನ
+DESCRIPTION:https://amarasuddi.com/2026/12/16/pabbar/\nhttps://akshithbella
+ re.github.io/sulliacity/?event=amarasuddi-92749#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92749#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

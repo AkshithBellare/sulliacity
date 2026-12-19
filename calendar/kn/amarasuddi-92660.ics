@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92660@events.sulliacity.vercel.app
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:ಡಾ. ಕುರುಂಜಿ ವೆಂಕಟ್ರಮಣ ಗೌಡ
+ ರ 98ನೇ ಜಯಂತ್ಯೋತ್ಸವ: ಡಿ.20ರಂದು ಸ
+ ುಳ್ಯದಲ್ಲಿ ಜಿಲ್ಲಾ ಮಟ್ಟದ ವಾಲ
+ ಿಬಾಲ್ ಪಂದ್ಯಾಟ | ಪುರುಷರ ಮತ್ತು
+  ಮಹಿಳೆಯರ ವಿಭಾಗದಲ್ಲಿ ಕೆವಿಜಿ 
+ ಕಪ್-2026
+LOCATION:ಸುಳ್ಯ
+DESCRIPTION:https://amarasuddi.com/2026/12/15/kvg-cup-2026/\nhttps://akshit
+ hbellare.github.io/sulliacity/?event=amarasuddi-92660#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92660#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

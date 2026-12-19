@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92851@events.sulliacity.vercel.app
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:ಡಿ. 24ರಂದು ಅರಂತೋಡಿನಲ್ಲಿ ಜೆ
+ ಸಿಐ ಸುಳ್ಯ ಸಿಟಿ ಪದಗ್ರಹಣ ಸಮಾರ
+ ಂಭ | 2027ನೇ ಸಾಲಿನ ಅಧ್ಯಕ್ಷರಾಗಿ ರ
+ ಂಜಿತ್ ಅಡ್ತಲೆ
+LOCATION:Aranthodu
+DESCRIPTION:https://amarasuddi.com/2026/12/18/jci-sulya-city-inauguration-c
+ eremony-at-aranthod-on-december-24/\nhttps://akshithbellare.github.io/sull
+ iacity/?event=amarasuddi-92851#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92851#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
