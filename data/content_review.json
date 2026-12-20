@@ -1,6 +1,6 @@
 {
   "note": "Possible updates to review by hand. Published text is never changed automatically.",
-  "checked_at": "2026-12-19T23:06:58+05:30",
+  "checked_at": "2026-12-20T07:17:49+05:30",
   "needs_review": [
     {
       "article": "en:Arebhashe dialect",
@@ -47,6 +47,14 @@
       "compare": "https://kn.wikipedia.org/w/index.php?diff=1442678&oldid=1439443",
       "used_by": [
         "people:t-g-mudoor"
+      ]
+    },
+    {
+      "article": "kn:ಸದಾನಂದ ಮಾವಜಿ",
+      "compare": "https://kn.wikipedia.org/w/index.php?diff=1449642&oldid=1437087",
+      "used_by": [
+        "facts:arebhashe-academy",
+        "people:sadananda-mavaji"
       ]
     }
   ],
@@ -467,7 +475,7 @@
     },
     "kn:ಸದಾನಂದ ಮಾವಜಿ": {
       "reviewed": 1437087,
-      "latest": 1437087,
+      "latest": 1449642,
       "used_by": [
         "facts:arebhashe-academy",
         "people:sadananda-mavaji"
