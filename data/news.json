@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:17:33+05:30",
+  "generated_at": "2026-12-20T11:48:38+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -41,20 +41,20 @@
       "published_at": "2026-12-11T20:30:40+05:30"
     },
     {
+      "id": "c00cb5c06fba",
+      "lang": "en",
+      "title": "Sullia: Man found guilty of assaulting KSRTC bus conductor",
+      "source": "Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SQWEwSERPYnlUNUVGd1Zvc25DMXZMb1hnYUtvNnlCdWFFZ0tWRUdtTmx3X1YtXzI5NWN3M01ad1R5WkdoM1pZZXZWZ0ZVUHprX0hreXQwb1NpMUJxWnpPMjd4WG1xZy03RkE?oc=5",
+      "published_at": "2026-12-11T13:30:00+05:30"
+    },
+    {
       "id": "2da5b7440507",
       "lang": "en",
       "title": "Man arrested for filming minor girl bathing in Sullia",
       "source": "The Hindu",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaGdMZEJRWUhBdk5xZ0phT2o5TE9tUDlxT3JOUUN3UVA0bVA4Unhtak02SHBQVmg1T1d5X2t0SUt4NmF4dzBib21OS1dNRnBpWVl2eVVNQVdSQXdTZGRmazFaZ0J5SzlkVU9BNHl0WEM3OHF6a0ZsaHoxZVpRdFlmRWhNT0RMcVFNRG1MRno4SlMxa2R1VzNPaUVFUlNzWDU1Y1Rfd1NUOUZYN1dtR0VHdjNfOXdDdFhhSm5hadIBwwFBVV95cUxNcm1OdzJpaXhEdW45OUpYb25UeDZfb05LRFZDM2pleEljZ2NZaWJUTmR5eUU3eWc1bDlscHg1VTJwQzJ0YTBqS3M2ZUZweDlhY2hKa0RhWXdJUU9ISkZKN2JjYkl6RGhLYnFSdnBocHZrWURNSHpqWm5URGlGZzlEenJ3M2xTemVYNHU4c3dzLUp5Q0h6djV2YjdTY1ppYlU1WHRscVh3cDZ1MlVMRWhoUkNqSmIxLUFHYW1kajl1VEMzQm8?oc=5",
       "published_at": "2026-12-11T13:30:00+05:30"
-    },
-    {
-      "id": "c00cb5c06fba",
-      "lang": "en",
-      "title": "Sullia: Man found guilty of assaulting KSRTC bus conductor",
-      "source": "Daijiworld",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SQWEwSERPYnlUNUVGd1Zvc25DMXZMb1hnYUtvNnlCdWFFZ0tWRUdtTmx3X1YtXzI5NWN3M01ad1R5WkdoM1pZZXZWZ0ZVUHprX0hreXQwb1NpMUJxWnpPMjd4WG1xZy03RkE?oc=5",
-      "published_at": "2026-12-11T11:21:22+05:30"
     },
     {
       "id": "121af88cc137",
