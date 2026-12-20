@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:17:30+05:30",
+  "generated_at": "2026-12-20T23:13:14+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -8,6 +8,14 @@
     }
   ],
   "items": [
+    {
+      "id": "5a8c3e4364e9",
+      "lang": "en",
+      "title": "Tulu organisations plan to field candidates from Sullia to Byndoor in Assembly polls, seek political plat",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOZW1nMHNSU2hJMjlnQWw4bnlDV0tLaHVmaTBQbi1fUm5ZZTBaWWFfdDZSZ0I1dklxaFloZ3dieGQ3MW9vVnozcE9zS2dZUGJ1ekxzS0RoamVFX2ZNQWstekRjUE9ySzYxNVB2WmlqeHd4RkpSZDZ2Smt3dWw2dEYtQ0JUcmFtVzU3UDNCcDB5S0xzZmNnd3BrY09NRHVELXhTOEVKOWUwNW82RWRrdlQ5b3pVZVFWODlnLVZRSXB6MHZsVkNONTd3OHRjcTdSSy0zdUR5MnZVTU04SEI3M1YtcjBSQ3V2M3hNaEtkZjQ5S1M1OXNEOHM4cHdBdHJaQ0tqclJVVXYwZ1BlMVFJSEdTSEowZEs1bkp2NmpGU0h0Um52amswQUpHYkJneDRWVml3LWZHYndVVjUzY3FWUFHSAcMCQVVfeXFMT1REYVFFY1g2ZV9kRnZYakRIMFdqQmU1MmhIOHl2MHVPR01iMVpGTXZCUDhpcnh5Q0JMSnhBWk9oNkhlZUZyZ0ZiZVliU201LTBrcVhRNzZObURHRXhrQmVpWmd2X2RBVzRIal8xT3RPc2Y5aHVuSE9lT0UwU1B1aE41WUlPYUpPaHFEMC1mSTZISXpjZDI2UGtPckM2UG5fNW41c1ItM3loVUVJWW1YcWFQQlVIc054cW5keVZQMUlXZEpXSzNtV3FpNzJXeFZaYWU1REk5YUNlLTl6ME5TUHpuYWpUVGs0VENmLTc2NTBNbFdiLTJET0dMdWJYQ3FPRVRNbW1md2lKY19QcnhZcDNjWFVJNi1pWjQzaE5VaEt6SUJmTjRBRHdzT2dfRDRqZENvOUt0bmgzT0lNQ3BOdFNCdkU?oc=5",
+      "published_at": "2026-12-20T21:47:00+05:30"
+    },
     {
       "id": "ca4fa0f7f1c0",
       "lang": "en",
@@ -41,20 +49,20 @@
       "published_at": "2026-12-11T20:30:40+05:30"
     },
     {
-      "id": "c00cb5c06fba",
-      "lang": "en",
-      "title": "Sullia: Man found guilty of assaulting KSRTC bus conductor",
-      "source": "Daijiworld",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SQWEwSERPYnlUNUVGd1Zvc25DMXZMb1hnYUtvNnlCdWFFZ0tWRUdtTmx3X1YtXzI5NWN3M01ad1R5WkdoM1pZZXZWZ0ZVUHprX0hreXQwb1NpMUJxWnpPMjd4WG1xZy03RkE?oc=5",
-      "published_at": "2026-12-11T13:30:00+05:30"
-    },
-    {
       "id": "2da5b7440507",
       "lang": "en",
       "title": "Man arrested for filming minor girl bathing in Sullia",
       "source": "The Hindu",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaGdMZEJRWUhBdk5xZ0phT2o5TE9tUDlxT3JOUUN3UVA0bVA4Unhtak02SHBQVmg1T1d5X2t0SUt4NmF4dzBib21OS1dNRnBpWVl2eVVNQVdSQXdTZGRmazFaZ0J5SzlkVU9BNHl0WEM3OHF6a0ZsaHoxZVpRdFlmRWhNT0RMcVFNRG1MRno4SlMxa2R1VzNPaUVFUlNzWDU1Y1Rfd1NUOUZYN1dtR0VHdjNfOXdDdFhhSm5hadIBwwFBVV95cUxNcm1OdzJpaXhEdW45OUpYb25UeDZfb05LRFZDM2pleEljZ2NZaWJUTmR5eUU3eWc1bDlscHg1VTJwQzJ0YTBqS3M2ZUZweDlhY2hKa0RhWXdJUU9ISkZKN2JjYkl6RGhLYnFSdnBocHZrWURNSHpqWm5URGlGZzlEenJ3M2xTemVYNHU4c3dzLUp5Q0h6djV2YjdTY1ppYlU1WHRscVh3cDZ1MlVMRWhoUkNqSmIxLUFHYW1kajl1VEMzQm8?oc=5",
       "published_at": "2026-12-11T13:30:00+05:30"
+    },
+    {
+      "id": "e97e7010369f",
+      "lang": "en",
+      "title": "Sullia: Man found guilty of assaulting KSRTC bus conductor",
+      "source": "Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41R25nYXo2amlKMnNIUDBzUWZGYzVqLXVma0tkSzV2TDhMZEJ3THlpRVc1bV9XcVVaOWxwczZxek16eWdsUHd0Ty05OTNlTG5STUVjdVBSVzRIVkZXTHcwTFZUZE4tM0dtX25ycG9QLUxqNDFtd2NF?oc=5",
+      "published_at": "2026-12-11T11:21:22+05:30"
     }
   ]
 }
