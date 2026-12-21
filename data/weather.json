@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:17:28+05:30",
+  "generated_at": "2026-12-22T03:09:37+05:30",
   "location": {
     "name": "Sullia City",
     "region": "Dakshina Kannada, Karnataka",
@@ -8,53 +8,44 @@
   },
   "source": "Open-Meteo Forecast & Air Quality API",
   "current": {
-    "temp_c": 25.6,
-    "apparent_temp_c": 26.5,
-    "humidity_pct": 63,
-    "wind_kmh": 14.0,
+    "temp_c": 19.7,
+    "apparent_temp_c": 21.0,
+    "humidity_pct": 77,
+    "wind_kmh": 3.9,
     "rain_mm": 0.0,
-    "weather_code": 0,
-    "label": "Clear sky"
+    "weather_code": 1,
+    "label": "Mainly clear"
   },
   "aqi": {
-    "value": 140,
+    "value": 148,
     "scale": "US AQI",
     "category": "Sensitive",
     "pm2_5": 55.3,
-    "pm10": 60.1
+    "pm10": 57.4
   },
   "daily": [
     {
-      "date": "2026-12-21",
-      "temp_min_c": 18.8,
-      "temp_max_c": 33.3,
-      "rain_mm": 0.0,
-      "rain_prob_pct": 0,
-      "weather_code": 2,
-      "label": "Partly cloudy"
-    },
-    {
       "date": "2026-12-22",
-      "temp_min_c": 18.6,
-      "temp_max_c": 33.4,
+      "temp_min_c": 18.4,
+      "temp_max_c": 33.5,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
-      "weather_code": 2,
-      "label": "Partly cloudy"
+      "weather_code": 3,
+      "label": "Overcast"
     },
     {
       "date": "2026-12-23",
       "temp_min_c": 18.9,
-      "temp_max_c": 33.2,
+      "temp_max_c": 33.4,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
-      "weather_code": 45,
-      "label": "Fog"
+      "weather_code": 1,
+      "label": "Mainly clear"
     },
     {
       "date": "2026-12-24",
-      "temp_min_c": 19.2,
-      "temp_max_c": 33.3,
+      "temp_min_c": 18.7,
+      "temp_max_c": 32.6,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
       "weather_code": 3,
@@ -62,12 +53,21 @@
     },
     {
       "date": "2026-12-25",
-      "temp_min_c": 19.9,
-      "temp_max_c": 32.9,
+      "temp_min_c": 19.4,
+      "temp_max_c": 33.0,
       "rain_mm": 0.0,
-      "rain_prob_pct": 4,
-      "weather_code": 0,
-      "label": "Clear sky"
+      "rain_prob_pct": 12,
+      "weather_code": 1,
+      "label": "Mainly clear"
+    },
+    {
+      "date": "2026-12-26",
+      "temp_min_c": 20.8,
+      "temp_max_c": 33.4,
+      "rain_mm": 0.3,
+      "rain_prob_pct": 59,
+      "weather_code": 51,
+      "label": "Light drizzle"
     }
   ]
 }
