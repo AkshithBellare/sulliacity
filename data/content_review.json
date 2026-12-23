@@ -1,6 +1,6 @@
 {
   "note": "Possible updates to review by hand. Published text is never changed automatically.",
-  "checked_at": "2026-12-23T12:44:51+05:30",
+  "checked_at": "2026-12-23T19:17:49+05:30",
   "needs_review": [
     {
       "article": "en:Arebhashe dialect",
@@ -34,7 +34,7 @@
     },
     {
       "article": "en:KVG Medical College and Hospital",
-      "compare": "https://en.wikipedia.org/w/index.php?diff=1392956083&oldid=1369450450",
+      "compare": "https://en.wikipedia.org/w/index.php?diff=1392982686&oldid=1369450450",
       "used_by": [
         "map_places:kvg-hospital"
       ]
@@ -155,7 +155,7 @@
     },
     "en:KVG Medical College and Hospital": {
       "reviewed": 1369450450,
-      "latest": 1392956083,
+      "latest": 1392982686,
       "used_by": [
         "map_places:kvg-hospital"
       ]
