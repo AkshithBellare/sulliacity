@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:17:35+05:30",
+  "generated_at": "2026-12-23T12:44:35+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -9,11 +9,19 @@
   ],
   "items": [
     {
-      "id": "0d4f7997064e",
+      "id": "12c9eeeb3368",
+      "lang": "en",
+      "title": "Man posing as doctor allegedly targets paralysis patients in Sullia, demands Rs 28,000 for medicines!",
+      "source": "Udayavani",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTnJiazdReDVWTm1ySGFwQkNtYWZKdnNRZlJKak1idmxFb0NCcW40OUUwTmlHVmJoczFZeVdCU2xrYm93OXBEaDJhTGdRdnZCQ3ZiWE92emEwbTNNRlFsdVZPN2cyVk5CU1loS2RrUmVkTlIwZlpRaTdOemp6RzJLUXRQclVwQkM2c3RwNkliUk5PcjRGZnUySUYzMDNiQmNJSnQ5M2VQSlVjTm5VbU1vX3dlRTRBTnNyZkpJSTEySlphcVdEV3Z3Ykp3TlVFbFZoWlhxYVI5N21faklJWHc?oc=5",
+      "published_at": "2026-12-23T09:28:20+05:30"
+    },
+    {
+      "id": "7cbd3abef05a",
       "lang": "en",
       "title": "Magnitude 4 earthquake hits DK; tremors felt in Sullia, Puttur, Beltangady, Kadaba",
       "source": "Daijiworld",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FbVZ5X2FWVzNTc3QtUGtfZzdHR2x5Q2U3a0lMUng2SjdrR1c5R0lzRFdob2Rwazl3ZzlEZ3lrV2Q0d0xqdVRnaHB2N0FxNkV5OVloUmFoUEtvc0g5cFdtckRfS2g2aTgzeFVMaG9Dd1hvMXhHMVNj?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxX0c5UFYxMW5NeWY1UjlzajFsRVRTb0g1eTJwcEIzUVdUbmctRVFzTnU2UGRyQ3JoOHl3WXZnVjhwTi1ZVnl2TXFUQWc0YmRKVkR1QzZNV1dVR3BSUXI0QS00VzI?oc=5",
       "published_at": "2026-12-22T08:42:13+05:30"
     },
     {
