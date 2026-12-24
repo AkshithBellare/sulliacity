@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:05:13+05:30",
+  "generated_at": "2026-12-24T07:17:33+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -41,20 +41,20 @@
       "published_at": "2026-12-17T11:49:31+05:30"
     },
     {
+      "id": "c00cb5c06fba",
+      "lang": "en",
+      "title": "Sullia: Man found guilty of assaulting KSRTC bus conductor",
+      "source": "Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SQWEwSERPYnlUNUVGd1Zvc25DMXZMb1hnYUtvNnlCdWFFZ0tWRUdtTmx3X1YtXzI5NWN3M01ad1R5WkdoM1pZZXZWZ0ZVUHprX0hreXQwb1NpMUJxWnpPMjd4WG1xZy03RkE?oc=5",
+      "published_at": "2026-12-11T13:30:00+05:30"
+    },
+    {
       "id": "fbe5e7430e73",
       "lang": "en",
       "title": "Sullia: Man arrested for secretly filming woman, minor daughter; remanded to judicial custody",
       "source": "Daijiworld",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwenR0WVktZnFNRmlfd2ZwSVNNajBxVzY0QVVwZnVlbXBMRXV5dXpWazBjQ050RDBhcmFqVXpmd2QxVzZFak9pT0MydUZvWVlpTVlvUDJqUE4yT1JteWxubjdtdkRzMDNWWFYydTB5ZHFNMk1PSU8w?oc=5",
-      "published_at": "2026-12-11T20:30:40+05:30"
-    },
-    {
-      "id": "e97e7010369f",
-      "lang": "en",
-      "title": "Sullia: Man found guilty of assaulting KSRTC bus conductor",
-      "source": "Daijiworld",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41R25nYXo2amlKMnNIUDBzUWZGYzVqLXVma0tkSzV2TDhMZEJ3THlpRVc1bV9XcVVaOWxwczZxek16eWdsUHd0Ty05OTNlTG5STUVjdVBSVzRIVkZXTHcwTFZUZE4tM0dtX25ycG9QLUxqNDFtd2NF?oc=5",
-      "published_at": "2026-12-11T11:21:22+05:30"
+      "published_at": "2026-12-11T13:30:00+05:30"
     }
   ]
 }
