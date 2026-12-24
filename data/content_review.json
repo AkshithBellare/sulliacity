@@ -1,6 +1,6 @@
 {
   "note": "Possible updates to review by hand. Published text is never changed automatically.",
-  "checked_at": "2026-12-24T07:17:48+05:30",
+  "checked_at": "2026-12-24T12:56:41+05:30",
   "needs_review": [
     {
       "article": "en:Arebhashe dialect",
@@ -11,7 +11,7 @@
     },
     {
       "article": "en:Chandragiri River",
-      "compare": "https://en.wikipedia.org/w/index.php?diff=1391129363&oldid=1386191571",
+      "compare": "https://en.wikipedia.org/w/index.php?diff=1393084001&oldid=1386191571",
       "used_by": [
         "facts:river-water"
       ]
@@ -111,7 +111,7 @@
     },
     "en:Chandragiri River": {
       "reviewed": 1386191571,
-      "latest": 1391129363,
+      "latest": 1393084001,
       "used_by": [
         "facts:river-water"
       ]
