@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92981@events.sulliacity.vercel.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:ಸುಳ್ಯದ ಭಾರತ್ ಸಿನೇಮಾಸ್ ನಲ
+ ್ಲಿ ಡಿ.21 ರಂದು ಸಂಜೆ 4.15ಕ್ಕೆ ಪಬ್
+ ಬಾರ್ ಚಲನಚಿತ್ರ ಪ್ರದರ್ಶನ
+DESCRIPTION:https://amarasuddi.com/2026/12/20/oabbar/\nhttps://akshithbella
+ re.github.io/sulliacity/?event=amarasuddi-92981#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92981#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

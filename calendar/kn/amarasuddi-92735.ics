@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92735@events.sulliacity.vercel.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270115
+SUMMARY:ಡಿ.17 ರಿಂದ ಜ.14 : ಹರಿಹರ ಪಳ್ಳತ್
+ ತಡ್ಕದ ಶ್ರೀ ಹರಿಹರೇಶ್ವರ ದೇವಸ
+ ್ಥಾನದಲ್ಲಿ ‘ಧನು ಪೂಜೆ’
+DESCRIPTION:https://amarasuddi.com/2026/12/16/dhanu-pooja-at-sri-hariharesh
+ wara-temple-harihara-pallathadka-from-dec-17-to-jan-14/\nhttps://akshithbe
+ llare.github.io/sulliacity/?event=amarasuddi-92735#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92735#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

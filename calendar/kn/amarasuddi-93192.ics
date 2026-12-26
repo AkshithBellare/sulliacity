@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-93192@events.sulliacity.vercel.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:ಡಿ 27 : ಬೆಳ್ಳಾರೆಯ ನೆಟ್ಟಾರಿನ
+ ಲ್ಲಿ ಉಚಿತ ಆರೋಗ್ಯ\, ಉಚಿತ ನೇತ್
+ ರ ತಪಾಸಣಾ ಶಿಬಿರ ಮತ್ತು ಮಾದಕ ಮು
+ ಕ್ತ ಸಮಾಜದ ಸಮಾಗಮ
+DESCRIPTION:https://amarasuddi.com/2026/12/25/free-health-check-up-camp-at-
+ nettar-bellare-on-december-27th/\nhttps://akshithbellare.github.io/sulliac
+ ity/?event=amarasuddi-93192#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-93192#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

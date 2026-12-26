@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-92991@events.sulliacity.vercel.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:ಡಿ.23 : ಬೆಳ್ಳಾರೆಯಲ್ಲಿ ರೈತ ದ
+ ಿನಾಚರಣೆ \; ಕೃಷಿ ವಿಜ್ಞಾನಿಗಳೊಂ
+ ದಿಗೆ ಸಂವಾದ ಹಾಗೂ ಸಾಧಕರಿಗೆ ಸನ
+ ್ಮಾನ ಕಾರ್ಯಕ್ರಮ
+LOCATION:ಬೆಳ್ಳಾರೆ
+DESCRIPTION:https://amarasuddi.com/2026/12/21/farmers-day-celebrated-in-bel
+ lare-on-december-23rd/\nhttps://akshithbellare.github.io/sulliacity/?event
+ =amarasuddi-92991#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-92991#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
