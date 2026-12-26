@@ -1,6 +1,6 @@
 {
   "note": "Possible updates to review by hand. Published text is never changed automatically.",
-  "checked_at": "2026-12-26T12:46:17+05:30",
+  "checked_at": "2026-12-26T19:17:49+05:30",
   "needs_review": [
     {
       "article": "en:Arebhashe dialect",
@@ -54,6 +54,15 @@
       "compare": "https://kn.wikipedia.org/w/index.php?diff=1442678&oldid=1439443",
       "used_by": [
         "people:t-g-mudoor"
+      ]
+    },
+    {
+      "article": "kn:ಲಕ್ಷ್ಮೀನಾರಾಯಣ ಕಜೆಗದ್ದೆ",
+      "compare": "https://kn.wikipedia.org/w/index.php?diff=1453434&oldid=1375026",
+      "used_by": [
+        "facts:arebhashe-academy",
+        "map_places:kvg-polytechnic",
+        "people:lakshminarayana-kajegadde"
       ]
     },
     {
@@ -452,7 +461,7 @@
     },
     "kn:ಲಕ್ಷ್ಮೀನಾರಾಯಣ ಕಜೆಗದ್ದೆ": {
       "reviewed": 1375026,
-      "latest": 1375026,
+      "latest": 1453434,
       "used_by": [
         "facts:arebhashe-academy",
         "map_places:kvg-polytechnic",

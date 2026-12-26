@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:46:01+05:30",
+  "generated_at": "2026-12-26T19:17:32+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -8,6 +8,22 @@
     }
   ],
   "items": [
+    {
+      "id": "ac82819754c6",
+      "lang": "en",
+      "title": "Vice-President C P Radhakrishnan to visit Sullia on December 26; tight security in place",
+      "source": "Mangalore Today",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODM2cmRtYTFDLXA1RXJBSV9ha0VELUpXTjZIV1gzZThJeGhTZmgyVVJmSVllZ2xmVC1JT1N3UlV5MmZCVUVrYWlUc1BndElReFpWem13YWFPcm5sYXdFVVJVQTF6ZWlLdnpaSjlKYlhBVlhIUE8yaC0xNk9pNG8tWm9lU0lueUhOMmhsUjVJY0tRM09tb1VMT1ZfODE0MFVRMldneFlFa2l3SjBRRWJWTjczamE1Yk5nU3dmS29Uakx2NV90cFlJ?oc=5",
+      "published_at": "2026-12-26T16:54:34+05:30"
+    },
+    {
+      "id": "d24acbe53c9f",
+      "lang": "en",
+      "title": "Vice-President C P Radhakrishnan arrives in Mangaluru, proceeds to Sullia for college event",
+      "source": "Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91VFV5dmQ4NlV1ZTZielRDMGpENUhPZTlGblVYSlBKam5FM3dfb1BUaHQwN3NMYjdMZjIzYmVHSHFaSF9aX2V6N3pGWjVFeGc4djgyNUJXSDFpUGwtanhKMUI0NV9wN1hmOUdYX3pYbU9xTUVmMlBn?oc=5",
+      "published_at": "2026-12-26T16:23:35+05:30"
+    },
     {
       "id": "de18d2132f41",
       "lang": "en",
