@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:17:32+05:30",
+  "generated_at": "2026-12-27T12:43:27+05:30",
   "location": {
     "name": "Sullia City",
     "region": "Dakshina Kannada, Karnataka",
@@ -8,20 +8,20 @@
   },
   "source": "Open-Meteo Forecast & Air Quality API",
   "current": {
-    "temp_c": 24.1,
-    "apparent_temp_c": 28.5,
-    "humidity_pct": 94,
-    "wind_kmh": 7.1,
+    "temp_c": 31.8,
+    "apparent_temp_c": 35.1,
+    "humidity_pct": 52,
+    "wind_kmh": 5.3,
     "rain_mm": 0.0,
     "weather_code": 3,
     "label": "Overcast"
   },
   "aqi": {
-    "value": 137,
+    "value": 128,
     "scale": "US AQI",
     "category": "Sensitive",
-    "pm2_5": 38.5,
-    "pm10": 39.5
+    "pm2_5": 36.7,
+    "pm10": 40.4
   },
   "daily": [
     {
@@ -29,7 +29,7 @@
       "temp_min_c": 23.7,
       "temp_max_c": 33.3,
       "rain_mm": 1.4,
-      "rain_prob_pct": 34,
+      "rain_prob_pct": 90,
       "weather_code": 51,
       "label": "Light drizzle"
     },
@@ -38,7 +38,7 @@
       "temp_min_c": 21.1,
       "temp_max_c": 34.6,
       "rain_mm": 0.0,
-      "rain_prob_pct": 2,
+      "rain_prob_pct": 4,
       "weather_code": 1,
       "label": "Mainly clear"
     },
@@ -47,7 +47,7 @@
       "temp_min_c": 20.9,
       "temp_max_c": 34.3,
       "rain_mm": 0.0,
-      "rain_prob_pct": 14,
+      "rain_prob_pct": 10,
       "weather_code": 45,
       "label": "Fog"
     },
@@ -56,7 +56,7 @@
       "temp_min_c": 22.2,
       "temp_max_c": 35.7,
       "rain_mm": 0.0,
-      "rain_prob_pct": 19,
+      "rain_prob_pct": 10,
       "weather_code": 0,
       "label": "Clear sky"
     },
@@ -65,7 +65,7 @@
       "temp_min_c": 21.7,
       "temp_max_c": 35.6,
       "rain_mm": 0.0,
-      "rain_prob_pct": 8,
+      "rain_prob_pct": 7,
       "weather_code": 2,
       "label": "Partly cloudy"
     }
