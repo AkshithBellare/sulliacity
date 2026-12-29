@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:49:54+05:30",
+  "generated_at": "2026-12-29T19:17:27+05:30",
   "location": {
     "name": "Sullia City",
     "region": "Dakshina Kannada, Karnataka",
@@ -8,53 +8,53 @@
   },
   "source": "Open-Meteo Forecast & Air Quality API",
   "current": {
-    "temp_c": 34.5,
-    "apparent_temp_c": 37.0,
-    "humidity_pct": 31,
-    "wind_kmh": 2.9,
+    "temp_c": 27.2,
+    "apparent_temp_c": 31.9,
+    "humidity_pct": 77,
+    "wind_kmh": 4.9,
     "rain_mm": 0.0,
-    "weather_code": 1,
-    "label": "Mainly clear"
+    "weather_code": 0,
+    "label": "Clear sky"
   },
   "aqi": {
-    "value": 105,
+    "value": 123,
     "scale": "US AQI",
     "category": "Sensitive",
-    "pm2_5": 20.4,
-    "pm10": 22.2
+    "pm2_5": 35.6,
+    "pm10": 38.5
   },
   "daily": [
     {
       "date": "2026-12-29",
       "temp_min_c": 22.0,
-      "temp_max_c": 35.2,
+      "temp_max_c": 34.6,
       "rain_mm": 0.0,
-      "rain_prob_pct": 9,
+      "rain_prob_pct": 0,
       "weather_code": 3,
       "label": "Overcast"
     },
     {
       "date": "2026-12-30",
-      "temp_min_c": 22.4,
-      "temp_max_c": 35.7,
-      "rain_mm": 0.3,
-      "rain_prob_pct": 12,
-      "weather_code": 51,
-      "label": "Light drizzle"
+      "temp_min_c": 22.5,
+      "temp_max_c": 35.6,
+      "rain_mm": 0.0,
+      "rain_prob_pct": 30,
+      "weather_code": 3,
+      "label": "Overcast"
     },
     {
       "date": "2026-12-31",
-      "temp_min_c": 22.4,
-      "temp_max_c": 35.3,
+      "temp_min_c": 22.0,
+      "temp_max_c": 35.2,
       "rain_mm": 0.0,
-      "rain_prob_pct": 17,
-      "weather_code": 45,
-      "label": "Fog"
+      "rain_prob_pct": 6,
+      "weather_code": 3,
+      "label": "Overcast"
     },
     {
       "date": "2027-01-01",
-      "temp_min_c": 21.6,
-      "temp_max_c": 36.6,
+      "temp_min_c": 22.0,
+      "temp_max_c": 36.3,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
       "weather_code": 3,
@@ -62,7 +62,7 @@
     },
     {
       "date": "2027-01-02",
-      "temp_min_c": 19.6,
+      "temp_min_c": 19.3,
       "temp_max_c": 36.1,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
