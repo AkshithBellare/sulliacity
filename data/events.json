@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "events": [
     {
       "id": "champa-shashti-2026",
@@ -33,7 +33,7 @@
       "source_url": "https://amarasuddi.com/2026/12/16/dhanu-pooja-at-sri-harihareshwara-temple-harihara-pallathadka-from-dec-17-to-jan-14/",
       "sourceUrl": "https://amarasuddi.com/2026/12/16/dhanu-pooja-at-sri-harihareshwara-temple-harihara-pallathadka-from-dec-17-to-jan-14/",
       "source": "Amara Suddi",
-      "fetchedAt": "2026-12-30",
+      "fetchedAt": "2026-12-31",
       "verified": true,
       "auto": true
     },
@@ -53,44 +53,6 @@
       "sourceUrl": "https://amarasuddi.com/2026/12/07/sullia-habba-5/",
       "source": "Amara Suddi",
       "fetchedAt": "2026-12-25",
-      "verified": true,
-      "auto": true
-    },
-    {
-      "id": "amarasuddi-92668",
-      "title": "ಡಿ.23ರಂದು ಬೆಳ್ಳಾರೆಯಲ್ಲಿ ರೈತ ದಿನಾಚರಣೆ – ಆಮಂತ್ರಣ ಪತ್ರ ಬಿಡುಗಡೆ",
-      "title_local": "ಡಿ.23ರಂದು ಬೆಳ್ಳಾರೆಯಲ್ಲಿ ರೈತ ದಿನಾಚರಣೆ – ಆಮಂತ್ರಣ ಪತ್ರ ಬಿಡುಗಡೆ",
-      "title_lang": "kn",
-      "date": "2026-12-23",
-      "end_date": "",
-      "start_time": "",
-      "venue": "Bellare",
-      "venue_local": "ಬೆಳ್ಳಾರೆ",
-      "category": "community",
-      "url": "https://amarasuddi.com/2026/12/15/farmers-day/",
-      "source_url": "https://amarasuddi.com/2026/12/15/farmers-day/",
-      "sourceUrl": "https://amarasuddi.com/2026/12/15/farmers-day/",
-      "source": "Amara Suddi",
-      "fetchedAt": "2026-12-23",
-      "verified": true,
-      "auto": true
-    },
-    {
-      "id": "amarasuddi-92991",
-      "title": "ಡಿ.23 : ಬೆಳ್ಳಾರೆಯಲ್ಲಿ ರೈತ ದಿನಾಚರಣೆ ; ಕೃಷಿ ವಿಜ್ಞಾನಿಗಳೊಂದಿಗೆ ಸಂವಾದ ಹಾಗೂ ಸಾಧಕರಿಗೆ ಸನ್ಮಾನ ಕಾರ್ಯಕ್ರಮ",
-      "title_local": "ಡಿ.23 : ಬೆಳ್ಳಾರೆಯಲ್ಲಿ ರೈತ ದಿನಾಚರಣೆ ; ಕೃಷಿ ವಿಜ್ಞಾನಿಗಳೊಂದಿಗೆ ಸಂವಾದ ಹಾಗೂ ಸಾಧಕರಿಗೆ ಸನ್ಮಾನ ಕಾರ್ಯಕ್ರಮ",
-      "title_lang": "kn",
-      "date": "2026-12-23",
-      "end_date": "",
-      "start_time": "",
-      "venue": "Bellare",
-      "venue_local": "ಬೆಳ್ಳಾರೆ",
-      "category": "community",
-      "url": "https://amarasuddi.com/2026/12/21/farmers-day-celebrated-in-bellare-on-december-23rd/",
-      "source_url": "https://amarasuddi.com/2026/12/21/farmers-day-celebrated-in-bellare-on-december-23rd/",
-      "sourceUrl": "https://amarasuddi.com/2026/12/21/farmers-day-celebrated-in-bellare-on-december-23rd/",
-      "source": "Amara Suddi",
-      "fetchedAt": "2026-12-23",
       "verified": true,
       "auto": true
     },
@@ -166,7 +128,7 @@
       "source_url": "https://amarasuddi.com/2026/12/25/the-first-arebhashe-movie-moogajjana-koli-will-be-screened-in-sullia-from-january-1st/",
       "sourceUrl": "https://amarasuddi.com/2026/12/25/the-first-arebhashe-movie-moogajjana-koli-will-be-screened-in-sullia-from-january-1st/",
       "source": "Amara Suddi",
-      "fetchedAt": "2026-12-30",
+      "fetchedAt": "2026-12-31",
       "verified": true,
       "auto": true
     }

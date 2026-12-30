@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:17:33+05:30",
+  "generated_at": "2026-12-31T01:43:01+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -9,6 +9,14 @@
   ],
   "items": [
     {
+      "id": "097f4f6f9c44",
+      "lang": "en",
+      "title": "Sullia: Two injured as car rams roadside embankment, overturns near Peladka",
+      "source": "Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IYVBRM25WakpZRlcxLXVDLTZjMEhwRmROaG5TZUp0S0hTN0NCYVhZS21UMTlOeHRWYUhtLTR6Wi1VZTV3YUpRZE1pc1dCbkZFX2Qxd2JkbEhITXM3VTZvZXFWQ25BY3BoT1E?oc=5",
+      "published_at": "2026-12-30T22:02:16+05:30"
+    },
+    {
       "id": "ac82819754c6",
       "lang": "en",
       "title": "Vice-President C P Radhakrishnan to visit Sullia on December 26; tight security in place",
@@ -17,11 +25,11 @@
       "published_at": "2026-12-26T16:54:34+05:30"
     },
     {
-      "id": "d24acbe53c9f",
+      "id": "fae27223f991",
       "lang": "en",
       "title": "Vice-President C P Radhakrishnan arrives in Mangaluru, proceeds to Sullia for college event",
       "source": "Daijiworld",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91VFV5dmQ4NlV1ZTZielRDMGpENUhPZTlGblVYSlBKam5FM3dfb1BUaHQwN3NMYjdMZjIzYmVHSHFaSF9aX2V6N3pGWjVFeGc4djgyNUJXSDFpUGwtanhKMUI0NV9wN1hmOUdYX3pYbU9xTUVmMlBn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HYTR0VS1vZ2NqWHVKR3l3N04xa3pQT1A1UWpuellVd2J4UHc1TEhfYXJ3SkV1QUJReW4yQS0yY25sbTZjOWtGa25BMldocTBRSmJQUVZBT2N6MXFFMjJEQk1OdW5mTmx5QWc?oc=5",
       "published_at": "2026-12-26T16:23:35+05:30"
     },
     {
@@ -73,11 +81,11 @@
       "published_at": "2026-12-11T13:30:00+05:30"
     },
     {
-      "id": "fbe5e7430e73",
+      "id": "5d9f2da69635",
       "lang": "en",
       "title": "Sullia: Man arrested for secretly filming woman, minor daughter; remanded to judicial custody",
       "source": "Daijiworld",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwenR0WVktZnFNRmlfd2ZwSVNNajBxVzY0QVVwZnVlbXBMRXV5dXpWazBjQ050RDBhcmFqVXpmd2QxVzZFak9pT0MydUZvWVlpTVlvUDJqUE4yT1JteWxubjdtdkRzMDNWWFYydTB5ZHFNMk1PSU8w?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jRGVSMEljcDVoQlYtbjRTREpscTNIQVhHNGxVQW1TU1ctN0FCb2tUYk1pb2RfMWtGWGxIM2pKcUFYNGVMVDU5eHk0TmVKbjM5d0ZWRXkyVlNYVzNwUzlxcjBETmZYSDNmTFE?oc=5",
       "published_at": "2026-12-11T13:30:00+05:30"
     }
   ]
