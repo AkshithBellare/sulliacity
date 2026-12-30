@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:24:19+05:30",
+  "generated_at": "2026-12-30T19:17:30+05:30",
   "location": {
     "name": "Sullia City",
     "region": "Dakshina Kannada, Karnataka",
@@ -8,53 +8,53 @@
   },
   "source": "Open-Meteo Forecast & Air Quality API",
   "current": {
-    "temp_c": 34.0,
-    "apparent_temp_c": 38.5,
-    "humidity_pct": 46,
-    "wind_kmh": 4.7,
+    "temp_c": 27.7,
+    "apparent_temp_c": 32.2,
+    "humidity_pct": 78,
+    "wind_kmh": 9.3,
     "rain_mm": 0.0,
     "weather_code": 0,
     "label": "Clear sky"
   },
   "aqi": {
-    "value": 108,
+    "value": 98,
     "scale": "US AQI",
-    "category": "Sensitive",
-    "pm2_5": 8.2,
-    "pm10": 8.7
+    "category": "Moderate",
+    "pm2_5": 27.4,
+    "pm10": 30.3
   },
   "daily": [
     {
       "date": "2026-12-30",
       "temp_min_c": 22.6,
-      "temp_max_c": 35.8,
+      "temp_max_c": 35.6,
       "rain_mm": 0.1,
-      "rain_prob_pct": 10,
+      "rain_prob_pct": 20,
       "weather_code": 51,
       "label": "Light drizzle"
     },
     {
       "date": "2026-12-31",
-      "temp_min_c": 22.5,
-      "temp_max_c": 35.9,
+      "temp_min_c": 22.0,
+      "temp_max_c": 36.1,
       "rain_mm": 0.0,
-      "rain_prob_pct": 2,
-      "weather_code": 2,
-      "label": "Partly cloudy"
+      "rain_prob_pct": 1,
+      "weather_code": 3,
+      "label": "Overcast"
     },
     {
       "date": "2027-01-01",
       "temp_min_c": 22.5,
-      "temp_max_c": 35.9,
+      "temp_max_c": 35.7,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
-      "weather_code": 2,
-      "label": "Partly cloudy"
+      "weather_code": 3,
+      "label": "Overcast"
     },
     {
       "date": "2027-01-02",
       "temp_min_c": 20.1,
-      "temp_max_c": 35.2,
+      "temp_max_c": 35.1,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
       "weather_code": 0,
@@ -62,12 +62,12 @@
     },
     {
       "date": "2027-01-03",
-      "temp_min_c": 17.9,
+      "temp_min_c": 18.4,
       "temp_max_c": 34.7,
       "rain_mm": 0.0,
       "rain_prob_pct": 0,
-      "weather_code": 0,
-      "label": "Clear sky"
+      "weather_code": 2,
+      "label": "Partly cloudy"
     }
   ]
 }
