@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "events": [
     {
       "id": "champa-shashti-2026",
@@ -33,7 +33,7 @@
       "source_url": "https://amarasuddi.com/2026/12/16/dhanu-pooja-at-sri-harihareshwara-temple-harihara-pallathadka-from-dec-17-to-jan-14/",
       "sourceUrl": "https://amarasuddi.com/2026/12/16/dhanu-pooja-at-sri-harihareshwara-temple-harihara-pallathadka-from-dec-17-to-jan-14/",
       "source": "Amara Suddi",
-      "fetchedAt": "2026-12-31",
+      "fetchedAt": "2027-01-01",
       "verified": true,
       "auto": true
     },
@@ -53,25 +53,6 @@
       "sourceUrl": "https://amarasuddi.com/2026/12/07/sullia-habba-5/",
       "source": "Amara Suddi",
       "fetchedAt": "2026-12-25",
-      "verified": true,
-      "auto": true
-    },
-    {
-      "id": "amarasuddi-92851",
-      "title": "ಡಿ. 24ರಂದು ಅರಂತೋಡಿನಲ್ಲಿ ಜೆಸಿಐ ಸುಳ್ಯ ಸಿಟಿ ಪದಗ್ರಹಣ ಸಮಾರಂಭ | 2027ನೇ ಸಾಲಿನ ಅಧ್ಯಕ್ಷರಾಗಿ ರಂಜಿತ್ ಅಡ್ತಲೆ",
-      "title_local": "ಡಿ. 24ರಂದು ಅರಂತೋಡಿನಲ್ಲಿ ಜೆಸಿಐ ಸುಳ್ಯ ಸಿಟಿ ಪದಗ್ರಹಣ ಸಮಾರಂಭ | 2027ನೇ ಸಾಲಿನ ಅಧ್ಯಕ್ಷರಾಗಿ ರಂಜಿತ್ ಅಡ್ತಲೆ",
-      "title_lang": "kn",
-      "date": "2026-12-24",
-      "end_date": "",
-      "start_time": "",
-      "venue": "Aranthodu",
-      "venue_local": "ಅರಂತೋಡು",
-      "category": "community",
-      "url": "https://amarasuddi.com/2026/12/18/jci-sulya-city-inauguration-ceremony-at-aranthod-on-december-24/",
-      "source_url": "https://amarasuddi.com/2026/12/18/jci-sulya-city-inauguration-ceremony-at-aranthod-on-december-24/",
-      "sourceUrl": "https://amarasuddi.com/2026/12/18/jci-sulya-city-inauguration-ceremony-at-aranthod-on-december-24/",
-      "source": "Amara Suddi",
-      "fetchedAt": "2026-12-24",
       "verified": true,
       "auto": true
     },
@@ -128,7 +109,7 @@
       "source_url": "https://amarasuddi.com/2026/12/25/the-first-arebhashe-movie-moogajjana-koli-will-be-screened-in-sullia-from-january-1st/",
       "sourceUrl": "https://amarasuddi.com/2026/12/25/the-first-arebhashe-movie-moogajjana-koli-will-be-screened-in-sullia-from-january-1st/",
       "source": "Amara Suddi",
-      "fetchedAt": "2026-12-31",
+      "fetchedAt": "2027-01-01",
       "verified": true,
       "auto": true
     },
@@ -147,7 +128,7 @@
       "source_url": "https://amarasuddi.com/2026/12/31/national-level-sullia-half-marathon-on-january-24th/",
       "sourceUrl": "https://amarasuddi.com/2026/12/31/national-level-sullia-half-marathon-on-january-24th/",
       "source": "Amara Suddi",
-      "fetchedAt": "2026-12-31",
+      "fetchedAt": "2027-01-01",
       "verified": true,
       "auto": true
     }

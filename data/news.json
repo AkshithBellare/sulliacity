@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:27:19+05:30",
+  "generated_at": "2027-01-01T02:00:35+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -9,6 +9,14 @@
   ],
   "items": [
     {
+      "id": "d5460eabe5b9",
+      "lang": "en",
+      "title": "Karnataka: Sullia firefighters dig well at station to end years of drinking water shortage at staff quart",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOc01sekprTTBzcng0dGFIX09UVHo4Zmg0d2R6R2VFOFU0dUw5M2RueDRoNnMxN2IwN3NlODk1QW9LbFphcGNRMk5RUDVFazRQYXk2RG9MNlV6VGY3b2hvMFI0Nk9GRGkzdGkzUWk3U3JfYnBjTDJNd204NGJjSXlMY3R5WDA2eW1CZnlGVzY5ODFyeVVWVjI4MldlUnhST3doTF83MWxTc2VrWDBCS1hGMl9GYlZ4ekVHQnBOTHhfVGNDWWc4QUp1UWMtYmhKQUxQNGRWNkk4NUNja08tT0dMelRDN1I3emF4WVVrdEs1dThxYzl6ZXh4RXJlcTRBVm9QM0U4dGY2SmVYYlVUc3RZVzdmemt6aUFVVTdGVmJfUC1sUTI5Z3UtbDB1Tk9WUlVqWk5VNHcyOGVreVZVRTZ0cWtLUVJDekXSAcwCQVVfeXFMTXFKcUVoZGlNY0tubkpSN0l5UTFjTEc2Qkx2NGVoRnhuSHZiUE43bFEtMmFFLWZjSlBXMHlNTXlUMmUyc3R6blI3clpXaVNTTjJGeWxkTHVtZHFPUE1VOVlFVnJXdkd0MU5GX0R4Zmk3ZXZ0clZzaldBMFNOb0JsWXRJNWdhQXRLTjNvMDYzTDhwbnl4eEkxSThrUGxmeTgwLWpuZno0YkhRNndLaWR1c3hUNXIwVVQ2QTc1NEVadlNtZnBwWTk2ZXNaS01hU2JOam9BTzdXNXQ1MGtvbEk1X2VzNkJCdHdwMVRoWlU4WE9nU2VqN29sMEFJVlRtc0JxdE0zVWJHb3A3QmFCdENZcGptMXlLYmNIdHN0SEluaU5JZU5IRzdCMWtSY3BxSHliZU9rQjY2eXczSlZLQzJlV0VQU3FXa0VOMGVISlM?oc=5",
+      "published_at": "2026-12-31T21:50:00+05:30"
+    },
+    {
       "id": "097f4f6f9c44",
       "lang": "en",
       "title": "Sullia: Two injured as car rams roadside embankment, overturns near Peladka",
@@ -17,28 +25,12 @@
       "published_at": "2026-12-30T22:02:16+05:30"
     },
     {
-      "id": "ac82819754c6",
+      "id": "a0700e507cdb",
       "lang": "en",
-      "title": "Vice-President C P Radhakrishnan to visit Sullia on December 26; tight security in place",
+      "title": "Sullia: Vice-President Urges Students to Shun Drugs at NMC Golden Jubilee Celebrations",
       "source": "Mangalore Today",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODM2cmRtYTFDLXA1RXJBSV9ha0VELUpXTjZIV1gzZThJeGhTZmgyVVJmSVllZ2xmVC1JT1N3UlV5MmZCVUVrYWlUc1BndElReFpWem13YWFPcm5sYXdFVVJVQTF6ZWlLdnpaSjlKYlhBVlhIUE8yaC0xNk9pNG8tWm9lU0lueUhOMmhsUjVJY0tRM09tb1VMT1ZfODE0MFVRMldneFlFa2l3SjBRRWJWTjczamE1Yk5nU3dmS29Uakx2NV90cFlJ?oc=5",
-      "published_at": "2026-12-26T16:54:34+05:30"
-    },
-    {
-      "id": "fae27223f991",
-      "lang": "en",
-      "title": "Vice-President C P Radhakrishnan arrives in Mangaluru, proceeds to Sullia for college event",
-      "source": "Daijiworld",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HYTR0VS1vZ2NqWHVKR3l3N04xa3pQT1A1UWpuellVd2J4UHc1TEhfYXJ3SkV1QUJReW4yQS0yY25sbTZjOWtGa25BMldocTBRSmJQUVZBT2N6MXFFMjJEQk1OdW5mTmx5QWc?oc=5",
-      "published_at": "2026-12-26T16:23:35+05:30"
-    },
-    {
-      "id": "de18d2132f41",
-      "lang": "en",
-      "title": "Vice President C.P. Radhakrishnan to visit Sullia on December 26 for college's golden jubilee",
-      "source": "Vartha Bharati",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPenZ0OGNwbTYtNFlrU0hxbXFQWGVRemNvazY2anI1RlBOYzFwR0RZdm0tY09FSUJMRm9tbVhMOVp6YjdpVXYwcWdsSnI3VVpMUENqZkJqRkxLTTVSNHh4UjljeEFDZXRHeVdIV1RDZTlObGVTNU1SanhjQ2VVcERJT3F6X3RmSXVkcko5d1BKem1ETzZpODRWMVRLMWdkbkdaX2lSQkhvLVlwa0xtVTdYNkxYYzNlWkpZT0hPSmJmekxoTHVYcXhyc0lqbmpwU3lFZWZqeWtVTdIB3AFBVV95cUxNSmo3YjYySU5qUE1ZcnFJY3FvSXEzSlNPN296RTFlRk1sS09QenFjWFdxbEZYVEo5Mzl3N1UxTFlvWnViVXpaTkdPUWZhSGF1U29mSzFfTW1CQm9fWHg0a05XM1p5ZkRVckdHZVhVVkhnV2U4eDdXWXY2RzJFaFp6NGk3aDhVbmJGQlVOUGpNYl91RlRYSU9JaHpuTnhmM1FPTTEySTVzSEZZdWp5d0Rfc0QzcVB1Y0NFWU9TMVFvQzlkc0EzdlIxaDJHbkFDbFlXR2ZYejQ0S3ZhN2V2?oc=5",
-      "published_at": "2026-12-26T00:03:45+05:30"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQURlMXptbEVpMFVaVmd2dVozU0VUV1dmRHh2WHVQaWRvLXliT1JRYkRDM3hwcS1uYTQ1M3lxWEpyNnRjUUc4aUVJaTY3dDQyS1JMdDd5X2JLZWZnYjBnMEg0d3ZVNTlRT1BtQ1A2X25neVp6aG9UWU5jZ3lwbDBHaTBDUGJSM2NoVGYyUjV4Yjc0QnJMd3hDZG9oNGhpc1o1Q00xYmVfWjJkel93dXlPTm1QaGwxaDdydF9xSkhHbl9lUkZP?oc=5",
+      "published_at": "2026-12-27T09:15:06+05:30"
     },
     {
       "id": "12c9eeeb3368",
@@ -63,14 +55,6 @@
       "source": "Daijiworld",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nTHZMRHRaSmxpTExKLWtTa3ZQemFUVk9xNF90UzRYNVRyTEg2OHRvc2RkMDlRSXFQd3ZfLWtMOGlJR24ybkpWeUs0SGFLREZFUFZIWEUxbDktaDB4cjB3OU0zVEtYVW40NE5VeXJ1WXhpZXAyWnZJ?oc=5",
       "published_at": "2026-12-19T22:04:08+05:30"
-    },
-    {
-      "id": "b5298f0aad08",
-      "lang": "en",
-      "title": "Sullia: Man sentenced to six months' imprisonment for assaulting KSRTC conductor",
-      "source": "Daijiworld",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14UVpmR2pyNzJ5X20wWjdlbWVscW8xU3hvX21yNHdpX0RoS1FPQ1FoeWtheW9KaDROVExXUkgxWWZFMVN0UE92V3ByejFubGQwbHVHUUJtSjUwa1lYZXByM0V1M1IwMkNXTER3ellLYkt1YlJJRUQ4?oc=5",
-      "published_at": "2026-12-17T11:49:31+05:30"
     },
     {
       "id": "c00cb5c06fba",
