@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "events": [
     {
       "id": "champa-shashti-2026",
@@ -33,26 +33,7 @@
       "source_url": "https://amarasuddi.com/2026/12/16/dhanu-pooja-at-sri-harihareshwara-temple-harihara-pallathadka-from-dec-17-to-jan-14/",
       "sourceUrl": "https://amarasuddi.com/2026/12/16/dhanu-pooja-at-sri-harihareshwara-temple-harihara-pallathadka-from-dec-17-to-jan-14/",
       "source": "Amara Suddi",
-      "fetchedAt": "2027-01-01",
-      "verified": true,
-      "auto": true
-    },
-    {
-      "id": "amarasuddi-92194",
-      "title": "ಡಿ. 20 ಮತ್ತು 25 ರಂದು ಕೆವಿಜಿ ಸುಳ್ಯ ಹಬ್ಬ – ಗೌರವಾಧ್ಯಕ್ಷ ಡಾ. ಕೆ.ವಿ.ಚಿದಾನಂದರಿಂದ ಆಮಂತ್ರಣ ಪತ್ರಿಕೆ ಬಿಡುಗಡೆ",
-      "title_local": "ಡಿ. 20 ಮತ್ತು 25 ರಂದು ಕೆವಿಜಿ ಸುಳ್ಯ ಹಬ್ಬ – ಗೌರವಾಧ್ಯಕ್ಷ ಡಾ. ಕೆ.ವಿ.ಚಿದಾನಂದರಿಂದ ಆಮಂತ್ರಣ ಪತ್ರಿಕೆ ಬಿಡುಗಡೆ",
-      "title_lang": "kn",
-      "date": "2026-12-20",
-      "end_date": "2026-12-25",
-      "start_time": "",
-      "venue": "",
-      "venue_local": "",
-      "category": "festival",
-      "url": "https://amarasuddi.com/2026/12/07/sullia-habba-5/",
-      "source_url": "https://amarasuddi.com/2026/12/07/sullia-habba-5/",
-      "sourceUrl": "https://amarasuddi.com/2026/12/07/sullia-habba-5/",
-      "source": "Amara Suddi",
-      "fetchedAt": "2026-12-25",
+      "fetchedAt": "2027-01-02",
       "verified": true,
       "auto": true
     },
@@ -128,7 +109,7 @@
       "source_url": "https://amarasuddi.com/2027/01/01/three-major-service-camps-in-madappady-on-a-single-day-on-2nd-january/",
       "sourceUrl": "https://amarasuddi.com/2027/01/01/three-major-service-camps-in-madappady-on-a-single-day-on-2nd-january/",
       "source": "Amara Suddi",
-      "fetchedAt": "2027-01-01",
+      "fetchedAt": "2027-01-02",
       "verified": true,
       "auto": true
     },
@@ -147,7 +128,7 @@
       "source_url": "https://amarasuddi.com/2026/12/31/national-level-sullia-half-marathon-on-january-24th/",
       "sourceUrl": "https://amarasuddi.com/2026/12/31/national-level-sullia-half-marathon-on-january-24th/",
       "source": "Amara Suddi",
-      "fetchedAt": "2027-01-01",
+      "fetchedAt": "2027-01-02",
       "verified": true,
       "auto": true
     }
