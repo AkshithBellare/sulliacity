@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:17:24+05:30",
+  "generated_at": "2027-01-02T13:14:29+05:30",
   "location": {
     "name": "Sullia City",
     "region": "Dakshina Kannada, Karnataka",
@@ -8,20 +8,20 @@
   },
   "source": "Open-Meteo Forecast & Air Quality API",
   "current": {
-    "temp_c": 20.7,
-    "apparent_temp_c": 21.9,
-    "humidity_pct": 79,
-    "wind_kmh": 8.5,
+    "temp_c": 33.5,
+    "apparent_temp_c": 36.7,
+    "humidity_pct": 33,
+    "wind_kmh": 2.2,
     "rain_mm": 0.0,
     "weather_code": 0,
     "label": "Clear sky"
   },
   "aqi": {
-    "value": 70,
+    "value": 76,
     "scale": "US AQI",
     "category": "Moderate",
-    "pm2_5": 23.7,
-    "pm10": 24.7
+    "pm2_5": 23.3,
+    "pm10": 24.6
   },
   "daily": [
     {
@@ -56,7 +56,7 @@
       "temp_min_c": 19.4,
       "temp_max_c": 34.9,
       "rain_mm": 0.0,
-      "rain_prob_pct": 0,
+      "rain_prob_pct": 2,
       "weather_code": 2,
       "label": "Partly cloudy"
     },
@@ -65,7 +65,7 @@
       "temp_min_c": 20.6,
       "temp_max_c": 34.6,
       "rain_mm": 0.3,
-      "rain_prob_pct": 52,
+      "rain_prob_pct": 55,
       "weather_code": 51,
       "label": "Light drizzle"
     }

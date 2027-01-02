@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:17:27+05:30",
+  "generated_at": "2027-01-02T13:14:31+05:30",
   "sources": [
     {
       "name": "Google News RSS",
@@ -8,6 +8,22 @@
     }
   ],
   "items": [
+    {
+      "id": "9fb21aea19d5",
+      "lang": "en",
+      "title": "Sullia: Mild 2.9 magnitude earthquake recorded near Balugodu",
+      "source": "Mangalore Today",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLTJ3WXpXNFNIanBGcUxEcV9FNmpmbFg4MEpjT0U0UlQ5WFkxM1NhRWpISnJwNlhBMXN1RVVOTEFwdzFHd3JyS3ZCbzZsUHFXaUJ3THNpRHA3amFra3Fla09lV3dHbE1lb1QtOE1kcFc5SnRvamp0N3FwWlRtNjUxd0FhNUZDLWttcFVreGhWVHgxQkhJczRTU2FmNm10Y3NvNHc?oc=5",
+      "published_at": "2027-01-02T10:37:05+05:30"
+    },
+    {
+      "id": "9b6ae44a29fc",
+      "lang": "en",
+      "title": "Sullia: Mild earthquake of 2.9 magnitude recorded near Balugodu",
+      "source": "Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kZUJrTjNSNXM1U3pNVVdMbm5MeHhWUGk1bFJrZHZBOW9aS091V0tYWWVlc2lsMmtoWU1xTEVLNHM0Y1JnTF9hMHRmRmxvSVRTZklHTlF3c3ZFdVN5WkF0a1V3R0k?oc=5",
+      "published_at": "2027-01-02T08:59:12+05:30"
+    },
     {
       "id": "d5460eabe5b9",
       "lang": "en",
@@ -39,6 +55,14 @@
       "source": "Udayavani",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTnJiazdReDVWTm1ySGFwQkNtYWZKdnNRZlJKak1idmxFb0NCcW40OUUwTmlHVmJoczFZeVdCU2xrYm93OXBEaDJhTGdRdnZCQ3ZiWE92emEwbTNNRlFsdVZPN2cyVk5CU1loS2RrUmVkTlIwZlpRaTdOemp6RzJLUXRQclVwQkM2c3RwNkliUk5PcjRGZnUySUYzMDNiQmNJSnQ5M2VQSlVjTm5VbU1vX3dlRTRBTnNyZkpJSTEySlphcVdEV3Z3Ykp3TlVFbFZoWlhxYVI5N21faklJWHc?oc=5",
       "published_at": "2026-12-23T14:40:35+05:30"
+    },
+    {
+      "id": "ca4fa0f7f1c0",
+      "lang": "en",
+      "title": "Sullia: POCSO case accused absconding for 12 years arrested in Bihar, remanded to judicial custody",
+      "source": "Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nTHZMRHRaSmxpTExKLWtTa3ZQemFUVk9xNF90UzRYNVRyTEg2OHRvc2RkMDlRSXFQd3ZfLWtMOGlJR24ybkpWeUs0SGFLREZFUFZIWEUxbDktaDB4cjB3OU0zVEtYVW40NE5VeXJ1WXhpZXAyWnZJ?oc=5",
+      "published_at": "2026-12-19T22:04:08+05:30"
     }
   ]
 }
