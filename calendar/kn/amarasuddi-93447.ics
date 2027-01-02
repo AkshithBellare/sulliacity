@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-93447@events.sulliacity.vercel.app
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:ಕೆವಿಜಿ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು ಮ
+ ತ್ತು ಆಸ್ಪತ್ರೆಯ ಬೆಳ್ಳಿಹಬ್ಬದ
+  ಸಂಭ್ರಮಕ್ಕೆ ಮ್ಯಾರಥಾನ್ ಮೆರು
+ ಗು \; ಜ.24 ರಂದು ರಾಷ್ಟ್ರೀಯ ಮಟ್ಟದ 
+ “ಸುಳ್ಯ ಹಾಫ್ ಮ್ಯಾರಥಾನ್”
+DESCRIPTION:https://amarasuddi.com/2026/12/31/national-level-sullia-half-ma
+ rathon-on-january-24th/\nhttps://akshithbellare.github.io/sulliacity/?even
+ t=amarasuddi-93447#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-93447#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

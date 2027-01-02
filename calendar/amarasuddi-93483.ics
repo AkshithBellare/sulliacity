@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sullia City//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amarasuddi-93483@events.sulliacity.vercel.app
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:ನಾಳೆ(ಜ.2) : ಮಡಪ್ಪಾಡಿಯಲ್ಲಿ ಒ
+ ಂದೇ ದಿನ ಮೂರು ಪ್ರಮುಖ ಸೇವಾ ಶಿಬ
+ ಿರಗಳು \; ಆಧಾರ್ ತಿದ್ದುಪಡಿ\, ಹಿರ
+ ಿಯ ನಾಗರಿಕರ ಕಾರ್ಡ್\, ಪಿಎಂ ಕಿಸ
+ ಾನ್ ಇ-ಕೆವೈಸಿಗೆ ಅವಕಾಶ
+LOCATION:Madappady
+DESCRIPTION:https://amarasuddi.com/2027/01/01/three-major-service-camps-in-
+ madappady-on-a-single-day-on-2nd-january/\nhttps://akshithbellare.github.i
+ o/sulliacity/?event=amarasuddi-93483#events
+URL:https://akshithbellare.github.io/sulliacity/?event=amarasuddi-93483#eve
+ nts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
